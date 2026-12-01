@@ -65,12 +65,27 @@ def _regiao_com_voz(audio: np.ndarray) -> tuple[int, int]:
     return int(idx[0]), int(idx[-1])
 
 
-def falar(texto: str, voz: str, velocidade: float, inicio_global: float,
-          pausa_final: float = 0.22) -> TrechoFalado:
-    k = _carregar()
-    audio, sr = k.create(texto, voice=voz, speed=velocidade, lang="pt-br")
+CACHE = RAIZ / "saida" / "cache_voz"
+
+
+def _sintetizar(texto: str, voz: str, velocidade: float) -> np.ndarray:
+    """Sintetiza com cache em disco: re-renderizar um vídeo não refaz a narração."""
+    import hashlib
+    chave = hashlib.sha1(f"{voz}|{velocidade}|{texto}".encode()).hexdigest()[:16]
+    arq = CACHE / f"{chave}.npy"
+    if arq.exists():
+        return np.load(arq)
+    audio, sr = _carregar().create(texto, voice=voz, speed=velocidade, lang="pt-br")
     assert sr == SR
     audio = np.asarray(audio, dtype=np.float32)
+    CACHE.mkdir(parents=True, exist_ok=True)
+    np.save(arq, audio)
+    return audio
+
+
+def falar(texto: str, voz: str, velocidade: float, inicio_global: float,
+          pausa_final: float = 0.22) -> TrechoFalado:
+    audio = _sintetizar(texto, voz, velocidade)
     a, b = _regiao_com_voz(audio)
     audio = np.concatenate([audio[max(a - 600, 0):b + 1200],
                             np.zeros(int(pausa_final * SR), np.float32)])

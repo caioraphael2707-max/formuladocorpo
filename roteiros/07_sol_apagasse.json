@@ -1,0 +1,235 @@
+{
+ "id": "07_sol_apagasse",
+ "linha": "B - E se...?",
+ "titulo": "E se o Sol apagasse agora?",
+ "selo": "Arquivo Impossível",
+ "voz": "pm_alex",
+ "velocidade": 1.08,
+ "humor": "scifi",
+ "post": {
+  "titulo": "E se o Sol apagasse agora?",
+  "descricao": "Você levaria 8 minutos para perceber. ☀️\nFontes: NASA (tempo da luz Sol-Terra); estimativas de resfriamento citadas por astrônomos em divulgação científica.\n🎙️ Narração e imagens geradas com IA.",
+  "hashtags": [
+   "#ese",
+   "#curiosidades",
+   "#ciencia",
+   "#sol",
+   "#astronomia",
+   "#arquivoimpossivel"
+  ]
+ },
+ "versoes": {
+  "curta": [
+   {
+    "fala": "E se o Sol apagasse agora?",
+    "tipo": "espaco",
+    "sol": true,
+    "horizonte": 0.62,
+    "camera": "aproxima",
+    "prompt_imagem": "the Sun above Earth from space, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Durante oito minutos, você não perceberia nada.",
+    "tipo": "cidade",
+    "prompt_imagem": "city at night, normal, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "A luz do Sol leva oito minutos pra chegar aqui. O que você vê no céu é sempre o passado.",
+    "tipo": "espaco",
+    "sol": true,
+    "horizonte": 0.62,
+    "prompt_imagem": "sunlight traveling through space, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Aí, de repente: escuro.",
+    "tipo": "espaco",
+    "noite_cidades": true,
+    "efeito": "impacto",
+    "prompt_imagem": "Earth in total darkness, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "As estrelas continuam lá. E Júpiter ainda brilharia por mais de uma hora.",
+    "tipo": "espaco",
+    "planeta": false,
+    "prompt_imagem": "starry sky, bright Jupiter, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Em uma semana, a temperatura média cairia abaixo de quinze graus negativos.",
+    "tipo": "floresta",
+    "prompt_imagem": "frozen forest at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Em um ano, uns setenta graus negativos. O mar congelaria por cima.",
+    "tipo": "tempestade",
+    "prompt_imagem": "frozen sea, ice storm, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Mas lá no fundo, aquecida pelo calor do próprio planeta, a água continuaria líquida.",
+    "tipo": "barco",
+    "pescador": false,
+    "camera": "desce",
+    "prompt_imagem": "deep ocean under ice, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "E quem sobreviveria? Não seríamos nós.",
+    "tipo": "cidade",
+    "apagando": true,
+    "prompt_imagem": "city lights going out, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Seriam micróbios no fundo do mar, que nunca precisaram do Sol.",
+    "tipo": "espaco",
+    "noite_cidades": false,
+    "horizonte": 0.6,
+    "efeito": "impacto",
+    "prompt_imagem": "dark Earth, hydrothermal vents glowing, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   }
+  ],
+  "longa": [
+   {
+    "fala": "E se o Sol apagasse agora?",
+    "tipo": "espaco",
+    "sol": true,
+    "horizonte": 0.62,
+    "camera": "aproxima",
+    "prompt_imagem": "the Sun above Earth, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Durante oito minutos, você não perceberia nada.",
+    "tipo": "cidade",
+    "prompt_imagem": "normal city at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Porque a luz do Sol leva oito minutos pra chegar aqui. O que você vê no céu é sempre o passado.",
+    "tipo": "espaco",
+    "sol": true,
+    "horizonte": 0.62,
+    "prompt_imagem": "sunlight traveling through space, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "E tem mais: a Terra continuaria girando em volta do nada por esses mesmos oito minutos.",
+    "tipo": "espaco",
+    "horizonte": 0.55,
+    "camera": "lateral",
+    "prompt_imagem": "Earth orbiting empty space, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Depois, seguiria em linha reta, pelo espaço.",
+    "tipo": "espaco",
+    "horizonte": 0.6,
+    "efeito": "whoosh",
+    "prompt_imagem": "Earth drifting into darkness, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "E aí, de repente: escuro.",
+    "tipo": "espaco",
+    "noite_cidades": true,
+    "efeito": "impacto",
+    "prompt_imagem": "Earth in total darkness, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "A Lua apaga logo em seguida. Mas Júpiter ainda brilharia por mais de uma hora.",
+    "tipo": "espaco",
+    "lua": true,
+    "planeta": false,
+    "prompt_imagem": "dim Moon and bright Jupiter, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "As plantas param de fazer fotossíntese na hora.",
+    "tipo": "floresta",
+    "prompt_imagem": "dark forest, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Sem elas, a comida do planeta começa a acabar.",
+    "tipo": "floresta",
+    "camera": "lateral",
+    "prompt_imagem": "wilting forest in the dark, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Em uma semana, a temperatura média cairia abaixo de quinze graus negativos.",
+    "tipo": "floresta",
+    "camera": "afasta",
+    "prompt_imagem": "frozen forest, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Em um ano, uns setenta graus negativos.",
+    "tipo": "tempestade",
+    "prompt_imagem": "ice storm, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "O mar congelaria por cima. Mas o gelo funcionaria como um cobertor.",
+    "tipo": "barco",
+    "pescador": false,
+    "prompt_imagem": "frozen sea surface, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Lá no fundo, aquecida pelo calor do próprio planeta, a água continuaria líquida por muito tempo.",
+    "tipo": "barco",
+    "pescador": false,
+    "camera": "desce",
+    "prompt_imagem": "deep ocean under ice, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Algumas pessoas poderiam resistir um tempo, perto de vulcões e fontes termais, como na Islândia.",
+    "tipo": "farol",
+    "neblina": true,
+    "prompt_imagem": "geothermal steam at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Mas quem herdaria o planeta?",
+    "tipo": "cidade",
+    "apagando": true,
+    "efeito": "whoosh",
+    "prompt_imagem": "city going dark, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Micróbios no fundo do mar, perto de fontes de água quente.",
+    "tipo": "espaco",
+    "horizonte": 0.6,
+    "prompt_imagem": "hydrothermal vents in the deep sea, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Eles nunca viram o Sol. E nunca precisaram dele.",
+    "tipo": "espaco",
+    "planeta": true,
+    "horizonte": 0.7,
+    "efeito": "impacto",
+    "prompt_imagem": "dark lonely Earth, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   }
+  ]
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "id": "02_decimo_terceiro",
+ "linha": "A - Contos",
+ "titulo": "O prédio que não tem 13º andar",
+ "selo": "Arquivo Impossível",
+ "voz": "pm_alex",
+ "velocidade": 1.08,
+ "humor": "terror",
+ "post": {
+  "titulo": "O prédio que não tem 13º andar",
+  "descricao": "O elevador sempre pulou do 12 pro 14. Até ontem. 🛗\nConto de ficção do Arquivo Impossível.\n🎙️ Narração e imagens geradas com IA.",
+  "hashtags": [
+   "#conto",
+   "#terror",
+   "#misterio",
+   "#historiasdeterror",
+   "#ficcao",
+   "#arquivoimpossivel"
+  ]
+ },
+ "versoes": {
+  "curta": [
+   {
+    "fala": "No prédio onde eu moro, não existe o décimo terceiro andar.",
+    "tipo": "cidade",
+    "camera": "sobe",
+    "prompt_imagem": "tall apartment building at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Do doze, o elevador pula direto pro catorze.",
+    "tipo": "corredor",
+    "prompt_imagem": "old elevator hallway, flickering light, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Até ontem. Quando apareceu um botão novo.",
+    "tipo": "corredor",
+    "efeito": "whoosh",
+    "prompt_imagem": "elevator panel with a glowing new button, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Treze.",
+    "tipo": "corredor",
+    "camera": "aproxima",
+    "efeito": "impacto",
+    "prompt_imagem": "glowing elevator button number 13, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Eu apertei. Claro que apertei.",
+    "tipo": "escada",
+    "prompt_imagem": "elevator shaft seen from below, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "A porta abriu num corredor igual ao meu. Mesmo tapete. Mesmas portas.",
+    "tipo": "corredor",
+    "pisca": false,
+    "prompt_imagem": "identical apartment corridor, eerie silence, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Na porta do meu apartamento, uma luz acesa lá dentro.",
+    "tipo": "corredor",
+    "camera": "aproxima",
+    "prompt_imagem": "light under apartment door at end of corridor, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Eu bati. Alguém respondeu, com a minha voz: já vai!",
+    "tipo": "corredor",
+    "porta_aberta": true,
+    "figura": true,
+    "efeito": "impacto",
+    "prompt_imagem": "door opening, silhouette in bright doorway, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Voltei correndo pro elevador e desci.",
+    "tipo": "escada",
+    "efeito": "whoosh",
+    "prompt_imagem": "spiral stairwell seen from below, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Em casa, uma mulher me abraçou e disse: que bom que você voltou cedo.",
+    "tipo": "janela",
+    "prompt_imagem": "silhouette by window, warm lamp light, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Eu não sou casado.",
+    "tipo": "cidade",
+    "uma_janela": true,
+    "tudo_apagado": true,
+    "efeito": "impacto",
+    "prompt_imagem": "dark city, a single lit window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   }
+  ],
+  "longa": [
+   {
+    "fala": "No prédio onde eu moro, não existe o décimo terceiro andar.",
+    "tipo": "cidade",
+    "camera": "sobe",
+    "prompt_imagem": "tall apartment building at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "O elevador vai do doze direto pro catorze. O síndico diz que é superstição.",
+    "tipo": "corredor",
+    "prompt_imagem": "old elevator hallway, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Eu moro no catorze há seis anos. Nunca liguei pra isso.",
+    "tipo": "cidade",
+    "camera": "lateral",
+    "prompt_imagem": "city skyline at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Até ontem, às três da manhã, quando apareceu um botão novo no painel.",
+    "tipo": "corredor",
+    "efeito": "whoosh",
+    "prompt_imagem": "elevator panel with a glowing new button, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Treze.",
+    "tipo": "corredor",
+    "camera": "aproxima",
+    "efeito": "impacto",
+    "prompt_imagem": "glowing elevator button 13, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Eu apertei. Claro que apertei.",
+    "tipo": "escada",
+    "prompt_imagem": "elevator shaft seen from below, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "O elevador subiu devagar. Muito mais devagar do que devia.",
+    "tipo": "escada",
+    "camera": "afasta",
+    "prompt_imagem": "slow elevator shaft, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "A porta abriu num corredor igualzinho ao meu. Mesmo tapete. Mesma lâmpada piscando.",
+    "tipo": "corredor",
+    "prompt_imagem": "identical apartment corridor, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Mas o silêncio era diferente. Sem geladeira. Sem trânsito. Sem nada.",
+    "tipo": "corredor",
+    "pisca": false,
+    "camera": "aproxima",
+    "prompt_imagem": "silent empty corridor, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Na porta do fundo, uma plaquinha com o meu nome.",
+    "tipo": "corredor",
+    "camera": "aproxima",
+    "prompt_imagem": "apartment door with name plate, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Debaixo da porta, uma luz acesa. E passos lá dentro.",
+    "tipo": "corredor",
+    "camera": "aproxima",
+    "prompt_imagem": "light under a door, shadow of footsteps, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Eu bati. Alguém respondeu, com a minha voz: já vai!",
+    "tipo": "corredor",
+    "porta_aberta": true,
+    "figura": true,
+    "efeito": "impacto",
+    "prompt_imagem": "door opening, silhouette in bright doorway, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Eu corri pro elevador e apertei o térreo umas vinte vezes.",
+    "tipo": "escada",
+    "efeito": "whoosh",
+    "prompt_imagem": "spiral stairwell, motion, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Quando a porta abriu, o porteiro sorriu: boa noite, seu André.",
+    "tipo": "corredor",
+    "pisca": false,
+    "prompt_imagem": "building lobby at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Meu nome é Rafael.",
+    "tipo": "cidade",
+    "efeito": "impacto",
+    "prompt_imagem": "dark city skyline, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Subi pro catorze. A chave serviu. A casa era a minha, mas tinha fotos que eu nunca tirei.",
+    "tipo": "janela",
+    "figura": false,
+    "prompt_imagem": "apartment window at night, unfamiliar photos, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Uma mulher saiu do quarto, me abraçou e disse: que bom que você voltou cedo.",
+    "tipo": "janela",
+    "prompt_imagem": "woman silhouette by window, warm lamp light, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Eu não sou casado.",
+    "tipo": "cidade",
+    "uma_janela": true,
+    "tudo_apagado": true,
+    "efeito": "impacto",
+    "prompt_imagem": "dark city, single lit window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "E desde ontem, o botão do treze sumiu de novo.",
+    "tipo": "corredor",
+    "prompt_imagem": "elevator panel, missing button, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   }
+  ]
+ }
+}

@@ -22,6 +22,8 @@ from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import audio  # noqa: E402
 from cenas import H, W, criar_cena  # noqa: E402
+import cenas_extra  # noqa: E402,F401  (registra espaço, cidade, floresta, corredor)
+from gerar_imagens import caminho_imagem  # noqa: E402
 from legendas import Legendas, selo  # noqa: E402
 from voz import SR, falar  # noqa: E402
 
@@ -92,7 +94,11 @@ def gerar(caminho_roteiro: Path, versao: str = "curta", saida: Path | None = Non
         else:
             blocos.append([ini, dur, c, i])
     for b in blocos:
-        b.append(criar_cena(b[2], b[1], seed=b[3], pasta_roteiro=caminho_roteiro.parent))
+        cfg = dict(b[2])
+        if not cfg.get("imagem") and cfg.get("prompt_imagem"):
+            # usa a imagem de IA se ela já tiver sido gerada (ver gerar_imagens.py)
+            cfg["imagem"] = str(caminho_imagem(caminho_roteiro.resolve(), cfg["prompt_imagem"]))
+        b.append(criar_cena(cfg, b[1], seed=b[3], pasta_roteiro=caminho_roteiro.parent))
     print(f"cenas montadas: {len(blocos)} ({time.time() - t_ini:.0f}s)")
 
     # 4) quadros -> ffmpeg

@@ -3,3 +3,6 @@ soundfile
 numpy
 pillow
 scipy
+google-api-python-client   # opcional: publicar_youtube.py
+google-auth-oauthlib       # opcional: publicar_youtube.py
+requests                   # opcional: gerar_imagens.py --openai

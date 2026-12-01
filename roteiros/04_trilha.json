@@ -1,0 +1,252 @@
+{
+ "id": "04_trilha",
+ "linha": "A - Contos",
+ "titulo": "A trilha onde a cachoeira está sempre a 2 km",
+ "selo": "Arquivo Impossível",
+ "voz": "pm_alex",
+ "velocidade": 1.08,
+ "humor": "terror",
+ "post": {
+  "titulo": "A trilha onde a cachoeira está sempre a 2 km",
+  "descricao": "Cinco amigos. Uma trilha. A placa nunca muda. 🌲\nConto de ficção do Arquivo Impossível.\n🎙️ Narração e imagens geradas com IA.",
+  "hashtags": [
+   "#conto",
+   "#terror",
+   "#misterio",
+   "#trilha",
+   "#ficcao",
+   "#arquivoimpossivel"
+  ]
+ },
+ "versoes": {
+  "curta": [
+   {
+    "fala": "Cinco amigos entraram nessa trilha às quatro da tarde.",
+    "tipo": "floresta",
+    "prompt_imagem": "forest trail at dusk, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "A placa dizia: cachoeira, dois quilômetros.",
+    "tipo": "floresta",
+    "camera": "aproxima",
+    "prompt_imagem": "wooden trail sign in forest, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Uma hora depois, outra placa. Cachoeira, dois quilômetros.",
+    "tipo": "floresta",
+    "camera": "lateral",
+    "efeito": "whoosh",
+    "prompt_imagem": "identical trail sign, darker forest, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Depois outra. E outra. Sempre dois quilômetros.",
+    "tipo": "floresta",
+    "camera": "afasta",
+    "prompt_imagem": "endless forest trail, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Escureceu. Eles viram uma fogueira entre as árvores.",
+    "tipo": "floresta",
+    "luz": true,
+    "prompt_imagem": "campfire glowing between pine trees, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Mochilas iguais às deles. A mesma barraca azul.",
+    "tipo": "floresta",
+    "luz": true,
+    "camera": "aproxima",
+    "prompt_imagem": "campsite with blue tent and backpacks, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "E cinco pessoas sentadas em volta do fogo, de costas.",
+    "tipo": "floresta",
+    "luz": true,
+    "luz_x": 0.5,
+    "camera": "aproxima",
+    "prompt_imagem": "five silhouettes around a campfire, backs turned, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Quando eles chegaram perto, os cinco se viraram ao mesmo tempo.",
+    "tipo": "floresta",
+    "luz": true,
+    "luz_x": 0.5,
+    "efeito": "impacto",
+    "prompt_imagem": "five faces turning in firelight, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Eram eles. Magros. Cansados.",
+    "tipo": "floresta",
+    "luz": true,
+    "luz_x": 0.5,
+    "prompt_imagem": "exhausted hikers in firelight, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Um deles disse: não adianta voltar. A gente já tentou. Faz três anos.",
+    "tipo": "floresta",
+    "luz": true,
+    "luz_x": 0.5,
+    "camera": "afasta",
+    "efeito": "impacto",
+    "prompt_imagem": "campfire in dark forest, fog, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   }
+  ],
+  "longa": [
+   {
+    "fala": "Cinco amigos entraram nessa trilha às quatro da tarde de um sábado.",
+    "tipo": "floresta",
+    "prompt_imagem": "forest trail at dusk, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "A primeira placa dizia: cachoeira, dois quilômetros.",
+    "tipo": "floresta",
+    "camera": "aproxima",
+    "prompt_imagem": "wooden trail sign, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Quarenta minutos depois, outra placa. Cachoeira, dois quilômetros.",
+    "tipo": "floresta",
+    "camera": "lateral",
+    "efeito": "whoosh",
+    "prompt_imagem": "identical trail sign, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Eles riram. Deve ser erro da prefeitura.",
+    "tipo": "floresta",
+    "camera": "afasta",
+    "prompt_imagem": "friends on forest trail, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Mais uma hora. Outra placa. Dois quilômetros.",
+    "tipo": "floresta",
+    "camera": "aproxima",
+    "prompt_imagem": "same sign again, darker, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Igualzinha. Com o mesmo risco de canivete no canto.",
+    "tipo": "floresta",
+    "camera": "aproxima",
+    "prompt_imagem": "knife scratch on wooden sign, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "O celular estava sem sinal. A bússola girava sem parar.",
+    "tipo": "floresta",
+    "camera": "lateral",
+    "prompt_imagem": "spinning compass in hand, forest, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "E o sol, que devia estar se pondo, estava parado no mesmo lugar do céu.",
+    "tipo": "floresta",
+    "camera": "sobe",
+    "prompt_imagem": "frozen sunset above forest, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Resolveram voltar. Mas a trilha de volta também terminava numa placa.",
+    "tipo": "floresta",
+    "efeito": "whoosh",
+    "prompt_imagem": "trail sign at a fork, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Cachoeira. Dois quilômetros.",
+    "tipo": "floresta",
+    "camera": "aproxima",
+    "efeito": "impacto",
+    "prompt_imagem": "sign close-up, fog, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Escureceu. Foi aí que eles viram uma luz entre as árvores. Uma fogueira.",
+    "tipo": "floresta",
+    "luz": true,
+    "prompt_imagem": "campfire glow between trees, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Em volta, mochilas iguais às deles. A mesma barraca azul.",
+    "tipo": "floresta",
+    "luz": true,
+    "camera": "aproxima",
+    "prompt_imagem": "campsite with blue tent, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "E cinco pessoas sentadas, de costas, em silêncio.",
+    "tipo": "floresta",
+    "luz": true,
+    "luz_x": 0.5,
+    "prompt_imagem": "five silhouettes around campfire, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Quando eles chegaram perto, os cinco se viraram ao mesmo tempo.",
+    "tipo": "floresta",
+    "luz": true,
+    "luz_x": 0.5,
+    "efeito": "impacto",
+    "prompt_imagem": "faces turning in firelight, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Eram eles. Mais magros. Com barba. Com as roupas rasgadas.",
+    "tipo": "floresta",
+    "luz": true,
+    "luz_x": 0.5,
+    "camera": "aproxima",
+    "prompt_imagem": "ragged hikers in firelight, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Um deles disse: não adianta voltar. A gente já tentou. Faz três anos.",
+    "tipo": "floresta",
+    "luz": true,
+    "luz_x": 0.5,
+    "prompt_imagem": "campfire, dark forest, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Ninguém respondeu. Porque todo mundo tinha reparado na mesma coisa.",
+    "tipo": "floresta",
+    "luz": true,
+    "luz_x": 0.5,
+    "camera": "afasta",
+    "prompt_imagem": "campfire with empty seat, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Em volta da fogueira, tinha seis lugares.",
+    "tipo": "floresta",
+    "luz": true,
+    "luz_x": 0.5,
+    "efeito": "impacto",
+    "prompt_imagem": "six seats around campfire, one empty, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   }
+  ]
+ }
+}

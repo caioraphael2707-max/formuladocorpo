@@ -1,0 +1,268 @@
+{
+ "id": "09_biblioteca",
+ "linha": "C - Mundos impossíveis",
+ "titulo": "A biblioteca com um livro para cada vida",
+ "selo": "Arquivo Impossível",
+ "voz": "pm_alex",
+ "velocidade": 1.08,
+ "humor": "fantasia",
+ "post": {
+  "titulo": "A biblioteca com um livro para cada vida",
+  "descricao": "Do primeiro choro à última palavra. E o seu livro está aberto agora. 📖\nConto de ficção do Arquivo Impossível.\n🎙️ Narração e imagens geradas com IA.",
+  "hashtags": [
+   "#conto",
+   "#fantasia",
+   "#ficcao",
+   "#biblioteca",
+   "#reflexao",
+   "#arquivoimpossivel"
+  ]
+ },
+ "versoes": {
+  "curta": [
+   {
+    "fala": "Existe uma biblioteca com um livro pra cada pessoa que já viveu.",
+    "tipo": "corredor",
+    "estantes": true,
+    "pisca": false,
+    "prompt_imagem": "endless library corridor, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Cada livro conta uma vida inteira. Do primeiro choro até a última palavra.",
+    "tipo": "corredor",
+    "estantes": true,
+    "pisca": false,
+    "camera": "aproxima",
+    "prompt_imagem": "old books glowing on shelves, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Ninguém sabe quem escreve.",
+    "tipo": "escada",
+    "prompt_imagem": "spiral library staircase, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Uma mulher entrou lá procurando o livro do pai.",
+    "tipo": "corredor",
+    "estantes": true,
+    "porta_aberta": true,
+    "figura": true,
+    "prompt_imagem": "woman silhouette in library doorway, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Achou. Leu a última página. Ele tinha falado o nome dela.",
+    "tipo": "janela",
+    "figura": false,
+    "prompt_imagem": "open book by a window, moonlight, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Depois, ela procurou o próprio livro.",
+    "tipo": "corredor",
+    "estantes": true,
+    "pisca": false,
+    "efeito": "whoosh",
+    "prompt_imagem": "searching through shelves, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Estava aberto. As letras apareciam sozinhas, enquanto ela vivia.",
+    "tipo": "corredor",
+    "estantes": true,
+    "pisca": false,
+    "camera": "aproxima",
+    "efeito": "impacto",
+    "prompt_imagem": "book writing itself, glowing letters, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Ela correu pro final. Quase tudo em branco.",
+    "tipo": "escada",
+    "prompt_imagem": "blank pages, spiral of light, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Menos uma linha: ela vai fechar este livro e viver diferente.",
+    "tipo": "janela",
+    "foco": [
+     0.6,
+     0.55
+    ],
+    "prompt_imagem": "single handwritten line on blank page, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Ela fechou. E a última linha mudou.",
+    "tipo": "corredor",
+    "estantes": true,
+    "porta_aberta": true,
+    "efeito": "impacto",
+    "prompt_imagem": "library door opening to light, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   }
+  ],
+  "longa": [
+   {
+    "fala": "Existe uma biblioteca com um livro pra cada pessoa que já viveu.",
+    "tipo": "corredor",
+    "estantes": true,
+    "pisca": false,
+    "prompt_imagem": "endless library corridor, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Cada livro conta uma vida inteira. Do primeiro choro até a última palavra.",
+    "tipo": "corredor",
+    "estantes": true,
+    "pisca": false,
+    "camera": "aproxima",
+    "prompt_imagem": "books glowing on shelves, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Os corredores não têm fim. E só se entra uma vez na vida.",
+    "tipo": "escada",
+    "prompt_imagem": "spiral library staircase, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Quem já entrou diz que o cheiro é de papel velho e chuva.",
+    "tipo": "corredor",
+    "estantes": true,
+    "pisca": false,
+    "camera": "lateral",
+    "prompt_imagem": "old library, rain on windows, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Uma mulher chamada Lúcia achou a entrada num sonho, depois do enterro do pai.",
+    "tipo": "corredor",
+    "estantes": true,
+    "porta_aberta": true,
+    "figura": true,
+    "prompt_imagem": "woman silhouette in doorway, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "O bibliotecário só disse uma regra: você pode ler o passado de qualquer um. O seu futuro, nunca.",
+    "tipo": "corredor",
+    "estantes": true,
+    "pisca": false,
+    "prompt_imagem": "old librarian silhouette, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Ela achou o livro do pai. Foi direto pra última página.",
+    "tipo": "janela",
+    "figura": false,
+    "prompt_imagem": "open book by window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "A última coisa que ele disse, já sem forças, foi o nome dela.",
+    "tipo": "janela",
+    "figura": false,
+    "camera": "aproxima",
+    "efeito": "whoosh",
+    "prompt_imagem": "handwritten name on page, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Ela chorou ali mesmo, no chão, por horas.",
+    "tipo": "corredor",
+    "estantes": true,
+    "pisca": false,
+    "prompt_imagem": "woman sitting on library floor, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Ninguém nunca tinha contado isso pra ela. Ele morreu sozinho, de madrugada.",
+    "tipo": "janela",
+    "figura": false,
+    "camera": "afasta",
+    "prompt_imagem": "empty hospital window at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Depois, quebrou a regra. Foi procurar o próprio livro.",
+    "tipo": "corredor",
+    "estantes": true,
+    "efeito": "whoosh",
+    "prompt_imagem": "searching shelves, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Estava aberto. As letras apareciam sozinhas, enquanto ela vivia.",
+    "tipo": "corredor",
+    "estantes": true,
+    "pisca": false,
+    "camera": "aproxima",
+    "efeito": "impacto",
+    "prompt_imagem": "book writing itself, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Ela correu pro final. Quase tudo em branco.",
+    "tipo": "escada",
+    "prompt_imagem": "blank pages, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Menos uma linha, no meio de uma página vazia:",
+    "tipo": "janela",
+    "foco": [
+     0.6,
+     0.55
+    ],
+    "prompt_imagem": "single line on blank page, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Ela vai fechar este livro e viver diferente.",
+    "tipo": "janela",
+    "foco": [
+     0.6,
+     0.55
+    ],
+    "camera": "aproxima",
+    "prompt_imagem": "handwritten sentence glowing, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Lúcia fechou o livro. E acordou.",
+    "tipo": "corredor",
+    "estantes": true,
+    "porta_aberta": true,
+    "prompt_imagem": "library door opening to light, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Ela nunca soube o que estava escrito depois.",
+    "tipo": "janela",
+    "figura": false,
+    "prompt_imagem": "morning window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Mas a última linha já tinha mudado.",
+    "tipo": "corredor",
+    "estantes": true,
+    "porta_aberta": true,
+    "efeito": "impacto",
+    "prompt_imagem": "glowing book closing, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   }
+  ]
+ }
+}

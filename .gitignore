@@ -3,3 +3,5 @@ saida/
 __pycache__/
 *.wav
 entregas/
+credenciais/
+roteiros/imagens/*/

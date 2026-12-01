@@ -6,8 +6,30 @@ YouTube Shorts, Reels e TikTok, sem edição manual: **roteiro → voz → cenas
 ```bash
 bash baixar_modelos.sh                     # 1x: baixa a voz (Kokoro, ~120 MB)
 pip install -r requirements.txt
-python pipeline/gerar_video.py roteiros/00_teste_farol.json   # gera saida/00_teste_farol_curta.mp4
+python pipeline/produzir.py roteiros/01_farol.json   # curta + longa + textos de postagem em saida/pacotes/01_farol/
 ```
+
+## Mapa do projeto
+
+| Documento | Conteúdo |
+|---|---|
+| [docs/01-regras-e-expectativas.md](docs/01-regras-e-expectativas.md) | Regras de monetização checadas (YouTube 2027, TikTok, Instagram) e expectativas honestas |
+| [docs/02-canal.md](docs/02-canal.md) | Identidade do canal **Arquivo Impossível** e as 3 linhas para testar em 2 semanas |
+| [docs/03-roteiros.md](docs/03-roteiros.md) | Os 10 roteiros (curta 30 a 45 s + longa acima de 1 min) em texto corrido |
+| [docs/04-fluxo-de-producao.md](docs/04-fluxo-de-producao.md) | Rotina diária e onde encaixar voz, imagem e vídeo de IA |
+| [docs/05-postagem-automatica.md](docs/05-postagem-automatica.md) | Envio automático (API do YouTube), agendadores, configuração e riscos |
+| [docs/06-monetizacao.md](docs/06-monetizacao.md) | Afiliados, publis e produto próprio no Brasil |
+| [calendario/calendario_30_dias.md](calendario/calendario_30_dias.md) | 30 dias de postagem (+ planilha `.csv` com legendas e colunas de métricas) |
+
+| Script | Para que serve |
+|---|---|
+| `pipeline/produzir.py` | Gera em lote os vídeos (curta + longa) e o `postagem.txt` de cada um |
+| `pipeline/gerar_video.py` | Gera um vídeo a partir de um roteiro |
+| `pipeline/gerar_imagens.py` | Lista os prompts de imagem (`--exportar`) ou gera pela API da OpenAI (`--openai`) |
+| `pipeline/publicar_youtube.py` | Envia e agenda no YouTube pela API oficial |
+| `pipeline/compilar.py` | Junta as versões longas num vídeo de YouTube com capítulos |
+| `roteiros/fonte_roteiros.py` | Fonte editável dos roteiros (gera os `.json`) |
+| `calendario/gerar_calendario.py` | Gera o calendário a partir de uma data de início |
 
 ## 1. Diagnóstico do ambiente (o que existe e o que falta)
 
@@ -42,8 +64,9 @@ python pipeline/gerar_video.py roteiros/00_teste_farol.json   # gera saida/00_te
 ```
 pipeline/
   gerar_video.py   # orquestra tudo e chama o ffmpeg
-  voz.py           # Kokoro TTS + tempo estimado de cada palavra
+  voz.py           # Kokoro TTS (com cache) + tempo estimado de cada palavra
   cenas.py         # cenas procedurais + suporte a imagem externa (IA)
+  cenas_extra.py   # espaço, cidade, floresta, corredor/biblioteca
   legendas.py      # legenda palavra a palavra com destaque
   audio.py         # trilha ambiente e efeitos sintetizados (sem direitos autorais)
 roteiros/          # 1 JSON por vídeo (versões "curta" e "longa")
@@ -67,7 +90,8 @@ saida/             # vídeos gerados (não versionados)
 }
 ```
 
-- `tipo`: cena procedural (`farol`, `barco`, `escada`, `janela`, `tempestade`). É ignorado se `imagem` existir.
+- `tipo`: cena procedural (`farol`, `barco`, `escada`, `janela`, `tempestade`, `espaco`, `cidade`, `floresta`, `corredor`).
+  É ignorado se existir a imagem de IA da cena (ver `gerar_imagens.py`) ou se `imagem` for informado.
 - `camera`: `aproxima`, `afasta`, `sobe`, `desce`, `lateral`.
 - `efeito`: `impacto` (boom + clarão, para viradas) ou `whoosh` (transição).
 - `humor` da trilha: `misterio`, `terror`, `fantasia`, `scifi`.
