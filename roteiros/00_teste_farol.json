@@ -1,0 +1,33 @@
+{
+  "titulo": "O farol que acende sozinho",
+  "selo": "Arquivo Impossível",
+  "voz": "pm_alex",
+  "velocidade": 1.08,
+  "humor": "misterio",
+  "versoes": {
+    "curta": [
+      {"fala": "Esse farol acende sozinho há cem anos.", "tipo": "farol", "camera": "aproxima",
+       "prompt_imagem": "lighthouse at night on rocky island, rotating amber beam, starry sky, cinematic, dark blue tones, vertical 9:16"},
+      {"fala": "Não tem fio. Não tem gerador. Não tem ninguém.", "tipo": "farol", "perto": true, "camera": "sobe", "efeito": "whoosh",
+       "prompt_imagem": "close-up of lighthouse lantern room glowing amber at night, empty, eerie, cinematic, vertical 9:16"},
+      {"fala": "Em 1987, um pescador subiu para descobrir o segredo.", "tipo": "barco", "camera": "aproxima",
+       "prompt_imagem": "lone fisherman silhouette in small boat at night, moonlight on calm sea, distant lighthouse, cinematic, vertical 9:16"},
+      {"fala": "Trezentos degraus.", "tipo": "escada", "efeito": "whoosh",
+       "prompt_imagem": "looking up a spiral stone staircase inside a lighthouse, light at the top, dark, cinematic, vertical 9:16"},
+      {"fala": "No topo, nenhuma lâmpada. Só uma janela.", "tipo": "janela", "figura": false, "camera": "aproxima",
+       "prompt_imagem": "arched window at top of lighthouse, night sky behind foggy glass, empty dark room, cinematic, vertical 9:16"},
+      {"fala": "Do outro lado do vidro, um homem segurava uma lanterna.", "tipo": "janela", "camera": "aproxima", "efeito": "whoosh",
+       "prompt_imagem": "silhouette of a man holding an oil lantern behind a foggy arched window at night, eerie, cinematic, vertical 9:16"},
+      {"fala": "Era ele mesmo. Mais velho.", "tipo": "janela", "camera": "aproxima", "foco": [0.5, 0.42], "efeito": "impacto",
+       "prompt_imagem": "old fisherman face lit by lantern behind foggy glass, looking straight at viewer, cinematic, vertical 9:16"},
+      {"fala": "O velho apontou para o mar e disse: não saia hoje.", "tipo": "barco", "pescador": false, "camera": "afasta",
+       "prompt_imagem": "empty wooden boat tied at a small dock at night, calm sea, distant lighthouse, ominous, vertical 9:16"},
+      {"fala": "Naquela noite, a tempestade levou todos os barcos. Menos o dele.", "tipo": "tempestade", "efeito": "impacto",
+       "prompt_imagem": "violent storm at sea at night, lightning, small boats in giant waves, cinematic, vertical 9:16"},
+      {"fala": "Hoje, é ele quem acende o farol.", "tipo": "farol", "neblina": true, "camera": "afasta",
+       "prompt_imagem": "lighthouse with amber beam in light fog at night, calm, cinematic, vertical 9:16"},
+      {"fala": "E sabe que um dia vai estar do outro lado do vidro.", "tipo": "janela", "camera": "aproxima", "foco": [0.6, 0.55],
+       "prompt_imagem": "lantern light glowing behind a foggy arched window at night, mysterious, cinematic, vertical 9:16"}
+    ]
+  }
+}
