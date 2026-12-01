@@ -7,19 +7,35 @@
  "velocidade": 1.08,
  "humor": "misterio",
  "post": {
-  "titulo": "O farol que acende sozinho há 100 anos",
-  "descricao": "Ninguém mora lá. Não tem energia. Mesmo assim, ele acende toda noite. 🏝️\nConto de ficção do Arquivo Impossível.\n🎙️ Narração e imagens geradas com IA.",
-  "hashtags": [
-   "#conto",
-   "#misterio",
-   "#historias",
-   "#ficcao",
-   "#farol",
-   "#arquivoimpossivel"
-  ]
+  "parte1": {
+   "titulo": "O farol que acende sozinho há 100 anos | Parte 1",
+   "descricao": "Ninguém mora lá. Não tem energia. Mesmo assim, ele acende toda noite. 🏝️\n👉 Parte 2 amanhã, no mesmo horário. Siga o perfil pra não perder.\nConto de ficção do Arquivo Impossível.\n🎙️ Narração e imagens geradas com IA.",
+   "hashtags": [
+    "#conto",
+    "#misterio",
+    "#historias",
+    "#ficcao",
+    "#farol",
+    "#arquivoimpossivel",
+    "#parte1"
+   ]
+  },
+  "parte2": {
+   "titulo": "O farol que acende sozinho há 100 anos | Parte 2",
+   "descricao": "Ninguém mora lá. Não tem energia. Mesmo assim, ele acende toda noite. 🏝️\n👈 Perdeu a Parte 1? Está no perfil (vídeo fixado).\nConto de ficção do Arquivo Impossível.\n🎙️ Narração e imagens geradas com IA.",
+   "hashtags": [
+    "#conto",
+    "#misterio",
+    "#historias",
+    "#ficcao",
+    "#farol",
+    "#arquivoimpossivel",
+    "#parte2"
+   ]
+  }
  },
  "versoes": {
-  "curta": [
+  "parte1_curta": [
    {
     "fala": "Esse farol acende sozinho há cem anos.",
     "tipo": "farol",
@@ -32,72 +48,127 @@
     "perto": true,
     "camera": "sobe",
     "efeito": "whoosh",
-    "prompt_imagem": "close-up of glowing lighthouse lantern room, empty, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "close-up of glowing lighthouse lantern room, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "Em 1987, um pescador subiu para descobrir o segredo.",
+    "fala": "A prefeitura já cortou a energia três vezes. Na mesma noite, ele acendeu de novo.",
+    "tipo": "farol",
+    "camera": "lateral",
+    "prompt_imagem": "lighthouse seen from the shore, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Em 1987, um pescador chamado Tião subiu para descobrir o segredo.",
     "tipo": "barco",
-    "prompt_imagem": "lone fisherman in small boat, distant lighthouse, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "fisherman rowing toward lighthouse island, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
     "fala": "Trezentos degraus.",
     "tipo": "escada",
     "efeito": "whoosh",
-    "prompt_imagem": "looking up a spiral stone staircase, light at the top, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "looking up a spiral stone staircase, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "No meio da subida, ouviu passos descendo. Mas ninguém passou por ele.",
+    "tipo": "escada",
+    "camera": "afasta",
+    "prompt_imagem": "dark spiral staircase, footsteps, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
     "fala": "No topo, nenhuma lâmpada. Só uma janela.",
     "tipo": "janela",
     "figura": false,
-    "prompt_imagem": "arched window at top of lighthouse, foggy glass, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "arched window at top of lighthouse, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "Do outro lado do vidro, um homem segurava uma lanterna.",
+    "fala": "E do outro lado do vidro, um homem segurava uma lanterna.",
     "tipo": "janela",
     "efeito": "whoosh",
-    "prompt_imagem": "silhouette of man holding oil lantern behind foggy window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "man with oil lantern behind foggy window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "Era ele mesmo. Mais velho.",
+    "fala": "Tião chegou mais perto. E viu o rosto dele.",
     "tipo": "janela",
     "foco": [
      0.5,
      0.42
     ],
     "efeito": "impacto",
-    "prompt_imagem": "old fisherman face lit by lantern behind glass, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "face hidden in lantern glare behind glass, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "O velho apontou para o mar e disse: não saia hoje.",
+    "fala": "Segue o perfil pra ver a parte dois.",
+    "tipo": "janela",
+    "foco": [
+     0.5,
+     0.42
+    ],
+    "camera": "afasta",
+    "prompt_imagem": "silhouette behind foggy glass, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   }
+  ],
+  "parte2_curta": [
+   {
+    "fala": "Parte dois. O pescador chegou no topo do farol que acende sozinho.",
+    "tipo": "farol",
+    "camera": "aproxima",
+    "prompt_imagem": "lighthouse on rocky island at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Do outro lado do vidro, um homem com uma lanterna.",
+    "tipo": "janela",
+    "prompt_imagem": "man with oil lantern behind foggy window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Era ele mesmo. Mais velho. Com uma cicatriz no rosto.",
+    "tipo": "janela",
+    "foco": [
+     0.5,
+     0.42
+    ],
+    "efeito": "impacto",
+    "prompt_imagem": "old fisherman face with scar lit by lantern, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "O velho apontou para o mar e mexeu a boca, sem som: não saia amanhã.",
     "tipo": "barco",
     "pescador": false,
     "camera": "afasta",
-    "prompt_imagem": "empty boat at small dock, ominous calm sea, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "empty boat at dock, ominous calm sea, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "Naquela noite, a tempestade levou todos os barcos. Menos o dele.",
+    "fala": "Tião desceu correndo. No dia seguinte, ficou em casa.",
+    "tipo": "farol",
+    "camera": "afasta",
+    "prompt_imagem": "lighthouse at dawn, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Naquela noite, a tempestade levou todos os barcos da vila. Menos o dele.",
     "tipo": "tempestade",
     "efeito": "impacto",
-    "prompt_imagem": "violent storm at sea, lightning, small boats in waves, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "violent storm at sea, boats in giant waves, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "Hoje, é ele quem acende o farol.",
+    "fala": "Hoje, Tião tem oitenta anos. É ele quem cuida do farol.",
     "tipo": "farol",
     "neblina": true,
-    "camera": "afasta",
-    "prompt_imagem": "lighthouse beam in light fog, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "lighthouse in fog, old keeper, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "E sabe que um dia vai estar do outro lado do vidro.",
+    "fala": "E toda noite, ele sobe os trezentos degraus.",
+    "tipo": "escada",
+    "prompt_imagem": "spiral staircase, warm light at the top, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Esperando um jovem pescador com uma lanterna na mão.",
     "tipo": "janela",
     "foco": [
      0.6,
      0.55
     ],
-    "prompt_imagem": "lantern glowing behind foggy arched window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "lantern glowing behind foggy window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    }
   ],
-  "longa": [
+  "parte1_longa": [
    {
     "fala": "Esse farol acende sozinho há cem anos.",
     "tipo": "farol",
@@ -120,22 +191,39 @@
     "fala": "A prefeitura já cortou a energia três vezes. Na mesma noite, ele acendeu de novo.",
     "tipo": "farol",
     "camera": "lateral",
-    "prompt_imagem": "lighthouse seen from the shore at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "prompt_imagem": "lighthouse seen from the shore, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "Em 1987, um pescador chamado Tião decidiu descobrir o segredo.",
+    "fala": "Os pescadores da vila dizem que a luz não serve pra guiar os barcos.",
+    "tipo": "barco",
+    "pescador": false,
+    "prompt_imagem": "fishing boats at night, lighthouse far away, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Serve pra avisar.",
+    "tipo": "farol",
+    "neblina": true,
+    "efeito": "impacto",
+    "prompt_imagem": "lighthouse beam cutting through fog, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Em 1987, um pescador chamado Tião decidiu descobrir o segredo. Ele não acreditava em assombração.",
     "tipo": "barco",
     "prompt_imagem": "fisherman in small boat at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "Ele remou até a ilha à meia-noite, com uma lanterna e muita coragem.",
+    "fala": "Remou até a ilha à meia-noite, com uma lanterna e muita coragem.",
     "tipo": "barco",
     "camera": "aproxima",
-    "prompt_imagem": "fisherman rowing toward lighthouse island, lantern, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "prompt_imagem": "fisherman rowing toward lighthouse, lantern, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
@@ -143,7 +231,7 @@
     "fala": "A porta do farol estava destrancada. Por dentro.",
     "tipo": "corredor",
     "efeito": "whoosh",
-    "prompt_imagem": "inside old lighthouse, dim corridor, door at the end, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "prompt_imagem": "inside old lighthouse, dim corridor, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
@@ -163,10 +251,27 @@
     "pausa": 0.3
    },
    {
-    "fala": "No topo, nenhuma lâmpada. Só uma janela.",
+    "fala": "Lá de cima vinha um cheiro de querosene. E de mar.",
+    "tipo": "escada",
+    "camera": "aproxima",
+    "prompt_imagem": "light at the top of staircase, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "No topo, nenhuma lâmpada. Nenhum mecanismo. Só uma janela.",
     "tipo": "janela",
     "figura": false,
     "prompt_imagem": "arched window at top of lighthouse, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "A luz vinha do outro lado do vidro.",
+    "tipo": "janela",
+    "figura": false,
+    "camera": "aproxima",
+    "prompt_imagem": "light glowing behind foggy glass, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
@@ -179,7 +284,18 @@
     "pausa": 0.3
    },
    {
-    "fala": "Tião chegou mais perto. O homem também.",
+    "fala": "Tião levantou a lanterna. O homem também.",
+    "tipo": "janela",
+    "foco": [
+     0.55,
+     0.5
+    ],
+    "prompt_imagem": "two lanterns raised on both sides of glass, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Tião deu um passo. O homem também.",
     "tipo": "janela",
     "foco": [
      0.5,
@@ -190,31 +306,120 @@
     "pausa": 0.3
    },
    {
-    "fala": "Era ele mesmo. Mais velho. Com uma cicatriz no rosto.",
+    "fala": "Aí a luz bateu no rosto dele. E Tião reconheceu aquele rosto.",
     "tipo": "janela",
     "foco": [
      0.5,
      0.42
     ],
     "efeito": "impacto",
-    "prompt_imagem": "old fisherman face with scar lit by lantern, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "prompt_imagem": "face hidden in lantern glare behind glass, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "O velho apontou para o mar e mexeu a boca, sem som: não saia amanhã.",
+    "fala": "Segue o perfil pra ver a parte dois. Ela chega amanhã.",
+    "tipo": "janela",
+    "foco": [
+     0.5,
+     0.42
+    ],
+    "camera": "afasta",
+    "prompt_imagem": "silhouette behind foggy glass, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   }
+  ],
+  "parte2_longa": [
+   {
+    "fala": "Parte dois. Do outro lado do vidro, no topo do farol, estava o próprio Tião.",
+    "tipo": "janela",
+    "camera": "aproxima",
+    "prompt_imagem": "man with lantern behind foggy window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Mais velho. Cabelo branco. Uma cicatriz atravessando o rosto.",
+    "tipo": "janela",
+    "foco": [
+     0.5,
+     0.42
+    ],
+    "efeito": "impacto",
+    "prompt_imagem": "old fisherman face with scar, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "O velho não disse nada. Só apontou para o mar.",
     "tipo": "barco",
     "pescador": false,
-    "camera": "afasta",
-    "prompt_imagem": "empty boat at dock, ominous calm sea, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "prompt_imagem": "dark sea seen from lighthouse, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "Tião desceu correndo. E no dia seguinte, ficou em casa.",
+    "fala": "E mexeu a boca, devagar, sem som.",
+    "tipo": "janela",
+    "foco": [
+     0.5,
+     0.42
+    ],
+    "prompt_imagem": "old man's lips behind glass, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Não saia amanhã.",
+    "tipo": "janela",
+    "foco": [
+     0.5,
+     0.42
+    ],
+    "efeito": "impacto",
+    "prompt_imagem": "old man's face, warning, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Tião desceu os trezentos degraus correndo. Não olhou pra trás nenhuma vez.",
+    "tipo": "escada",
+    "camera": "afasta",
+    "efeito": "whoosh",
+    "prompt_imagem": "running down spiral staircase, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Ele nunca contou pra ninguém o que viu lá em cima.",
     "tipo": "farol",
     "camera": "afasta",
-    "prompt_imagem": "lighthouse at dawn, calm, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "prompt_imagem": "lighthouse from the shore, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "No dia seguinte, o céu estava limpo. O mar, parado. Perfeito pra pescar.",
+    "tipo": "barco",
+    "pescador": false,
+    "prompt_imagem": "calm sea, clear sky, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Os amigos chamaram. A mulher dele estranhou. Mas Tião ficou em casa.",
+    "tipo": "janela",
+    "figura": false,
+    "prompt_imagem": "house window facing the sea, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Às seis da tarde, o vento virou.",
+    "tipo": "tempestade",
+    "camera": "aproxima",
+    "prompt_imagem": "storm clouds forming over sea, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
@@ -222,7 +427,23 @@
     "fala": "Naquela noite, a tempestade levou todos os barcos da vila. Menos o dele.",
     "tipo": "tempestade",
     "efeito": "impacto",
-    "prompt_imagem": "violent storm at sea, lightning, boats in giant waves, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "prompt_imagem": "violent storm, boats in giant waves, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Os outros pescadores nunca voltaram. Nem os barcos.",
+    "tipo": "barco",
+    "pescador": false,
+    "camera": "afasta",
+    "prompt_imagem": "empty sea after storm, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Desde então, ninguém na vila ri da luz do farol.",
+    "tipo": "farol",
+    "prompt_imagem": "lighthouse beam at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
@@ -235,20 +456,39 @@
     "pausa": 0.3
    },
    {
-    "fala": "Toda noite, ele sobe os trezentos degraus e olha pela janela.",
-    "tipo": "escada",
-    "prompt_imagem": "spiral staircase, warm light at the top, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "fala": "E tem uma cicatriz no rosto, de um acidente que aconteceu muitos anos depois.",
+    "tipo": "janela",
+    "foco": [
+     0.5,
+     0.45
+    ],
+    "prompt_imagem": "old man with scar by window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "Esperando um jovem pescador com uma lanterna na mão.",
+    "fala": "Toda noite, ele sobe os trezentos degraus, acende a lanterna e olha pela janela.",
+    "tipo": "escada",
+    "prompt_imagem": "spiral staircase, light at top, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Esperando um jovem pescador.",
+    "tipo": "barco",
+    "prompt_imagem": "young fisherman rowing at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Porque ele sabe que, um dia, vai ter que estar do outro lado do vidro.",
     "tipo": "janela",
     "foco": [
      0.6,
      0.55
     ],
-    "prompt_imagem": "lantern glowing behind foggy arched window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "efeito": "impacto",
+    "prompt_imagem": "lantern glowing behind foggy window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    }

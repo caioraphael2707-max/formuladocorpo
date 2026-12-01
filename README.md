@@ -6,7 +6,7 @@ YouTube Shorts, Reels e TikTok, sem edição manual: **roteiro → voz → cenas
 ```bash
 bash baixar_modelos.sh                     # 1x: baixa a voz (Kokoro, ~120 MB)
 pip install -r requirements.txt
-python pipeline/produzir.py roteiros/01_farol.json   # curta + longa + textos de postagem em saida/pacotes/01_farol/
+python pipeline/produzir.py roteiros/01_farol.json   # partes 1 e 2 (curta + longa) + textos de postagem em saida/pacotes/01_farol/
 ```
 
 ## Mapa do projeto
@@ -15,7 +15,7 @@ python pipeline/produzir.py roteiros/01_farol.json   # curta + longa + textos de
 |---|---|
 | [docs/01-regras-e-expectativas.md](docs/01-regras-e-expectativas.md) | Regras de monetização checadas (YouTube 2027, TikTok, Instagram) e expectativas honestas |
 | [docs/02-canal.md](docs/02-canal.md) | Identidade do canal **Arquivo Impossível** e as 3 linhas para testar em 2 semanas |
-| [docs/03-roteiros.md](docs/03-roteiros.md) | Os 10 roteiros (curta 30 a 45 s + longa acima de 1 min) em texto corrido |
+| [docs/03-roteiros.md](docs/03-roteiros.md) | As 10 histórias em **Parte 1 + Parte 2** (curta 30 a 45 s + longa acima de 1 min) em texto corrido |
 | [docs/04-fluxo-de-producao.md](docs/04-fluxo-de-producao.md) | Rotina diária e onde encaixar voz, imagem e vídeo de IA |
 | [docs/05-postagem-automatica.md](docs/05-postagem-automatica.md) | Envio automático (API do YouTube), agendadores, configuração e riscos |
 | [docs/06-monetizacao.md](docs/06-monetizacao.md) | Afiliados, publis e produto próprio no Brasil |

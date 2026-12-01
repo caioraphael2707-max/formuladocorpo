@@ -7,19 +7,35 @@
  "velocidade": 1.08,
  "humor": "fantasia",
  "post": {
-  "titulo": "A cidade onde a sua sombra denuncia suas mentiras",
-  "descricao": "Cada mentira, um passo. Quem mente muito fica sem sombra. 👤\nConto de ficção do Arquivo Impossível.\n🎙️ Narração e imagens geradas com IA.",
-  "hashtags": [
-   "#conto",
-   "#fantasia",
-   "#ficcao",
-   "#mundoimaginario",
-   "#historias",
-   "#arquivoimpossivel"
-  ]
+  "parte1": {
+   "titulo": "A cidade onde a sua sombra denuncia suas mentiras | Parte 1",
+   "descricao": "Cada mentira, um passo. Quem mente muito fica sem sombra. 👤\n👉 Parte 2 amanhã, no mesmo horário. Siga o perfil pra não perder.\nConto de ficção do Arquivo Impossível.\n🎙️ Narração e imagens geradas com IA.",
+   "hashtags": [
+    "#conto",
+    "#fantasia",
+    "#ficcao",
+    "#mundoimaginario",
+    "#historias",
+    "#arquivoimpossivel",
+    "#parte1"
+   ]
+  },
+  "parte2": {
+   "titulo": "A cidade onde a sua sombra denuncia suas mentiras | Parte 2",
+   "descricao": "Cada mentira, um passo. Quem mente muito fica sem sombra. 👤\n👈 Perdeu a Parte 1? Está no perfil (vídeo fixado).\nConto de ficção do Arquivo Impossível.\n🎙️ Narração e imagens geradas com IA.",
+   "hashtags": [
+    "#conto",
+    "#fantasia",
+    "#ficcao",
+    "#mundoimaginario",
+    "#historias",
+    "#arquivoimpossivel",
+    "#parte2"
+   ]
+  }
  },
  "versoes": {
-  "curta": [
+  "parte1_curta": [
    {
     "fala": "Existe uma cidade onde ninguém consegue mentir.",
     "tipo": "cidade",
@@ -30,7 +46,7 @@
     "fala": "Toda vez que alguém mente, a própria sombra dá um passo pra longe.",
     "tipo": "corredor",
     "pisca": false,
-    "prompt_imagem": "a shadow stepping away from a person in a corridor, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "shadow stepping away from a person, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
     "fala": "Mentira pequena, um passinho. Mentira grande, ela vai embora de vez.",
@@ -40,27 +56,76 @@
     "prompt_imagem": "shadow walking out a bright door, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "Lá, os vendedores andam com a sombra coladinha no pé.",
+    "fala": "Por isso, lá, as ruas são cheias de lâmpadas.",
     "tipo": "cidade",
-    "prompt_imagem": "market street at night, lanterns, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "streets full of lamps, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Os vendedores andam com a sombra coladinha no pé.",
+    "tipo": "cidade",
+    "camera": "lateral",
+    "prompt_imagem": "market street, lanterns, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
     "fala": "Os políticos? Andam sempre na sombra dos outros.",
     "tipo": "cidade",
-    "camera": "lateral",
+    "camera": "aproxima",
     "prompt_imagem": "people walking in others' shadows, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
     "fala": "Nos casamentos, ninguém diz sim. Os noivos só ficam parados, debaixo da luz.",
     "tipo": "janela",
     "figura": false,
-    "prompt_imagem": "wedding under a bright lamp, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "wedding under bright lamp, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "E as crianças aprendem cedo: quem não tem sombra, não merece confiança.",
-    "tipo": "janela",
-    "figura": false,
-    "prompt_imagem": "child at window, long shadow, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "fala": "Mas tem uma coisa que ninguém conta pros turistas.",
+    "tipo": "corredor",
+    "efeito": "whoosh",
+    "prompt_imagem": "dark alley, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "As sombras que vão embora não somem.",
+    "tipo": "floresta",
+    "efeito": "impacto",
+    "prompt_imagem": "shadows gathering in darkness, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Segue o perfil pra ver a parte dois.",
+    "tipo": "floresta",
+    "camera": "afasta",
+    "prompt_imagem": "dark district of shadows, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   }
+  ],
+  "parte2_curta": [
+   {
+    "fala": "Parte dois. Na cidade onde a sombra foge de quem mente, as sombras não somem.",
+    "tipo": "cidade",
+    "prompt_imagem": "fantasy city at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Elas se juntam num bairro escuro, no fim da cidade.",
+    "tipo": "floresta",
+    "prompt_imagem": "dark district of shadows, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "E à noite, contam umas pras outras todas as mentiras que ouviram.",
+    "tipo": "cidade",
+    "tudo_apagado": true,
+    "prompt_imagem": "dark sleeping city, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Quem passa perto ouve sussurros. E às vezes reconhece a própria voz.",
+    "tipo": "corredor",
+    "pisca": false,
+    "efeito": "whoosh",
+    "prompt_imagem": "whispers in dark alley, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Dizem que lá tem sombra de gente que mentiu uma vez só. E passou a vida inteira procurando por ela.",
+    "tipo": "floresta",
+    "camera": "lateral",
+    "prompt_imagem": "lonely shadow in dark, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
     "fala": "Eu nasci lá. E juro: essa história é verdadeira.",
@@ -69,7 +134,7 @@
      0.5,
      0.45
     ],
-    "prompt_imagem": "silhouette by window, lantern light, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "silhouette by window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
     "fala": "Pronto. Minha sombra acabou de ir embora.",
@@ -78,14 +143,28 @@
     "figura": true,
     "efeito": "impacto",
     "prompt_imagem": "shadow leaving through bright doorway, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Se você ver ela por aí, fala que eu peço desculpa.",
+    "tipo": "corredor",
+    "porta_aberta": true,
+    "prompt_imagem": "empty bright doorway, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    }
   ],
-  "longa": [
+  "parte1_longa": [
    {
     "fala": "Existe uma cidade onde ninguém consegue mentir.",
     "tipo": "cidade",
     "camera": "sobe",
     "prompt_imagem": "fantasy city at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Não é lei. Não é castigo. É a luz. Ninguém sabe quando começou.",
+    "tipo": "cidade",
+    "camera": "lateral",
+    "prompt_imagem": "city of lamps, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
@@ -138,10 +217,19 @@
     "pausa": 0.3
    },
    {
-    "fala": "Nos casamentos, os noivos não dizem sim. Eles só ficam parados, debaixo da luz.",
+    "fala": "Nos casamentos, ninguém diz sim. Os noivos só ficam parados, debaixo da luz.",
     "tipo": "janela",
     "figura": false,
-    "prompt_imagem": "wedding under a bright lamp, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "prompt_imagem": "wedding under bright lamp, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Se as duas sombras ficarem no lugar, todo mundo aplaude.",
+    "tipo": "janela",
+    "figura": false,
+    "camera": "aproxima",
+    "prompt_imagem": "two shadows side by side, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
@@ -149,8 +237,15 @@
     "fala": "E as crianças aprendem cedo: quem não tem sombra, não merece confiança.",
     "tipo": "janela",
     "figura": false,
-    "camera": "aproxima",
     "prompt_imagem": "child at window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Lá, ninguém pergunta se você está bem. Olha pro seu pé.",
+    "tipo": "cidade",
+    "camera": "aproxima",
+    "prompt_imagem": "people looking at feet, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
@@ -158,27 +253,60 @@
     "fala": "Mas tem uma coisa que ninguém conta pros turistas.",
     "tipo": "corredor",
     "efeito": "whoosh",
-    "prompt_imagem": "dark alley corridor, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "prompt_imagem": "dark alley, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "As sombras que vão embora não somem. Elas se juntam num bairro escuro, no fim da cidade.",
+    "fala": "As sombras que vão embora não somem.",
     "tipo": "floresta",
+    "efeito": "impacto",
+    "prompt_imagem": "shadows gathering in darkness, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Elas vão pra algum lugar. E guardam tudo o que ouviram.",
+    "tipo": "floresta",
+    "camera": "lateral",
     "prompt_imagem": "dark district of shadows, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "Dizem que lá tem sombra de gente que mentiu uma vez só. E passou a vida inteira procurando por ela.",
+    "fala": "Segue o perfil pra ver a parte dois.",
     "tipo": "floresta",
-    "camera": "lateral",
-    "prompt_imagem": "lonely shadow in dark forest, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "camera": "afasta",
+    "prompt_imagem": "dark district of shadows, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   }
+  ],
+  "parte2_longa": [
+   {
+    "fala": "Parte dois. Na cidade onde a sombra foge de quem mente, as sombras que vão embora não somem.",
+    "tipo": "cidade",
+    "prompt_imagem": "fantasy city at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "E à noite, quando todo mundo dorme, elas contam umas pras outras todas as mentiras que ouviram.",
+    "fala": "Elas se juntam num bairro escuro, no fim da cidade, onde nenhuma lâmpada funciona.",
+    "tipo": "floresta",
+    "prompt_imagem": "dark district, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Ninguém mora lá. Mas o bairro está sempre cheio.",
+    "tipo": "floresta",
+    "camera": "lateral",
+    "prompt_imagem": "crowd of shadows, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "E à noite, quando todo mundo dorme, as sombras contam umas pras outras todas as mentiras que ouviram.",
     "tipo": "cidade",
     "tudo_apagado": true,
     "prompt_imagem": "dark sleeping city, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
@@ -186,7 +314,67 @@
     "pausa": 0.3
    },
    {
-    "fala": "Eu nasci lá. E juro: essa história é verdadeira.",
+    "fala": "Quem passa perto ouve sussurros. E às vezes reconhece a própria voz.",
+    "tipo": "corredor",
+    "pisca": false,
+    "efeito": "whoosh",
+    "prompt_imagem": "whispers in dark alley, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Dizem que lá tem sombra de gente que mentiu uma vez só. E passou a vida inteira procurando por ela.",
+    "tipo": "floresta",
+    "camera": "lateral",
+    "prompt_imagem": "lonely shadow, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Tem uma senhora que vai lá todo domingo, com uma lanterna.",
+    "tipo": "floresta",
+    "luz": true,
+    "prompt_imagem": "old woman with lantern in dark, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Faz cinquenta anos que ela procura a sombra que perdeu no dia do casamento.",
+    "tipo": "floresta",
+    "luz": true,
+    "camera": "aproxima",
+    "prompt_imagem": "old woman searching, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Ninguém sabe qual foi a mentira. Ela nunca contou.",
+    "tipo": "floresta",
+    "luz": true,
+    "prompt_imagem": "lantern in the dark, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Mas toda vez que ela passa, o bairro inteiro fica em silêncio.",
+    "tipo": "floresta",
+    "luz": true,
+    "camera": "afasta",
+    "efeito": "impacto",
+    "prompt_imagem": "shadows going silent, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Eu nasci lá. Cresci com a sombra grudada no pé, de tanto medo de perder.",
+    "tipo": "janela",
+    "figura": false,
+    "prompt_imagem": "child with long shadow, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "E por isso eu posso te dizer, com certeza:",
     "tipo": "janela",
     "foco": [
      0.5,
@@ -197,12 +385,40 @@
     "pausa": 0.3
    },
    {
-    "fala": "Pronto. Minha sombra acabou de ir embora.",
+    "fala": "Essa história é verdadeira. Cada palavra. Eu juro.",
+    "tipo": "janela",
+    "foco": [
+     0.5,
+     0.45
+    ],
+    "camera": "aproxima",
+    "prompt_imagem": "silhouette, lantern light, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Pronto.",
+    "tipo": "corredor",
+    "pisca": false,
+    "prompt_imagem": "corridor, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Minha sombra acabou de ir embora.",
     "tipo": "corredor",
     "porta_aberta": true,
     "figura": true,
     "efeito": "impacto",
     "prompt_imagem": "shadow leaving through bright doorway, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Se você ver ela por aí, fala que eu peço desculpa.",
+    "tipo": "corredor",
+    "porta_aberta": true,
+    "prompt_imagem": "empty bright doorway, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    }

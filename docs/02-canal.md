@@ -35,10 +35,34 @@ mundos com regras impossíveis. O nome comporta as três linhas sem mudar a marc
 
 ### Como testar (dias 1 a 14)
 - 1 vídeo por dia, o **mesmo vídeo nas 3 plataformas** (Shorts e Reels com a versão curta, TikTok com a longa).
-- Alterne as linhas A → B → C. Em 14 dias, A tem 5 vídeos, B tem 5 e C tem 4.
+- Cada história ocupa 2 dias (Parte 1 e Parte 2, ver abaixo). Alterne as histórias A → B → C. Em 14 dias, são
+  7 histórias: 3 da linha A, 2 da B e 2 da C.
 - **Não julgue pelas views.** Anote, para cada vídeo, depois de 72 horas:
   1. **Retenção média** (% do vídeo assistido) e, no YouTube Shorts, "Escolheram assistir" vs "Deslizaram";
   2. **Compartilhamentos + salvamentos** a cada 1.000 views;
   3. **Novos seguidores** a cada 1.000 views.
 - **Dia 15:** a linha com melhor média nesses 3 números ganha 60% dos vídeos, a 2ª fica com 30% e a 3ª com 10% (ou sai).
   A planilha `calendario/calendario_30_dias.csv` tem colunas para essas métricas.
+
+## Formato em série: Parte 1 + Parte 2
+
+Todas as histórias são publicadas em duas partes, em dias seguidos e no mesmo horário.
+
+**Por que funciona**
+- Quem gostou da Parte 1 tem um motivo concreto para **seguir o perfil** e para **entrar no perfil** atrás da Parte 2.
+  Seguidores importam para destravar a monetização: o TikTok exige 10 mil.
+- No TikTok, cada parte da versão longa tem mais de 1 minuto. São **2 vídeos que contam para o pagamento por história**, em vez de 1.
+- No YouTube, mais Shorts somam mais views para a meta dos 10 milhões, e a compilação semanal junta as histórias inteiras num vídeo longo, que conta horas assistidas.
+
+**Regras para não virar "isca" (o que derruba o formato)**
+1. A Parte 1 precisa **entregar uma história de verdade**, com 3 ou 4 viradas, não só enrolar até o "segue pra ver a parte 2".
+2. A Parte 2 começa com **"Parte dois" + 1 frase de resumo**. O algoritmo mostra a Parte 2 para muita gente que não viu a Parte 1.
+3. A Parte 2 sai **no dia seguinte, sem falta**. Atrasar ou esquecer gera comentários negativos e perda de seguidores.
+4. Quando a Parte 2 sair: **fixe a Parte 1 no perfil** (TikTok e Instagram permitem fixar até 3 vídeos), ligue as duas no
+   YouTube pelo campo "Vídeo relacionado" (se aparecer) e coloque as duas na mesma playlist do TikTok (se a conta tiver a opção).
+5. No vídeo, o selo do topo mostra **"ARQUIVO IMPOSSÍVEL · PARTE 1"** ou **"· PARTE 2"**, e a Parte 1 termina com
+   "Segue o perfil pra ver a parte dois".
+
+**Como saber se está funcionando:** na planilha, compare **visitas ao perfil** e **seguidores por 1.000 views** das Partes 1.
+Se a Parte 2 tiver muito menos views que a Parte 1 (menos de 20% dela), a Parte 1 está prometendo mais do que entrega,
+ou a Parte 2 não está fácil de achar. Depois das 2 semanas, vale testar também algumas histórias **inteiras num vídeo só**, para comparar.

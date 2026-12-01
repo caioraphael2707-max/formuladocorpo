@@ -1,4 +1,4 @@
-"""Junta as versões longas num vídeo de 8 a 12 min para o YouTube, com capítulos.
+"""Junta as histórias completas (Parte 1 + Parte 2, versões longas) num vídeo de YouTube com capítulos.
 
 Vídeos longos contam HORAS ASSISTIDAS para o Programa de Parcerias, o que os Shorts não contam.
 
@@ -36,14 +36,17 @@ def main():
     pacotes = sorted((RAIZ / "saida" / "pacotes").iterdir()) if a.todos else a.pacotes
     videos, capitulos, t = [], [], 0.0
     for p in pacotes:
-        v = p / f"{p.name}_longa.mp4"
-        if not v.exists():
+        partes = [p / f"{p.name}_parte1_longa.mp4", p / f"{p.name}_parte2_longa.mp4"]
+        if not all(v.exists() for v in partes):
+            partes = [p / f"{p.name}_longa.mp4"]  # formato antigo, sem partes
+        if not all(v.exists() for v in partes):
             print(f"pulando {p.name} (sem versão longa)")
             continue
         r = json.loads((RAIZ / "roteiros" / f"{p.name}.json").read_text(encoding="utf-8"))
         capitulos.append(f"{mmss(t)} {r['titulo']}")
-        videos.append(v)
-        t += duracao(v)
+        for v in partes:  # no vídeo longo, a história aparece inteira (parte 1 + parte 2)
+            videos.append(v)
+            t += duracao(v)
     if not videos:
         raise SystemExit("nenhum vídeo encontrado")
     destino = RAIZ / "saida" / "compilacoes" / f"{a.nome}.mp4"

@@ -7,32 +7,59 @@
  "velocidade": 1.08,
  "humor": "scifi",
  "post": {
-  "titulo": "E se a Lua sumisse hoje à noite?",
-  "descricao": "O que mudaria na Terra sem a Lua? 🌕\nFontes: NASA (Moon facts, lunar laser ranging); estudos de Laskar et al. sobre a estabilidade do eixo terrestre.\n🎙️ Narração e imagens geradas com IA.",
-  "hashtags": [
-   "#ese",
-   "#curiosidades",
-   "#ciencia",
-   "#lua",
-   "#astronomia",
-   "#arquivoimpossivel"
-  ]
+  "parte1": {
+   "titulo": "E se a Lua sumisse hoje à noite? | Parte 1",
+   "descricao": "O que mudaria na Terra sem a Lua? 🌕\n👉 Parte 2 amanhã, no mesmo horário. Siga o perfil pra não perder.\nFontes: NASA (Moon facts, Lunar Laser Ranging); Laskar et al. sobre a estabilidade do eixo terrestre.\n🎙️ Narração e imagens geradas com IA.",
+   "hashtags": [
+    "#ese",
+    "#curiosidades",
+    "#ciencia",
+    "#lua",
+    "#astronomia",
+    "#arquivoimpossivel",
+    "#parte1"
+   ]
+  },
+  "parte2": {
+   "titulo": "E se a Lua sumisse hoje à noite? | Parte 2",
+   "descricao": "O que mudaria na Terra sem a Lua? 🌕\n👈 Perdeu a Parte 1? Está no perfil (vídeo fixado).\nFontes: NASA (Moon facts, Lunar Laser Ranging); Laskar et al. sobre a estabilidade do eixo terrestre.\n🎙️ Narração e imagens geradas com IA.",
+   "hashtags": [
+    "#ese",
+    "#curiosidades",
+    "#ciencia",
+    "#lua",
+    "#astronomia",
+    "#arquivoimpossivel",
+    "#parte2"
+   ]
+  }
  },
  "versoes": {
-  "curta": [
+  "parte1_curta": [
    {
     "fala": "E se a Lua sumisse hoje à noite?",
     "tipo": "espaco",
     "lua": true,
     "camera": "aproxima",
-    "prompt_imagem": "the Moon above Earth seen from space, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "the Moon above Earth from space, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Nada de explosão. Ela só some.",
+    "tipo": "espaco",
+    "efeito": "whoosh",
+    "prompt_imagem": "empty space where the Moon was, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
     "fala": "Primeiro, a noite ficaria muito mais escura. Escura de verdade.",
+    "tipo": "floresta",
+    "prompt_imagem": "dark forest without moonlight, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Os eclipses acabariam. Para sempre. O último da história já teria acontecido.",
     "tipo": "espaco",
-    "noite_cidades": true,
-    "efeito": "whoosh",
-    "prompt_imagem": "Earth at night from space, no moon, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "sol": true,
+    "horizonte": 0.62,
+    "prompt_imagem": "last solar eclipse, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
     "fala": "As marés não acabariam, porque o Sol também puxa o mar. Mas ficariam bem menores.",
@@ -41,29 +68,82 @@
     "prompt_imagem": "calm sea at night, low tide, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "Corais e muitos animais que se guiam pela Lua ficariam perdidos.",
+    "fala": "Praias, mangues e portos inteiros mudariam.",
     "tipo": "barco",
     "pescador": false,
     "camera": "afasta",
-    "prompt_imagem": "coral reef at night, moonlight, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "harbor at low tide, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "E o pior viria devagar. Sem a Lua, a inclinação da Terra poderia começar a oscilar.",
+    "fala": "Corais e muitos animais que se guiam pela Lua ficariam perdidos.",
+    "tipo": "floresta",
+    "camera": "lateral",
+    "prompt_imagem": "night animals in the dark, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Mas o maior problema não aparece na primeira noite.",
+    "tipo": "espaco",
+    "horizonte": 0.6,
+    "prompt_imagem": "Earth alone in space, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Ele começa devagar. E muda o planeta inteiro.",
     "tipo": "espaco",
     "horizonte": 0.55,
+    "efeito": "impacto",
     "prompt_imagem": "tilted Earth in space, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "Em milhões de anos, isso bagunçaria as estações.",
+    "fala": "Segue o perfil pra ver a parte dois.",
+    "tipo": "espaco",
+    "horizonte": 0.6,
+    "camera": "afasta",
+    "prompt_imagem": "Earth in space, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   }
+  ],
+  "parte2_curta": [
+   {
+    "fala": "Parte dois. Se a Lua sumisse, o pior não seria a noite escura.",
+    "tipo": "espaco",
+    "lua": true,
+    "prompt_imagem": "the Moon fading from the sky, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "A Lua funciona como um peso que estabiliza a inclinação da Terra.",
+    "tipo": "espaco",
+    "lua": true,
+    "horizonte": 0.55,
+    "prompt_imagem": "Earth and Moon, axis line, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Sem ela, esse eixo poderia oscilar muito mais, ao longo de milhões de anos.",
+    "tipo": "espaco",
+    "horizonte": 0.6,
+    "camera": "lateral",
+    "prompt_imagem": "wobbling Earth, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "E as estações iriam junto. Invernos mais extremos. Climas mudando de lugar.",
     "tipo": "tempestade",
     "prompt_imagem": "extreme storm, chaotic climate, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Marte, que não tem uma lua grande, tem um eixo que já balançou muito mais que o nosso.",
+    "tipo": "espaco",
+    "cor_planeta": [
+     170,
+     80,
+     50
+    ],
+    "horizonte": 0.6,
+    "prompt_imagem": "planet Mars tilted in space, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
     "fala": "Mas o mais estranho é que a Lua já está indo embora.",
     "tipo": "espaco",
     "lua": true,
     "efeito": "impacto",
-    "prompt_imagem": "the Moon drifting away from Earth, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "the Moon drifting away, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
     "fala": "Ela se afasta quase quatro centímetros por ano.",
@@ -80,7 +160,7 @@
     "prompt_imagem": "lonely Moon in dark space, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    }
   ],
-  "longa": [
+  "parte1_longa": [
    {
     "fala": "E se a Lua sumisse hoje à noite?",
     "tipo": "espaco",
@@ -91,18 +171,33 @@
     "pausa": 0.3
    },
    {
-    "fala": "Nada de explosão. Ela só some.",
+    "fala": "Nada de explosão. Nada de pedaços caindo. Ela só some.",
     "tipo": "espaco",
-    "planeta": true,
     "efeito": "whoosh",
     "prompt_imagem": "empty space where the Moon was, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "As noites de lua cheia acabam. O céu fica escuro de verdade.",
+    "fala": "Quem estivesse olhando pro céu veria um buraco escuro no lugar dela.",
+    "tipo": "floresta",
+    "camera": "sobe",
+    "prompt_imagem": "night sky with missing moon, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "E as noites de lua cheia acabam. O céu fica escuro de verdade.",
     "tipo": "floresta",
     "prompt_imagem": "dark forest without moonlight, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Em lugares sem iluminação, você mal veria a própria mão.",
+    "tipo": "floresta",
+    "camera": "aproxima",
+    "prompt_imagem": "hand in total darkness, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
@@ -110,7 +205,7 @@
     "fala": "Os eclipses também acabam. Para sempre.",
     "tipo": "espaco",
     "sol": true,
-    "horizonte": 0.6,
+    "horizonte": 0.62,
     "prompt_imagem": "Sun seen from space, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
@@ -126,40 +221,128 @@
     "pausa": 0.3
    },
    {
-    "fala": "O mar continua subindo e descendo, porque o Sol também puxa a água.",
+    "fala": "Agora, o mar.",
     "tipo": "barco",
     "pescador": false,
-    "prompt_imagem": "calm sea at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "efeito": "whoosh",
+    "prompt_imagem": "night sea, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "Mas as marés ficam bem menores. Praias, mangues e portos mudariam.",
+    "fala": "Muita gente acha que sem a Lua não teria mais maré. Não é bem assim.",
+    "tipo": "barco",
+    "pescador": false,
+    "camera": "lateral",
+    "prompt_imagem": "tide on a beach, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "O Sol também puxa a água. Então o mar continua subindo e descendo.",
+    "tipo": "espaco",
+    "sol": true,
+    "horizonte": 0.62,
+    "prompt_imagem": "Sun pulling the oceans, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Mas as marés ficam bem menores. Menos da metade do que são hoje.",
     "tipo": "barco",
     "pescador": false,
     "camera": "afasta",
-    "prompt_imagem": "harbor at low tide, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "prompt_imagem": "low tide harbor, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "Muitos animais seriam afetados. Corais que soltam ovos na lua cheia. Bichos que se guiam pela luz da noite.",
+    "fala": "Praias, mangues e portos inteiros mudariam.",
+    "tipo": "barco",
+    "pescador": false,
+    "prompt_imagem": "mangrove at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "E muitos animais seriam afetados.",
     "tipo": "floresta",
-    "luz": false,
-    "prompt_imagem": "night animals in dark forest, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "prompt_imagem": "night animals, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "Agora, a parte que quase ninguém sabe.",
+    "fala": "Corais que soltam ovos na lua cheia. Bichos que caçam ou se escondem guiados pela luz da noite.",
+    "tipo": "floresta",
+    "camera": "lateral",
+    "prompt_imagem": "coral spawning, owls at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Tudo isso, em poucos dias.",
     "tipo": "espaco",
+    "noite_cidades": true,
+    "prompt_imagem": "Earth at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Mas o maior problema não aparece na primeira noite. Nem no primeiro ano.",
+    "tipo": "espaco",
+    "horizonte": 0.6,
+    "prompt_imagem": "Earth alone in space, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Ele começa devagar. E muda o planeta inteiro.",
+    "tipo": "espaco",
+    "horizonte": 0.55,
+    "efeito": "impacto",
+    "prompt_imagem": "tilted Earth in space, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Segue o perfil pra ver a parte dois.",
+    "tipo": "espaco",
+    "horizonte": 0.6,
+    "camera": "afasta",
+    "prompt_imagem": "Earth in space, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   }
+  ],
+  "parte2_longa": [
+   {
+    "fala": "Parte dois. Se a Lua sumisse hoje, o pior não seria a noite escura nem as marés menores.",
+    "tipo": "espaco",
+    "lua": true,
+    "prompt_imagem": "the Moon fading, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Seria uma coisa que quase ninguém sabe. E que demora milhões de anos pra aparecer.",
+    "tipo": "espaco",
+    "horizonte": 0.6,
     "efeito": "whoosh",
     "prompt_imagem": "Earth in space, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "A Lua funciona como um peso que estabiliza a inclinação da Terra.",
+    "fala": "A Terra é inclinada. É por isso que existem verão e inverno.",
+    "tipo": "espaco",
+    "sol": true,
+    "horizonte": 0.6,
+    "prompt_imagem": "tilted Earth lit by Sun, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "E a Lua funciona como um peso que segura essa inclinação mais ou menos estável.",
     "tipo": "espaco",
     "lua": true,
     "horizonte": 0.55,
@@ -168,7 +351,7 @@
     "pausa": 0.3
    },
    {
-    "fala": "Sem ela, esse eixo poderia oscilar muito mais ao longo de milhões de anos. E as estações iriam junto.",
+    "fala": "Sem ela, esse eixo poderia oscilar muito mais, ao longo de milhões de anos.",
     "tipo": "espaco",
     "horizonte": 0.6,
     "camera": "lateral",
@@ -177,36 +360,67 @@
     "pausa": 0.3
    },
    {
+    "fala": "E as estações iriam junto.",
+    "tipo": "tempestade",
+    "prompt_imagem": "season chaos, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
     "fala": "Invernos mais extremos. Verões mais longos. Climas mudando de lugar.",
     "tipo": "tempestade",
+    "camera": "afasta",
     "prompt_imagem": "extreme storm, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "E não é exagero. Marte, que não tem uma lua grande, tem um eixo que já balançou muito mais que o nosso.",
+    "fala": "Parece exagero? Olha pra Marte.",
     "tipo": "espaco",
-    "planeta": true,
     "cor_planeta": [
      170,
      80,
      50
     ],
     "horizonte": 0.6,
-    "prompt_imagem": "planet Mars tilted in space, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "efeito": "whoosh",
+    "prompt_imagem": "planet Mars in space, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "E tem um detalhe ainda mais estranho.",
+    "fala": "Marte não tem uma lua grande. E o eixo dele já balançou muito mais que o nosso.",
+    "tipo": "espaco",
+    "cor_planeta": [
+     170,
+     80,
+     50
+    ],
+    "horizonte": 0.55,
+    "camera": "lateral",
+    "prompt_imagem": "Mars tilted, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Os dias também mudariam. Hoje, a Lua freia a rotação da Terra bem devagarinho.",
     "tipo": "espaco",
     "lua": true,
-    "prompt_imagem": "the Moon close-up, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "horizonte": 0.6,
+    "prompt_imagem": "Earth rotating, Moon nearby, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "A Lua já está indo embora.",
+    "fala": "Sem ela, os dias continuariam crescendo, mas muito mais devagar.",
+    "tipo": "espaco",
+    "horizonte": 0.6,
+    "prompt_imagem": "Earth spinning, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Mas o mais estranho é que a Lua já está indo embora.",
     "tipo": "espaco",
     "lua": true,
     "efeito": "impacto",
@@ -215,7 +429,7 @@
     "pausa": 0.3
    },
    {
-    "fala": "Ela se afasta quase quatro centímetros por ano. Mais ou menos a velocidade em que a sua unha cresce.",
+    "fala": "Ela se afasta da Terra quase quatro centímetros por ano.",
     "tipo": "espaco",
     "lua": true,
     "camera": "afasta",
@@ -224,10 +438,28 @@
     "pausa": 0.3
    },
    {
+    "fala": "Mais ou menos a velocidade em que a sua unha cresce.",
+    "tipo": "espaco",
+    "lua": true,
+    "prompt_imagem": "the Moon close-up, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Os cientistas medem isso com laser, mirando espelhos que os astronautas deixaram lá.",
+    "tipo": "espaco",
+    "lua": true,
+    "camera": "aproxima",
+    "prompt_imagem": "laser beam to the Moon, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
     "fala": "Sem pressa. Mas sem voltar.",
     "tipo": "espaco",
     "lua": true,
     "planeta": false,
+    "efeito": "impacto",
     "prompt_imagem": "lonely Moon in dark space, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3

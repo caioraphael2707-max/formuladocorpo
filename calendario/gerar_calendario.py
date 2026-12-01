@@ -66,18 +66,53 @@ IDEIAS = {
            "Um homem dá ré a noite inteira para salvar alguém. E chega antes de conhecer essa pessoa."),
 }
 
-# ordem: dias 1-14 alternam A/B/C (teste); dias 15-30 completam as ideias
-ORDEM = ["01", "05", "08", "02", "06", "09", "03", "07", "10", "04", "18", "24", "11", "19",
-         "12", "25", "20", "13", "26", "14", "21", "27", "15", "28", "22", "16", "29", "23", "17", "30"]
+# ordem das HISTÓRIAS. Cada história ocupa 2 dias: Parte 1 num dia, Parte 2 no dia seguinte, mesmo horário.
+# Dias 1-14 (teste): 7 histórias alternando A/B/C. Dias 15-30: completam as roteirizadas e começam as ideias.
+ORDEM = ["01", "05", "08", "02", "06", "09", "03", "07", "10", "04", "11", "18", "24", "12", "19"]
 
 
 def carregar_roteiros():
     out = {}
     for p in ROTEIROS.glob("*.json"):
         r = json.loads(p.read_text(encoding="utf-8"))
-        if "post" in r:
+        if "parte1" in r.get("post", {}):
             out[p.stem.split("_")[0]] = (p, r)
     return out
+
+
+def linha_dia(i, inicio, num, parte, roteiros):
+    dia = inicio + timedelta(days=i)
+    if num in roteiros:
+        p, r = roteiros[num]
+        linha = r["linha"][0]
+        post = r["post"][f"parte{parte}"]
+        titulo = post["titulo"]
+        desc_linhas = post["descricao"].splitlines()
+        desc = desc_linhas[0]
+        chamada = desc_linhas[1]
+        status = f"pronto: saida/pacotes/{p.stem}/ (parte {parte})"
+        gancho = r["versoes"][f"parte{parte}_curta"][0]["fala"]
+    else:
+        linha, tit, gancho_ideia, virada = IDEIAS[num]
+        titulo = f"{tit} | Parte {parte}"
+        desc = gancho_ideia if parte == 1 else "O final que ninguém espera."
+        chamada = ("👉 Parte 2 amanhã, no mesmo horário. Siga o perfil pra não perder." if parte == 1
+                   else "👈 Perdeu a Parte 1? Está no perfil (vídeo fixado).")
+        gancho = gancho_ideia if parte == 1 else f"Parte dois. {gancho_ideia}"
+        status = "ideia: pedir roteiro"
+    aviso = AVISO_CIENCIA if linha == "B" else AVISO_FICCAO
+    tags = " ".join(TAGS[linha] + [f"#parte{parte}"])
+    fase = "teste (dias 1-14)" if i < 14 else "escala (reponderar no dia 15)"
+    return {
+        "dia": i + 1, "data": dia.isoformat(), "semana": DIAS_SEMANA[dia.weekday()], "fase": fase,
+        "linha": linha, "caso": f"#{num}", "parte": parte, "status": status, "gancho_2s": gancho,
+        "tiktok_18h30_parte_longa": f"{titulo}\n{desc} {chamada}\n{tags} #fyp",
+        "reels_19h_parte_curta": f"{titulo} 👇\n{desc}\n{chamada}\n{aviso}\n{tags}",
+        "shorts_19h30_titulo": f"{titulo} #shorts",
+        "shorts_descricao": f"{desc}\n{chamada}\n{aviso}\n{tags} #shorts",
+        "fixar_no_perfil": "fixar a Parte 1 desta história" if parte == 2 else "",
+        "retencao_%": "", "compart+salv_por_1000": "", "seguidores_por_1000": "", "visitas_perfil": "",
+    }
 
 
 def main():
@@ -88,68 +123,53 @@ def main():
     inicio = date.fromisoformat(a.inicio) if a.inicio else hoje + timedelta(days=(7 - hoje.weekday()) % 7 or 7)
     roteiros = carregar_roteiros()
     linhas = []
-    for i, num in enumerate(ORDEM):
-        dia = inicio + timedelta(days=i)
-        if num in roteiros:
-            p, r = roteiros[num]
-            linha = r["linha"][0]
-            titulo = r["post"]["titulo"]
-            desc = r["post"]["descricao"].splitlines()[0]
-            status = f"roteiro pronto: roteiros/{p.name}"
-            gancho = r["versoes"]["curta"][0]["fala"]
-        else:
-            linha, titulo, gancho, virada = IDEIAS[num]
-            desc = virada.split(".")[0] + "..." if linha != "B" else "A resposta é mais estranha do que parece."
-            status = "ideia: pedir roteiro"
-        aviso = AVISO_CIENCIA if linha == "B" else AVISO_FICCAO
-        tags = " ".join(TAGS[linha])
-        fase = "teste (dias 1-14)" if i < 14 else "escala (reponderar no dia 15)"
-        linhas.append({
-            "dia": i + 1, "data": dia.isoformat(), "semana": DIAS_SEMANA[dia.weekday()], "fase": fase,
-            "linha": linha, "caso": f"#{num}", "status": status, "gancho_2s": gancho,
-            "tiktok_18h30_versao_longa": f"{titulo} | {desc} {tags} #fyp",
-            "reels_19h_versao_curta": f"{titulo} 👇\n{desc}\n{aviso}\n{tags}",
-            "shorts_19h30_versao_curta_titulo": f"{titulo} #shorts",
-            "shorts_descricao": f"{desc}\n{aviso}\n{tags} #shorts",
-            "retencao_%": "", "compart+salv_por_1000": "", "seguidores_por_1000": "",
-        })
-    # compilação longa semanal no YouTube (a partir da semana 3)
+    for k, num in enumerate(ORDEM):
+        for parte in (1, 2):
+            linhas.append(linha_dia(2 * k + parte - 1, inicio, num, parte, roteiros))
+
     extras = []
-    for dia_n in (21, 28):
+    for dia_n, vol in ((21, 1), (28, 2)):
         d = inicio + timedelta(days=dia_n - 1)
-        extras.append({"dia": dia_n, "data": d.isoformat(), "semana": DIAS_SEMANA[d.weekday()], "fase": "vídeo longo",
-                       "linha": "mix", "caso": "compilação", "status": "python pipeline/compilar.py",
-                       "gancho_2s": "Os casos mais estranhos do Arquivo Impossível",
-                       "tiktok_18h30_versao_longa": "", "reels_19h_versao_curta": "",
-                       "shorts_19h30_versao_curta_titulo": f"10 casos impossíveis para assistir no escuro | Arquivo Impossível Vol. {1 if dia_n == 21 else 2}",
-                       "shorts_descricao": "Compilação dos contos e perguntas da semana. Capítulos na descrição. 🎙️ Narração e imagens geradas com IA.",
-                       "retencao_%": "", "compart+salv_por_1000": "", "seguidores_por_1000": ""})
+        extras.append({**{k: "" for k in linhas[0]}, "dia": dia_n, "data": d.isoformat(), "semana": DIAS_SEMANA[d.weekday()],
+                       "fase": "vídeo longo (YouTube)", "linha": "mix", "caso": "compilação",
+                       "status": f"python pipeline/compilar.py --todos --nome vol{vol}",
+                       "gancho_2s": "Histórias completas, Parte 1 e 2 juntas",
+                       "shorts_19h30_titulo": f"Histórias impossíveis completas para assistir no escuro | Arquivo Impossível Vol. {vol}",
+                       "shorts_descricao": "As histórias inteiras (Parte 1 + Parte 2), sem pausa. Capítulos na descrição. 🎙️ Narração e imagens geradas com IA."})
     todas = sorted(linhas + extras, key=lambda x: (x["dia"], x["caso"] == "compilação"))
 
     with (PASTA / "calendario_30_dias.csv").open("w", newline="", encoding="utf-8-sig") as f:
-        w = csv.DictWriter(f, fieldnames=list(todas[0].keys()))
+        w = csv.DictWriter(f, fieldnames=list(linhas[0].keys()))
         w.writeheader()
         w.writerows(todas)
 
-    md = [f"# Calendário de 30 dias: Arquivo Impossível\n",
-          f"Início: **{inicio.strftime('%d/%m/%Y')}** (segunda). Horários de Brasília: TikTok 18h30 (versão longa), "
-          "Reels 19h e Shorts 19h30 (versão curta). Ajuste os horários depois de 2 semanas, pelo painel de "
-          "\"quando seus seguidores estão online\" de cada plataforma.\n",
+    md = ["# Calendário de 30 dias: Arquivo Impossível (formato Parte 1 / Parte 2)\n",
+          f"Início: **{inicio.strftime('%d/%m/%Y')}** (segunda). Cada história ocupa 2 dias: **Parte 1** num dia, "
+          "**Parte 2** no dia seguinte, no mesmo horário. Assim quem gostou da Parte 1 tem um motivo para seguir o perfil "
+          "e voltar no dia seguinte.\n",
+          "Horários de Brasília: TikTok 18h30 (versão longa, acima de 1 min), Reels 19h e Shorts 19h30 (versão curta). "
+          "Ajuste os horários depois de 2 semanas, pelo painel de \"quando seus seguidores estão online\".\n",
           "Linhas: **A** = Contos · **B** = E se...? · **C** = Mundos impossíveis. "
           "Planilha completa, com legendas por plataforma e colunas de métricas: `calendario_30_dias.csv`.\n",
-          "| Dia | Data | Linha | Caso | Título | Gancho (primeiros 2 s) | Status |", "|---|---|---|---|---|---|---|"]
+          "| Dia | Data | Linha | Caso | Parte | Título | Primeira frase | Status |", "|---|---|---|---|---|---|---|---|"]
     for x in todas:
-        titulo = x["shorts_19h30_versao_curta_titulo"].replace(" #shorts", "")
+        titulo = x["shorts_19h30_titulo"].replace(" #shorts", "").replace(" | ", " · ")
         md.append(f"| {x['dia']} | {x['data'][8:]}/{x['data'][5:7]} ({x['semana']}) | {x['linha']} | {x['caso']} | "
-                  f"{titulo} | {x['gancho_2s']} | {x['status']} |")
+                  f"{x['parte']} | {titulo} | {x['gancho_2s']} | {x['status']} |")
+    md.append("\n## Rotina de cada par de dias\n")
+    md.append("- **Dia da Parte 1:** postar nas 3 redes. Responder comentários com \"amanhã sai a parte 2 👀\".")
+    md.append("- **Dia da Parte 2:** postar nas 3 redes; **fixar a Parte 1 no topo do perfil** (TikTok e Instagram permitem fixar até 3 vídeos); "
+              "no YouTube, ligar a Parte 2 à Parte 1 pelo campo \"Vídeo relacionado\" (se aparecer); "
+              "no TikTok, colocar as duas partes na mesma playlist (se a conta tiver a opção).")
+    md.append("- Na planilha, compare **visitas ao perfil** e **seguidores por 1.000 views** da Parte 1: é o que mostra se o formato está funcionando.")
     md.append("\n## Hashtags por linha\n")
     for k, v in TAGS.items():
-        md.append(f"- **{k}:** {' '.join(v)}")
-    md.append("\nUse de 3 a 6 hashtags. Mais do que isso não ajuda e pode parecer spam. "
-              "Some 1 ou 2 hashtags específicas do tema (ex.: #farol, #lua).")
-    md.append("\n## Ideias 11 a 30 (roteiros a escrever)\n")
+        md.append(f"- **{k}:** {' '.join(v)} + #parte1 ou #parte2")
+    md.append("\nUse de 3 a 6 hashtags principais. Mais do que isso não ajuda. Some 1 ou 2 específicas do tema (ex.: #farol, #lua).")
+    md.append("\n## Ideias novas (roteiros a escrever, também em 2 partes)\n")
     for num, (lin, tit, gan, vir) in IDEIAS.items():
-        md.append(f"- **#{num} ({lin}) {tit}.** Gancho: \"{gan}\" Virada: {vir}")
+        usada = " *(no calendário)*" if num in ORDEM else ""
+        md.append(f"- **#{num} ({lin}) {tit}.**{usada} Gancho: \"{gan}\" Virada: {vir}")
     (PASTA / "calendario_30_dias.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print(f"calendário gerado a partir de {inicio}: {len(todas)} linhas")
 

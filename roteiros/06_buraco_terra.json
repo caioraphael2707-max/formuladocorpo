@@ -7,71 +7,149 @@
  "velocidade": 1.08,
  "humor": "scifi",
  "post": {
-  "titulo": "E se você pulasse num buraco que atravessa a Terra?",
-  "descricao": "Do Brasil até o outro lado do planeta em uns 40 minutos. 🌍\nFontes: cálculo clássico do 'trem gravitacional' (Klotz, American Journal of Physics, 2015); poço de Kola (12,2 km).\n🎙️ Narração e imagens geradas com IA.",
-  "hashtags": [
-   "#ese",
-   "#curiosidades",
-   "#ciencia",
-   "#fisica",
-   "#terra",
-   "#arquivoimpossivel"
-  ]
+  "parte1": {
+   "titulo": "E se você pulasse num buraco que atravessa a Terra? | Parte 1",
+   "descricao": "De São Paulo até o outro lado do planeta em uns 40 minutos. 🌍\n👉 Parte 2 amanhã, no mesmo horário. Siga o perfil pra não perder.\nFontes: cálculo do 'trem gravitacional' (Klotz, American Journal of Physics, 2015); poço superprofundo de Kola (12,2 km).\n🎙️ Narração e imagens geradas com IA.",
+   "hashtags": [
+    "#ese",
+    "#curiosidades",
+    "#ciencia",
+    "#fisica",
+    "#terra",
+    "#arquivoimpossivel",
+    "#parte1"
+   ]
+  },
+  "parte2": {
+   "titulo": "E se você pulasse num buraco que atravessa a Terra? | Parte 2",
+   "descricao": "De São Paulo até o outro lado do planeta em uns 40 minutos. 🌍\n👈 Perdeu a Parte 1? Está no perfil (vídeo fixado).\nFontes: cálculo do 'trem gravitacional' (Klotz, American Journal of Physics, 2015); poço superprofundo de Kola (12,2 km).\n🎙️ Narração e imagens geradas com IA.",
+   "hashtags": [
+    "#ese",
+    "#curiosidades",
+    "#ciencia",
+    "#fisica",
+    "#terra",
+    "#arquivoimpossivel",
+    "#parte2"
+   ]
+  }
  },
  "versoes": {
-  "curta": [
+  "parte1_curta": [
    {
     "fala": "E se você pulasse num buraco que atravessa a Terra inteira?",
     "tipo": "escada",
-    "prompt_imagem": "deep vertical tunnel into the Earth, light far below, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "deep vertical tunnel into the Earth, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "Do Brasil, você sairia no meio do Oceano Pacífico, ao sul do Japão.",
+    "fala": "De São Paulo, você sairia no meio do Oceano Pacífico, ao sul do Japão.",
     "tipo": "espaco",
     "horizonte": 0.55,
     "prompt_imagem": "Earth from space, Pacific Ocean, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "Você cairia cada vez mais rápido. Passaria de vinte e oito mil quilômetros por hora.",
+    "fala": "São quase treze mil quilômetros de queda.",
     "tipo": "escada",
-    "efeito": "whoosh",
-    "prompt_imagem": "falling down a glowing tunnel, speed, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "camera": "aproxima",
+    "prompt_imagem": "tunnel depth, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "No centro da Terra, quase tão quente quanto a superfície do Sol, você flutuaria. Sem peso nenhum.",
+    "fala": "Vamos fingir que o calor e a pressão não existem. Você pula.",
+    "tipo": "escada",
+    "efeito": "whoosh",
+    "prompt_imagem": "person jumping into tunnel, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Você cai cada vez mais rápido.",
+    "tipo": "escada",
+    "camera": "aproxima",
+    "prompt_imagem": "falling down tunnel, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Passa de vinte e oito mil quilômetros por hora.",
+    "tipo": "escada",
+    "efeito": "whoosh",
+    "prompt_imagem": "speed lines in tunnel, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "No centro da Terra, acontece uma coisa estranha. Você flutua. Peso zero.",
     "tipo": "espaco",
     "sol": true,
     "planeta": false,
-    "prompt_imagem": "molten glowing core, floating person silhouette, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "efeito": "impacto",
+    "prompt_imagem": "floating figure in glowing core, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "Depois começaria a subir, perdendo velocidade, até chegar do outro lado.",
+    "fala": "Mas o mais estranho é o que acontece quando você chega do outro lado.",
     "tipo": "escada",
     "camera": "afasta",
     "prompt_imagem": "tunnel exit with sky light, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "Em uns quarenta minutos.",
+    "fala": "Segue o perfil pra ver a parte dois.",
+    "tipo": "escada",
+    "prompt_imagem": "tunnel, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   }
+  ],
+  "parte2_curta": [
+   {
+    "fala": "Parte dois. Você pulou num buraco que atravessa a Terra, e flutuou no centro do planeta.",
+    "tipo": "espaco",
+    "sol": true,
+    "planeta": false,
+    "prompt_imagem": "floating figure in glowing core, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Depois, começa a subir. Cada vez mais devagar.",
+    "tipo": "escada",
+    "camera": "afasta",
+    "prompt_imagem": "rising through tunnel, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "E uns quarenta minutos depois do pulo, chega do outro lado. Parado. No ar.",
     "tipo": "espaco",
     "horizonte": 0.6,
     "efeito": "impacto",
-    "prompt_imagem": "Earth from space, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "person at tunnel exit above ocean, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "Se ninguém te segurasse lá, você cairia de volta. E ficaria indo e voltando pra sempre.",
+    "fala": "Se ninguém te segurar, você cai de novo.",
+    "tipo": "escada",
+    "efeito": "whoosh",
+    "prompt_imagem": "falling again, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "E vai e volta, pra sempre, como um pêndulo. Uns oitenta minutos a cada ida e volta.",
     "tipo": "escada",
     "prompt_imagem": "endless tunnel, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "A menos que o ar te freasse. Aí você pararia exatamente no centro da Terra.",
+    "fala": "Mas, no mundo real, o ar ia te frear a cada viagem.",
+    "tipo": "escada",
+    "camera": "afasta",
+    "prompt_imagem": "tunnel with air currents, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Cada ida ficaria um pouco mais curta.",
+    "tipo": "escada",
+    "prompt_imagem": "tunnel, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Até que um dia, você pararia de vez.",
+    "tipo": "escada",
+    "camera": "aproxima",
+    "prompt_imagem": "tunnel center, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Exatamente no centro da Terra.",
     "tipo": "espaco",
     "sol": true,
     "planeta": false,
     "efeito": "impacto",
-    "prompt_imagem": "figure floating in glowing core, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "figure floating still in glowing core, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    }
   ],
-  "longa": [
+  "parte1_longa": [
    {
     "fala": "E se você pulasse num buraco que atravessa a Terra inteira?",
     "tipo": "escada",
@@ -80,7 +158,7 @@
     "pausa": 0.3
    },
    {
-    "fala": "Do Brasil, você sairia no meio do Oceano Pacífico, ao sul do Japão.",
+    "fala": "De São Paulo, você sairia no meio do Oceano Pacífico, ao sul do Japão.",
     "tipo": "espaco",
     "horizonte": 0.55,
     "prompt_imagem": "Earth from space, Pacific Ocean, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
@@ -103,10 +181,18 @@
     "pausa": 0.3
    },
    {
-    "fala": "Vamos fingir que o calor e a pressão não existem. Você pula.",
+    "fala": "Levaram quase vinte anos pra chegar lá. E pararam porque a rocha estava quente demais.",
+    "tipo": "cidade",
+    "camera": "aproxima",
+    "prompt_imagem": "abandoned drilling site, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Mas vamos fingir que o calor e a pressão não existem.",
     "tipo": "escada",
     "efeito": "whoosh",
-    "prompt_imagem": "person jumping into tunnel, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "prompt_imagem": "tunnel into Earth, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
@@ -119,23 +205,54 @@
     "pausa": 0.3
    },
    {
-    "fala": "Nos primeiros minutos, você cai cada vez mais rápido.",
+    "fala": "Você pula.",
     "tipo": "escada",
-    "camera": "aproxima",
-    "prompt_imagem": "falling down tunnel, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "efeito": "impacto",
+    "prompt_imagem": "person jumping into tunnel, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "Passa de vinte e oito mil quilômetros por hora. Mais rápido que qualquer bala.",
+    "fala": "No primeiro segundo, nada de especial. É como pular de um trampolim.",
     "tipo": "escada",
+    "camera": "aproxima",
+    "prompt_imagem": "falling, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Mas você não para de acelerar.",
+    "tipo": "escada",
+    "prompt_imagem": "falling faster, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Em um minuto, você já está mais rápido que um avião.",
+    "tipo": "escada",
+    "camera": "aproxima",
     "efeito": "whoosh",
     "prompt_imagem": "speed lines in tunnel, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "No centro da Terra, quase tão quente quanto a superfície do Sol, acontece uma coisa estranha.",
+    "fala": "Em uns vinte minutos, passa de vinte e oito mil quilômetros por hora.",
+    "tipo": "escada",
+    "prompt_imagem": "extreme speed, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Mais rápido que qualquer bala já disparada.",
+    "tipo": "escada",
+    "camera": "aproxima",
+    "prompt_imagem": "blur of speed, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "E aí você chega no centro da Terra.",
     "tipo": "espaco",
     "sol": true,
     "planeta": false,
@@ -144,41 +261,155 @@
     "pausa": 0.3
    },
    {
-    "fala": "Você flutua. A Terra te puxa igual pra todos os lados. Peso zero.",
+    "fala": "Um lugar quase tão quente quanto a superfície do Sol.",
     "tipo": "espaco",
     "sol": true,
     "planeta": false,
     "camera": "aproxima",
+    "prompt_imagem": "molten core glow, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "E lá acontece uma coisa estranha. Você flutua. Peso zero.",
+    "tipo": "espaco",
+    "sol": true,
+    "planeta": false,
     "efeito": "impacto",
     "prompt_imagem": "floating figure in the core, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "Depois, você começa a subir, cada vez mais devagar.",
+    "fala": "Mas o mais estranho é o que acontece quando você chega do outro lado.",
     "tipo": "escada",
     "camera": "afasta",
+    "prompt_imagem": "tunnel exit with sky light, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Segue o perfil pra ver a parte dois.",
+    "tipo": "escada",
+    "prompt_imagem": "tunnel, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   }
+  ],
+  "parte2_longa": [
+   {
+    "fala": "Parte dois. Você pulou num buraco que atravessa a Terra, e passou pelo centro do planeta flutuando.",
+    "tipo": "espaco",
+    "sol": true,
+    "planeta": false,
+    "prompt_imagem": "floating figure in glowing core, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Agora começa a subida.",
+    "tipo": "escada",
+    "camera": "afasta",
+    "efeito": "whoosh",
     "prompt_imagem": "rising through tunnel, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "E uns quarenta minutos depois do pulo, chega do outro lado. Parado. No ar.",
+    "fala": "A mesma gravidade que te acelerou agora te freia.",
+    "tipo": "escada",
+    "prompt_imagem": "tunnel, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Você vai ficando cada vez mais devagar.",
+    "tipo": "escada",
+    "camera": "afasta",
+    "prompt_imagem": "slowing in tunnel, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Como uma bola jogada pra cima, perdendo força.",
+    "tipo": "escada",
+    "prompt_imagem": "ball thrown upward, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "E uns quarenta minutos depois do pulo, chega do outro lado.",
     "tipo": "espaco",
     "horizonte": 0.6,
+    "prompt_imagem": "Earth, Pacific Ocean, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Parado. No ar. Bem na boca do buraco. Por um instante.",
+    "tipo": "espaco",
+    "horizonte": 0.6,
+    "efeito": "impacto",
     "prompt_imagem": "person at tunnel exit above ocean, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "Se ninguém te segurar, você cai de novo. E vai e volta, pra sempre, como um pêndulo.",
+    "fala": "Se alguém te segurar, você chegou. Do outro lado do mundo, sem gastar nada.",
+    "tipo": "espaco",
+    "horizonte": 0.55,
+    "prompt_imagem": "hand catching person at hole, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Inclusive, tem cientistas que já calcularam trens que funcionariam assim.",
+    "tipo": "cidade",
+    "prompt_imagem": "futuristic train tunnel, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Sem motor, sem combustível. Só a gravidade.",
+    "tipo": "escada",
+    "prompt_imagem": "gravity train tunnel, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Mas se ninguém te segurar, você cai de novo.",
+    "tipo": "escada",
+    "efeito": "whoosh",
+    "prompt_imagem": "falling again, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "E faz a viagem de volta. Mais quarenta minutos.",
+    "tipo": "escada",
+    "camera": "aproxima",
+    "prompt_imagem": "tunnel, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "E vai e volta, pra sempre, como um pêndulo.",
     "tipo": "escada",
     "prompt_imagem": "endless tunnel, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "Mas no mundo real, o ar ia te frear a cada viagem.",
+    "fala": "São Paulo, Pacífico. São Paulo, Pacífico.",
+    "tipo": "espaco",
+    "horizonte": 0.6,
+    "camera": "lateral",
+    "prompt_imagem": "Earth spinning, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Só que, no mundo real, o buraco teria ar. E o ar ia te frear a cada viagem.",
     "tipo": "escada",
     "camera": "afasta",
     "prompt_imagem": "tunnel with air currents, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
@@ -186,14 +417,22 @@
     "pausa": 0.3
    },
    {
-    "fala": "Cada ida ficaria um pouco mais curta.",
+    "fala": "Cada ida ficaria um pouco mais curta. Você não chegaria mais na boca do buraco.",
     "tipo": "escada",
     "prompt_imagem": "tunnel, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "Até que, um dia, você pararia de vez. Exatamente no centro da Terra.",
+    "fala": "Até que, um dia, você pararia de vez. Sem tocar em nenhuma parede.",
+    "tipo": "escada",
+    "camera": "aproxima",
+    "prompt_imagem": "tunnel center, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Exatamente no centro da Terra. Flutuando. Pra sempre.",
     "tipo": "espaco",
     "sol": true,
     "planeta": false,

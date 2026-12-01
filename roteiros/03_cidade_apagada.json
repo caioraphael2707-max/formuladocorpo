@@ -7,24 +7,40 @@
  "velocidade": 1.08,
  "humor": "misterio",
  "post": {
-  "titulo": "A cidade que apaga às 23h. Menos uma janela",
-  "descricao": "Todas as luzes apagam ao mesmo tempo. Só uma janela fica acesa. 🌃\nConto de ficção do Arquivo Impossível.\n🎙️ Narração e imagens geradas com IA.",
-  "hashtags": [
-   "#conto",
-   "#misterio",
-   "#suspense",
-   "#historias",
-   "#ficcao",
-   "#arquivoimpossivel"
-  ]
+  "parte1": {
+   "titulo": "A cidade que apaga às 23h. Menos uma janela | Parte 1",
+   "descricao": "Todas as luzes apagam ao mesmo tempo. Só uma janela fica acesa. 🌃\n👉 Parte 2 amanhã, no mesmo horário. Siga o perfil pra não perder.\nConto de ficção do Arquivo Impossível.\n🎙️ Narração e imagens geradas com IA.",
+   "hashtags": [
+    "#conto",
+    "#misterio",
+    "#suspense",
+    "#historias",
+    "#ficcao",
+    "#arquivoimpossivel",
+    "#parte1"
+   ]
+  },
+  "parte2": {
+   "titulo": "A cidade que apaga às 23h. Menos uma janela | Parte 2",
+   "descricao": "Todas as luzes apagam ao mesmo tempo. Só uma janela fica acesa. 🌃\n👈 Perdeu a Parte 1? Está no perfil (vídeo fixado).\nConto de ficção do Arquivo Impossível.\n🎙️ Narração e imagens geradas com IA.",
+   "hashtags": [
+    "#conto",
+    "#misterio",
+    "#suspense",
+    "#historias",
+    "#ficcao",
+    "#arquivoimpossivel",
+    "#parte2"
+   ]
+  }
  },
  "versoes": {
-  "curta": [
+  "parte1_curta": [
    {
     "fala": "Nessa cidade, todas as luzes apagam às onze da noite. Todas.",
     "tipo": "cidade",
     "apagando": true,
-    "prompt_imagem": "city skyline lights going out at once, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "city lights going out at once, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
     "fala": "Não é lei. Não é falta de energia. Ninguém sabe por quê.",
@@ -34,56 +50,99 @@
     "prompt_imagem": "pitch-dark city under stars, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "Só uma janela continua acesa. No prédio mais alto.",
+    "fala": "Só uma janela continua acesa. No último andar do prédio mais alto.",
     "tipo": "cidade",
     "tudo_apagado": true,
     "uma_janela": true,
     "efeito": "whoosh",
-    "prompt_imagem": "dark city with one lit window high up, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "one lit window high up, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "Ninguém mora lá desde 1979. Ontem, eu subi.",
+    "fala": "E toda noite, a cortina se mexe.",
+    "tipo": "cidade",
+    "tudo_apagado": true,
+    "uma_janela": true,
+    "camera": "aproxima",
+    "prompt_imagem": "curtain moving in lit window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Ninguém mora lá desde 1979.",
+    "tipo": "cidade",
+    "tudo_apagado": true,
+    "uma_janela": true,
+    "prompt_imagem": "tall dark building, lit window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Ontem, eu decidi subir. Vinte andares de escada, no escuro.",
     "tipo": "escada",
     "efeito": "whoosh",
-    "prompt_imagem": "dark stairwell seen from below, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "dark stairwell from below, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "Vinte andares. A porta estava aberta.",
+    "fala": "No décimo, ouvi alguém subindo atrás de mim. Quando parei, os passos pararam também.",
+    "tipo": "escada",
+    "camera": "afasta",
+    "prompt_imagem": "dark stairwell, footsteps behind, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Lá em cima, a porta estava aberta. Como se alguém me esperasse.",
     "tipo": "corredor",
     "porta_aberta": true,
-    "prompt_imagem": "open door at end of dark corridor, light inside, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "efeito": "impacto",
+    "prompt_imagem": "open door at end of dark corridor, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "Como se alguém me esperasse.",
+    "fala": "Segue o perfil pra ver a parte dois.",
     "tipo": "corredor",
     "porta_aberta": true,
     "camera": "aproxima",
     "prompt_imagem": "open door, light inside, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   }
+  ],
+  "parte2_curta": [
+   {
+    "fala": "Parte dois. Eu subi até a única janela acesa da cidade, e a porta estava aberta.",
+    "tipo": "corredor",
+    "porta_aberta": true,
+    "prompt_imagem": "open door at end of dark corridor, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
     "fala": "Lá dentro, só uma cadeira, virada pra janela. E um binóculo.",
     "tipo": "janela",
     "figura": false,
-    "prompt_imagem": "empty room, chair facing window, binoculars, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "empty room, chair facing window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "Eu olhei pelo binóculo, pra cidade escura lá embaixo.",
+    "fala": "No chão, centenas de folhas. Datas. Horários. E o meu endereço.",
+    "tipo": "corredor",
+    "estantes": true,
+    "pisca": false,
+    "prompt_imagem": "papers scattered on floor, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Eu sentei. Olhei pelo binóculo pra cidade apagada.",
     "tipo": "cidade",
     "tudo_apagado": true,
     "camera": "aproxima",
-    "prompt_imagem": "dark city seen through binoculars, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+    "prompt_imagem": "dark city through binoculars, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "E vi a única outra janela acesa.",
+    "fala": "E vi outra janela acesa. Pela primeira vez em quarenta anos.",
     "tipo": "cidade",
     "tudo_apagado": true,
     "uma_janela": true,
-    "camera": "aproxima",
     "efeito": "impacto",
     "prompt_imagem": "a single lit window far away, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    },
    {
-    "fala": "Era a minha. E tinha alguém lá dentro, olhando pra cá.",
+    "fala": "Era a minha.",
+    "tipo": "janela",
+    "figura": false,
+    "camera": "aproxima",
+    "prompt_imagem": "bedroom window lit at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "E tinha alguém lá dentro. Sentado numa cadeira. Olhando pra cá. Com um binóculo.",
     "tipo": "janela",
     "foco": [
      0.5,
@@ -91,9 +150,23 @@
     ],
     "efeito": "impacto",
     "prompt_imagem": "silhouette in window holding binoculars, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Atrás de mim, a porta se fechou. E a luz da minha janela apagou.",
+    "tipo": "corredor",
+    "camera": "afasta",
+    "prompt_imagem": "door closing in dark corridor, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
+   },
+   {
+    "fala": "Agora, a única janela acesa da cidade é esta.",
+    "tipo": "cidade",
+    "tudo_apagado": true,
+    "uma_janela": true,
+    "efeito": "impacto",
+    "prompt_imagem": "one lit window in dark city, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
    }
   ],
-  "longa": [
+  "parte1_longa": [
    {
     "fala": "Nessa cidade, todas as luzes apagam às onze da noite. Todas, ao mesmo tempo.",
     "tipo": "cidade",
@@ -120,12 +193,20 @@
     "pausa": 0.3
    },
    {
+    "fala": "As pessoas aprenderam a jantar cedo e dormir no escuro.",
+    "tipo": "cidade",
+    "tudo_apagado": true,
+    "prompt_imagem": "sleeping dark city, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
     "fala": "Só uma janela fica acesa. No último andar do prédio mais alto.",
     "tipo": "cidade",
     "tudo_apagado": true,
     "uma_janela": true,
     "efeito": "whoosh",
-    "prompt_imagem": "one lit window high up in dark city, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "prompt_imagem": "one lit window high up, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
@@ -144,13 +225,12 @@
     "tipo": "cidade",
     "tudo_apagado": true,
     "uma_janela": true,
-    "camera": "aproxima",
     "prompt_imagem": "tall dark building, lit window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "Eu cresci olhando pra aquela janela. E ontem, decidi subir.",
+    "fala": "Eu cresci olhando pra aquela janela. Minha avó dizia pra nunca olhar por muito tempo.",
     "tipo": "janela",
     "figura": false,
     "prompt_imagem": "child's bedroom window at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
@@ -158,15 +238,41 @@
     "pausa": 0.3
    },
    {
-    "fala": "Vinte andares de escada, no escuro.",
-    "tipo": "escada",
+    "fala": "Ontem, eu decidi subir.",
+    "tipo": "cidade",
+    "tudo_apagado": true,
+    "uma_janela": true,
+    "camera": "sobe",
+    "prompt_imagem": "looking up at tall building, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "O porteiro só me entregou uma lanterna. E disse: ela não vai funcionar.",
+    "tipo": "corredor",
+    "pisca": false,
+    "prompt_imagem": "old doorman in dark lobby, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Não funcionou.",
+    "tipo": "corredor",
+    "pisca": false,
     "efeito": "whoosh",
+    "prompt_imagem": "dead flashlight in the dark, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Vinte andares de escada, no escuro, tateando a parede.",
+    "tipo": "escada",
     "prompt_imagem": "dark stairwell from below, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "No décimo andar, ouvi alguém subindo atrás de mim. Quando parei, os passos pararam também.",
+    "fala": "No décimo andar, ouvi alguém subindo atrás de mim.",
     "tipo": "escada",
     "camera": "afasta",
     "prompt_imagem": "dark stairwell, footsteps behind, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
@@ -174,10 +280,54 @@
     "pausa": 0.3
    },
    {
-    "fala": "A porta estava aberta. Como se alguém me esperasse.",
+    "fala": "Quando parei, os passos pararam também.",
+    "tipo": "escada",
+    "prompt_imagem": "dark stairwell, silence, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Quando voltei a subir, eles voltaram. Um degrau atrás.",
+    "tipo": "escada",
+    "camera": "aproxima",
+    "prompt_imagem": "shadow one step behind on stairs, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Lá em cima, no fim do corredor, a porta estava aberta. Como se alguém me esperasse.",
     "tipo": "corredor",
     "porta_aberta": true,
+    "efeito": "impacto",
     "prompt_imagem": "open door at end of dark corridor, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Segue o perfil pra ver a parte dois. Amanhã eu conto o que tinha lá dentro.",
+    "tipo": "corredor",
+    "porta_aberta": true,
+    "camera": "aproxima",
+    "prompt_imagem": "open door, light inside, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   }
+  ],
+  "parte2_longa": [
+   {
+    "fala": "Parte dois. Eu subi vinte andares no escuro até a única janela acesa da cidade.",
+    "tipo": "cidade",
+    "tudo_apagado": true,
+    "uma_janela": true,
+    "prompt_imagem": "one lit window in dark city, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "A porta estava aberta. Os passos atrás de mim tinham sumido.",
+    "tipo": "corredor",
+    "porta_aberta": true,
+    "prompt_imagem": "open door at end of corridor, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
@@ -185,17 +335,27 @@
     "fala": "Lá dentro, nenhum móvel. Só uma cadeira virada pra janela. E um binóculo.",
     "tipo": "janela",
     "figura": false,
-    "camera": "aproxima",
     "prompt_imagem": "empty room, chair facing window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "No chão, centenas de folhas. Datas, horários. E o meu endereço.",
+    "fala": "No chão, centenas de folhas com anotações.",
     "tipo": "corredor",
     "estantes": true,
     "pisca": false,
-    "prompt_imagem": "papers scattered on floor, notes, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "prompt_imagem": "papers scattered on floor, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Datas. Horários. E o meu endereço. Escrito com a minha letra.",
+    "tipo": "corredor",
+    "estantes": true,
+    "pisca": false,
+    "camera": "aproxima",
+    "efeito": "impacto",
+    "prompt_imagem": "handwritten address on paper, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
@@ -209,11 +369,28 @@
     "pausa": 0.3
    },
    {
-    "fala": "E vi outra janela acesa. Pela primeira vez em quarenta anos.",
+    "fala": "Nada. Só escuro. Quilômetros de escuro.",
+    "tipo": "cidade",
+    "tudo_apagado": true,
+    "camera": "lateral",
+    "prompt_imagem": "endless dark city, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Dava pra ouvir a cidade respirando, de tão quieta.",
+    "tipo": "cidade",
+    "tudo_apagado": true,
+    "prompt_imagem": "silent dark city, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Até que eu vi outra janela acesa. Pela primeira vez em quarenta anos.",
     "tipo": "cidade",
     "tudo_apagado": true,
     "uma_janela": true,
-    "efeito": "impacto",
+    "efeito": "whoosh",
     "prompt_imagem": "a single lit window far away, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
@@ -223,19 +400,79 @@
     "tipo": "janela",
     "figura": false,
     "camera": "aproxima",
+    "efeito": "impacto",
     "prompt_imagem": "bedroom window lit at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    },
    {
-    "fala": "E tinha alguém lá dentro. Sentado numa cadeira. Olhando pra cá. Com um binóculo.",
+    "fala": "E tinha alguém lá dentro. Sentado numa cadeira. Olhando pra cá.",
+    "tipo": "janela",
+    "foco": [
+     0.5,
+     0.45
+    ],
+    "prompt_imagem": "silhouette in window, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Com um binóculo.",
+    "tipo": "janela",
+    "foco": [
+     0.5,
+     0.42
+    ],
+    "camera": "aproxima",
+    "prompt_imagem": "silhouette holding binoculars, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Eu levantei. Ele levantou. Eu acenei. Ele acenou. Mas ele fez antes de mim.",
+    "tipo": "janela",
+    "foco": [
+     0.5,
+     0.45
+    ],
+    "prompt_imagem": "two silhouettes waving, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Aí, atrás de mim, a porta se fechou sozinha.",
+    "tipo": "corredor",
+    "efeito": "impacto",
+    "prompt_imagem": "door slamming shut, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "E a luz da minha janela, lá embaixo, apagou.",
+    "tipo": "cidade",
+    "tudo_apagado": true,
+    "prompt_imagem": "city completely dark, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "Hoje, a única janela acesa da cidade é esta.",
+    "tipo": "cidade",
+    "tudo_apagado": true,
+    "uma_janela": true,
+    "prompt_imagem": "one lit window high up, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "velocidade": 1.04,
+    "pausa": 0.3
+   },
+   {
+    "fala": "E toda noite, eu mexo a cortina. Esperando alguém ter coragem de subir.",
     "tipo": "janela",
     "foco": [
      0.5,
      0.45
     ],
     "efeito": "impacto",
-    "prompt_imagem": "silhouette in window holding binoculars, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
+    "prompt_imagem": "silhouette moving curtain, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
     "velocidade": 1.04,
     "pausa": 0.3
    }

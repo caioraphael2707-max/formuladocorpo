@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import subprocess
 import sys
 import time
@@ -115,6 +116,9 @@ def gerar(caminho_roteiro: Path, versao: str = "curta", saida: Path | None = Non
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     bi = 0
     marca = roteiro.get("selo", "")
+    parte = re.match(r"parte(\d+)", versao)
+    if parte:  # série: o selo mostra "ARQUIVO IMPOSSÍVEL · PARTE 1"
+        marca = f"{marca} · Parte {parte.group(1)}" if marca else f"Parte {parte.group(1)}"
     for q in range(n_quadros):
         tq = q / FPS
         while bi + 1 < len(blocos) and tq >= blocos[bi + 1][0]:
