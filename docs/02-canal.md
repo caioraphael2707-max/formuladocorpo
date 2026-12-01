@@ -12,13 +12,13 @@ mundos com regras impossíveis. O nome comporta as três linhas sem mudar a marc
 
 | Elemento | Padrão |
 |---|---|
-| Voz | Kokoro `pm_alex`, velocidade 1.08 (masculina, grave, calma). Se trocar pelo ElevenLabs, escolha **uma** voz e use sempre a mesma. |
+| Voz | Microsoft Azure, voz neural pt-BR (definida em `VOZ` no `roteiros/fonte_roteiros.py`). Escolha **uma** voz e use sempre a mesma. |
 | Paleta | Noite azul-profunda + luz âmbar. Silhuetas, neblina, granulação de filme. |
 | Legenda | Fonte Anton, maiúsculas, branca com contorno preto, **palavra falada em âmbar**, no centro-baixo da tela. |
 | Selo | "ARQUIVO IMPOSSÍVEL" no topo, em âmbar (assinatura de marca). |
 | Trilha | Drone grave + pulso de "coração", sintetizado (sem risco de direitos autorais). "Boom" + clarão nas viradas. |
 | Estrutura | Gancho de afirmação impossível em até 2 s → virada a cada 3 a 6 s → final com reviravolta ou que volta ao começo. |
-| Duração | Shorts/Reels: 30 a 45 s. TikTok: versão longa de 65 a 80 s. |
+| Duração | **Toda parte com mais de 1 minuto** (60 a 80 s). O mesmo arquivo vai para TikTok, Shorts e Reels, que aceitam até 3 min. |
 
 ### Padrão de título (um por linha)
 - **A, Contos:** "O/A [coisa comum] que [faz algo impossível]". Ex.: *O farol que acende sozinho há 100 anos*.
@@ -34,7 +34,7 @@ mundos com regras impossíveis. O nome comporta as três linhas sem mudar a marc
 | **C, Mundos impossíveis** | Lugar com uma regra mágica, contado como lenda | Mais original e difícil de copiar; bom para produto próprio (livro de contos) | Menos "gancho" de curiosidade; depende de boa escrita |
 
 ### Como testar (dias 1 a 14)
-- 1 vídeo por dia, o **mesmo vídeo nas 3 plataformas** (Shorts e Reels com a versão curta, TikTok com a longa).
+- 1 vídeo por dia, o **mesmo vídeo nas 3 plataformas** (todos com mais de 1 minuto).
 - Cada história ocupa 2 dias (Parte 1 e Parte 2, ver abaixo). Alterne as histórias A → B → C. Em 14 dias, são
   7 histórias: 3 da linha A, 2 da B e 2 da C.
 - **Não julgue pelas views.** Anote, para cada vídeo, depois de 72 horas:
@@ -51,7 +51,7 @@ Todas as histórias são publicadas em duas partes, em dias seguidos e no mesmo 
 **Por que funciona**
 - Quem gostou da Parte 1 tem um motivo concreto para **seguir o perfil** e para **entrar no perfil** atrás da Parte 2.
   Seguidores importam para destravar a monetização: o TikTok exige 10 mil.
-- No TikTok, cada parte da versão longa tem mais de 1 minuto. São **2 vídeos que contam para o pagamento por história**, em vez de 1.
+- No TikTok, cada parte tem mais de 1 minuto. São **2 vídeos que contam para o pagamento por história**, em vez de 1.
 - No YouTube, mais Shorts somam mais views para a meta dos 10 milhões, e a compilação semanal junta as histórias inteiras num vídeo longo, que conta horas assistidas.
 
 **Regras para não virar "isca" (o que derruba o formato)**

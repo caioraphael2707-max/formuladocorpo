@@ -3,8 +3,8 @@
  "linha": "C - Mundos impossíveis",
  "titulo": "A praia onde o mar devolve tudo o que se perdeu",
  "selo": "Arquivo Impossível",
- "voz": "pm_alex",
- "velocidade": 1.08,
+ "voz": "pt-BR-AntonioNeural",
+ "velocidade": 1.0,
  "humor": "fantasia",
  "post": {
   "parte1": {
@@ -35,135 +35,12 @@
   }
  },
  "versoes": {
-  "parte1_curta": [
-   {
-    "fala": "Nessa praia, o mar devolve tudo o que alguém perdeu.",
-    "tipo": "barco",
-    "pescador": false,
-    "prompt_imagem": "quiet moonlit beach, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
-   },
-   {
-    "fala": "Chaves. Alianças. Cartas que nunca foram entregues.",
-    "tipo": "barco",
-    "pescador": false,
-    "camera": "aproxima",
-    "prompt_imagem": "lost objects on wet sand, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
-   },
-   {
-    "fala": "Ninguém lá chora por coisa perdida. É só esperar a maré.",
-    "tipo": "farol",
-    "camera": "afasta",
-    "prompt_imagem": "fishing village lighthouse, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
-   },
-   {
-    "fala": "Mas o mar tem um preço: tudo volta exatamente como era no dia em que se perdeu.",
-    "tipo": "farol",
-    "neblina": true,
-    "prompt_imagem": "foggy sea, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
-   },
-   {
-    "fala": "Até que, numa manhã de neblina, o mar devolveu um barco.",
-    "tipo": "farol",
-    "neblina": true,
-    "apagado": true,
-    "efeito": "whoosh",
-    "prompt_imagem": "old boat emerging from fog, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
-   },
-   {
-    "fala": "Dentro dele, um pescador desaparecido havia quarenta anos.",
-    "tipo": "barco",
-    "efeito": "impacto",
-    "prompt_imagem": "fisherman in boat, fog, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
-   },
-   {
-    "fala": "Mesma roupa. Mesma idade. Molhado e confuso.",
-    "tipo": "barco",
-    "camera": "aproxima",
-    "prompt_imagem": "young wet fisherman, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
-   },
-   {
-    "fala": "Ele subiu a rua de casa e bateu na porta.",
-    "tipo": "corredor",
-    "pisca": false,
-    "efeito": "whoosh",
-    "prompt_imagem": "small house door at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
-   },
-   {
-    "fala": "Segue o perfil pra ver a parte dois.",
-    "tipo": "corredor",
-    "pisca": false,
-    "camera": "aproxima",
-    "prompt_imagem": "closed door, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
-   }
-  ],
-  "parte2_curta": [
-   {
-    "fala": "Parte dois. O mar devolveu um pescador desaparecido havia quarenta anos. Com a mesma idade.",
-    "tipo": "barco",
-    "prompt_imagem": "fisherman in boat, fog, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
-   },
-   {
-    "fala": "Ele bateu na porta de casa. Uma mulher de cabelos grisalhos abriu.",
-    "tipo": "corredor",
-    "porta_aberta": true,
-    "figura": true,
-    "prompt_imagem": "grey-haired woman in doorway, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
-   },
-   {
-    "fala": "Ele perguntou: a Dona Rosa está? Era o nome da esposa dele.",
-    "tipo": "janela",
-    "prompt_imagem": "silhouette at window with lantern, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
-   },
-   {
-    "fala": "Ela ficou calada. Olhou a roupa dele. As mãos.",
-    "tipo": "janela",
-    "camera": "aproxima",
-    "prompt_imagem": "woman looking at young man, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
-   },
-   {
-    "fala": "Começou a chorar. E disse: pai?",
-    "tipo": "janela",
-    "foco": [
-     0.5,
-     0.45
-    ],
-    "efeito": "impacto",
-    "prompt_imagem": "emotional face lit by lantern, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
-   },
-   {
-    "fala": "A menina de dez anos que ele deixou em casa agora tinha cinquenta.",
-    "tipo": "janela",
-    "figura": false,
-    "prompt_imagem": "old photo of a little girl, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
-   },
-   {
-    "fala": "Desde aquele dia, os dois vão juntos à praia, toda manhã.",
-    "tipo": "barco",
-    "pescador": false,
-    "camera": "afasta",
-    "prompt_imagem": "two figures on beach at dawn, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
-   },
-   {
-    "fala": "Porque a Dona Rosa morreu há cinco anos.",
-    "tipo": "farol",
-    "neblina": true,
-    "prompt_imagem": "lighthouse in fog, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
-   },
-   {
-    "fala": "E o mar devolve tudo o que se perdeu.",
-    "tipo": "barco",
-    "pescador": false,
-    "efeito": "impacto",
-    "prompt_imagem": "waves arriving at dawn, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark"
-   }
-  ],
-  "parte1_longa": [
+  "parte1": [
    {
     "fala": "Nessa praia, o mar devolve tudo o que alguém perdeu.",
     "tipo": "barco",
     "pescador": false,
     "prompt_imagem": "quiet moonlit beach, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -172,7 +49,6 @@
     "pescador": false,
     "camera": "aproxima",
     "prompt_imagem": "lost objects on wet sand, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -181,7 +57,6 @@
     "pescador": false,
     "camera": "lateral",
     "prompt_imagem": "tiny tooth wrapped in seaweed, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -189,7 +64,6 @@
     "tipo": "barco",
     "pescador": false,
     "prompt_imagem": "letters washing ashore, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -197,7 +71,6 @@
     "tipo": "farol",
     "camera": "afasta",
     "prompt_imagem": "fishing village lighthouse, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -206,7 +79,6 @@
     "neblina": true,
     "efeito": "whoosh",
     "prompt_imagem": "foggy sea, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -215,7 +87,6 @@
     "pescador": false,
     "camera": "aproxima",
     "prompt_imagem": "old watch on sand, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -225,7 +96,6 @@
     "apagado": true,
     "efeito": "whoosh",
     "prompt_imagem": "old boat emerging from fog, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -234,7 +104,6 @@
     "pescador": false,
     "camera": "aproxima",
     "prompt_imagem": "blue boat with painted name, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -242,7 +111,6 @@
     "tipo": "barco",
     "efeito": "impacto",
     "prompt_imagem": "fisherman in boat, fog, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -250,14 +118,12 @@
     "tipo": "barco",
     "camera": "aproxima",
     "prompt_imagem": "young wet fisherman, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
     "fala": "Para ele, tinha sido só uma noite de tempestade.",
     "tipo": "tempestade",
     "prompt_imagem": "storm at sea, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -265,7 +131,6 @@
     "tipo": "cidade",
     "camera": "lateral",
     "prompt_imagem": "modern street at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -273,7 +138,6 @@
     "tipo": "cidade",
     "camera": "aproxima",
     "prompt_imagem": "neighbors in windows, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -281,7 +145,6 @@
     "tipo": "corredor",
     "pisca": false,
     "prompt_imagem": "small house door at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -291,7 +154,6 @@
     "camera": "aproxima",
     "efeito": "impacto",
     "prompt_imagem": "hand knocking on door, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -300,16 +162,14 @@
     "pisca": false,
     "camera": "aproxima",
     "prompt_imagem": "closed door, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    }
   ],
-  "parte2_longa": [
+  "parte2": [
    {
     "fala": "Parte dois. O mar devolveu um pescador desaparecido havia quarenta anos. Com a mesma idade do dia em que sumiu.",
     "tipo": "barco",
     "prompt_imagem": "fisherman in boat, fog, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -317,7 +177,6 @@
     "tipo": "corredor",
     "pisca": false,
     "prompt_imagem": "small house door, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -326,14 +185,12 @@
     "porta_aberta": true,
     "figura": true,
     "prompt_imagem": "grey-haired woman in doorway, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
     "fala": "Ele perguntou: a Dona Rosa está?",
     "tipo": "janela",
     "prompt_imagem": "silhouette at window with lantern, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -341,7 +198,6 @@
     "tipo": "janela",
     "figura": false,
     "prompt_imagem": "old wedding photo, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -349,7 +205,6 @@
     "tipo": "janela",
     "camera": "aproxima",
     "prompt_imagem": "woman looking at young man, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -361,7 +216,6 @@
     ],
     "efeito": "impacto",
     "prompt_imagem": "emotional face lit by lantern, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -369,7 +223,6 @@
     "tipo": "janela",
     "figura": false,
     "prompt_imagem": "old photo of a little girl, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -381,14 +234,12 @@
     ],
     "camera": "aproxima",
     "prompt_imagem": "older daughter, young father, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
     "fala": "Ele não sabia se abraçava ou se pedia desculpa.",
     "tipo": "janela",
     "prompt_imagem": "hesitant embrace silhouette, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -397,14 +248,12 @@
     "figura": false,
     "camera": "lateral",
     "prompt_imagem": "photos on wall, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
     "fala": "Ela fez café. Ele perguntou de novo pela Rosa.",
     "tipo": "janela",
     "prompt_imagem": "kitchen window at night, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -413,7 +262,6 @@
     "camera": "aproxima",
     "efeito": "whoosh",
     "prompt_imagem": "hands holding, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -422,7 +270,6 @@
     "pescador": false,
     "camera": "afasta",
     "prompt_imagem": "woman alone on beach at dawn, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -431,7 +278,6 @@
     "neblina": true,
     "efeito": "impacto",
     "prompt_imagem": "lighthouse in fog, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -439,7 +285,6 @@
     "tipo": "janela",
     "figura": false,
     "prompt_imagem": "window facing the sea, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -448,7 +293,6 @@
     "pescador": false,
     "camera": "afasta",
     "prompt_imagem": "two figures on beach at dawn, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    },
    {
@@ -457,7 +301,6 @@
     "pescador": false,
     "efeito": "impacto",
     "prompt_imagem": "waves arriving at dawn, cinematic night scene, moody, deep blue and warm amber palette, silhouettes, film grain, vertical 9:16, no text, no watermark",
-    "velocidade": 1.04,
     "pausa": 0.3
    }
   ]

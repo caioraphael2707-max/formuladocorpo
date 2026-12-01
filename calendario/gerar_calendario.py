@@ -91,7 +91,7 @@ def linha_dia(i, inicio, num, parte, roteiros):
         desc = desc_linhas[0]
         chamada = desc_linhas[1]
         status = f"pronto: saida/pacotes/{p.stem}/ (parte {parte})"
-        gancho = r["versoes"][f"parte{parte}_curta"][0]["fala"]
+        gancho = r["versoes"][f"parte{parte}"][0]["fala"]
     else:
         linha, tit, gancho_ideia, virada = IDEIAS[num]
         titulo = f"{tit} | Parte {parte}"
@@ -106,8 +106,8 @@ def linha_dia(i, inicio, num, parte, roteiros):
     return {
         "dia": i + 1, "data": dia.isoformat(), "semana": DIAS_SEMANA[dia.weekday()], "fase": fase,
         "linha": linha, "caso": f"#{num}", "parte": parte, "status": status, "gancho_2s": gancho,
-        "tiktok_18h30_parte_longa": f"{titulo}\n{desc} {chamada}\n{tags} #fyp",
-        "reels_19h_parte_curta": f"{titulo} 👇\n{desc}\n{chamada}\n{aviso}\n{tags}",
+        "tiktok_18h30": f"{titulo}\n{desc} {chamada}\n{tags} #fyp",
+        "reels_19h": f"{titulo} 👇\n{desc}\n{chamada}\n{aviso}\n{tags}",
         "shorts_19h30_titulo": f"{titulo} #shorts",
         "shorts_descricao": f"{desc}\n{chamada}\n{aviso}\n{tags} #shorts",
         "fixar_no_perfil": "fixar a Parte 1 desta história" if parte == 2 else "",
@@ -147,7 +147,7 @@ def main():
           f"Início: **{inicio.strftime('%d/%m/%Y')}** (segunda). Cada história ocupa 2 dias: **Parte 1** num dia, "
           "**Parte 2** no dia seguinte, no mesmo horário. Assim quem gostou da Parte 1 tem um motivo para seguir o perfil "
           "e voltar no dia seguinte.\n",
-          "Horários de Brasília: TikTok 18h30 (versão longa, acima de 1 min), Reels 19h e Shorts 19h30 (versão curta). "
+          "Todos os vídeos têm mais de 1 minuto e o mesmo arquivo vai para as 3 redes. Horários de Brasília: TikTok 18h30, Reels 19h, Shorts 19h30. "
           "Ajuste os horários depois de 2 semanas, pelo painel de \"quando seus seguidores estão online\".\n",
           "Linhas: **A** = Contos · **B** = E se...? · **C** = Mundos impossíveis. "
           "Planilha completa, com legendas por plataforma e colunas de métricas: `calendario_30_dias.csv`.\n",

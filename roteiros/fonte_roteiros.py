@@ -2,9 +2,9 @@
 
 Rode `python roteiros/fonte_roteiros.py` para gerar os JSON usados pelo pipeline.
 
-Cada história tem 4 versões:
-  parte1_curta / parte2_curta  -> YouTube Shorts e Instagram Reels (30 a 45 s cada)
-  parte1_longa / parte2_longa  -> TikTok (acima de 1 min cada, para contar no Programa de Recompensas)
+Cada história tem 2 vídeos, ambos com MAIS DE 1 MINUTO (mesmo arquivo nas 3 redes):
+  parte1 / parte2  -> TikTok (conta no Programa de Recompensas), YouTube Shorts e Instagram Reels
+  (Shorts e Reels aceitam vídeos verticais de até 3 minutos)
 
 Regras do formato:
   - Parte 1: gancho nos 2 primeiros segundos, história de verdade (não só enrolação), termina
@@ -22,6 +22,8 @@ ESTILO = ("cinematic night scene, moody, deep blue and warm amber palette, silho
           "vertical 9:16, no text, no watermark")
 AVISO_IA = "🎙️ Narração e imagens geradas com IA."
 CTA = "Segue o perfil pra ver a parte dois."
+# Voz: Microsoft Azure (neural, pt-BR). Troque aqui depois de ouvir as amostras.
+VOZ = "pt-BR-AntonioNeural"
 PASTA = Path(__file__).parent
 
 F, B, E, J, T = "farol", "barco", "escada", "janela", "tempestade"
@@ -45,29 +47,6 @@ ROTEIROS.append(dict(
     titulo="O farol que acende sozinho há 100 anos",
     gancho_desc="Ninguém mora lá. Não tem energia. Mesmo assim, ele acende toda noite. 🏝️",
     hashtags=["#conto", "#misterio", "#historias", "#ficcao", "#farol", "#arquivoimpossivel"],
-    p1c=[
-        cena("Esse farol acende sozinho há cem anos.", F, {"c": "aproxima"}, "lighthouse on rocky island with rotating beam"),
-        cena("Não tem fio. Não tem gerador. Não tem ninguém.", F, {"perto": True, "c": "sobe", "e": "w"}, "close-up of glowing lighthouse lantern room"),
-        cena("A prefeitura já cortou a energia três vezes. Na mesma noite, ele acendeu de novo.", F, {"c": "lateral"}, "lighthouse seen from the shore"),
-        cena("Em 1987, um pescador chamado Tião subiu para descobrir o segredo.", B, {}, "fisherman rowing toward lighthouse island"),
-        cena("Trezentos degraus.", E, {"e": "w"}, "looking up a spiral stone staircase"),
-        cena("No meio da subida, ouviu passos descendo. Mas ninguém passou por ele.", E, {"c": "afasta"}, "dark spiral staircase, footsteps"),
-        cena("No topo, nenhuma lâmpada. Só uma janela.", J, {"figura": False}, "arched window at top of lighthouse"),
-        cena("E do outro lado do vidro, um homem segurava uma lanterna.", J, {"e": "w"}, "man with oil lantern behind foggy window"),
-        cena("Tião chegou mais perto. E viu o rosto dele.", J, {"foco": [0.5, 0.42], "e": "i"}, "face hidden in lantern glare behind glass"),
-        cena(CTA, J, {"foco": [0.5, 0.42], "c": "afasta"}, "silhouette behind foggy glass"),
-    ],
-    p2c=[
-        cena("Parte dois. O pescador chegou no topo do farol que acende sozinho.", F, {"c": "aproxima"}, "lighthouse on rocky island at night"),
-        cena("Do outro lado do vidro, um homem com uma lanterna.", J, {}, "man with oil lantern behind foggy window"),
-        cena("Era ele mesmo. Mais velho. Com uma cicatriz no rosto.", J, {"foco": [0.5, 0.42], "e": "i"}, "old fisherman face with scar lit by lantern"),
-        cena("O velho apontou para o mar e mexeu a boca, sem som: não saia amanhã.", B, {"pescador": False, "c": "afasta"}, "empty boat at dock, ominous calm sea"),
-        cena("Tião desceu correndo. No dia seguinte, ficou em casa.", F, {"c": "afasta"}, "lighthouse at dawn"),
-        cena("Naquela noite, a tempestade levou todos os barcos da vila. Menos o dele.", T, {"e": "i"}, "violent storm at sea, boats in giant waves"),
-        cena("Hoje, Tião tem oitenta anos. É ele quem cuida do farol.", F, {"neblina": True}, "lighthouse in fog, old keeper"),
-        cena("E toda noite, ele sobe os trezentos degraus.", E, {}, "spiral staircase, warm light at the top"),
-        cena("Esperando um jovem pescador com uma lanterna na mão.", J, {"foco": [0.6, 0.55]}, "lantern glowing behind foggy window"),
-    ],
     p1l=[
         cena("Esse farol acende sozinho há cem anos.", F, {"c": "aproxima"}, "lighthouse on rocky island with rotating beam"),
         cena("Não tem fio. Não tem gerador. Não tem ninguém.", F, {"perto": True, "c": "sobe", "e": "w"}, "close-up of glowing lighthouse lantern room"),
@@ -115,29 +94,6 @@ ROTEIROS.append(dict(
     titulo="O prédio que não tem 13º andar",
     gancho_desc="O elevador sempre pulou do 12 pro 14. Até ontem. 🛗",
     hashtags=["#conto", "#terror", "#misterio", "#historiasdeterror", "#ficcao", "#arquivoimpossivel"],
-    p1c=[
-        cena("No prédio onde eu moro, não existe o décimo terceiro andar.", CID, {"c": "sobe"}, "tall apartment building at night"),
-        cena("Do doze, o elevador pula direto pro catorze. O síndico diz que é superstição.", COR, {}, "old elevator hallway"),
-        cena("Até ontem, às três da manhã, quando apareceu um botão novo.", COR, {"e": "w"}, "elevator panel with glowing new button"),
-        cena("Treze.", COR, {"e": "i", "c": "aproxima"}, "glowing elevator button 13"),
-        cena("Eu apertei. Claro que apertei.", E, {}, "elevator shaft seen from below"),
-        cena("A porta abriu num corredor igual ao meu. Mesmo tapete. Mesma lâmpada piscando.", COR, {}, "identical apartment corridor"),
-        cena("Na porta do fundo, uma plaquinha com o meu nome.", COR, {"c": "aproxima"}, "apartment door with name plate"),
-        cena("Debaixo dela, uma luz acesa. E passos lá dentro.", COR, {"c": "aproxima"}, "light under a door"),
-        cena("Eu bati. E alguém respondeu, com a minha voz.", COR, {"porta_aberta": True, "figura": True, "e": "i"}, "silhouette in bright doorway"),
-        cena(CTA, COR, {"pisca": False, "c": "afasta"}, "dark corridor"),
-    ],
-    p2c=[
-        cena("Parte dois. Eu bati na porta do décimo terceiro andar, e alguém respondeu com a minha voz: já vai!", COR, {"porta_aberta": True, "figura": True}, "silhouette in bright doorway"),
-        cena("Eu corri pro elevador e apertei o térreo umas vinte vezes.", E, {"e": "w"}, "elevator shaft, motion"),
-        cena("O porteiro sorriu: boa noite, seu André.", COR, {"pisca": False}, "building lobby at night"),
-        cena("Meu nome é Rafael.", CID, {"e": "i"}, "dark city skyline"),
-        cena("Subi pro catorze. A chave serviu. Mas tinha fotos na parede que eu nunca tirei.", J, {"figura": False}, "apartment window, unfamiliar photos"),
-        cena("Uma mulher saiu do quarto, me abraçou e disse: que bom que você voltou cedo.", J, {}, "woman silhouette by window"),
-        cena("Eu não sou casado.", CID, {"uma_janela": True, "tudo_apagado": True, "e": "i"}, "dark city, single lit window"),
-        cena("E o botão do treze sumiu de novo.", COR, {}, "elevator panel, missing button"),
-        cena("Agora, toda noite, às três da manhã, alguém bate na minha porta.", COR, {"c": "aproxima", "e": "i"}, "door at end of corridor, knocking"),
-    ],
     p1l=[
         cena("No prédio onde eu moro, não existe o décimo terceiro andar.", CID, {"c": "sobe"}, "tall apartment building at night"),
         cena("O elevador vai do doze direto pro catorze. O síndico diz que é superstição.", COR, {}, "old elevator hallway"),
@@ -184,28 +140,6 @@ ROTEIROS.append(dict(
     titulo="A cidade que apaga às 23h. Menos uma janela",
     gancho_desc="Todas as luzes apagam ao mesmo tempo. Só uma janela fica acesa. 🌃",
     hashtags=["#conto", "#misterio", "#suspense", "#historias", "#ficcao", "#arquivoimpossivel"],
-    p1c=[
-        cena("Nessa cidade, todas as luzes apagam às onze da noite. Todas.", CID, {"apagando": True}, "city lights going out at once"),
-        cena("Não é lei. Não é falta de energia. Ninguém sabe por quê.", CID, {"tudo_apagado": True, "c": "lateral"}, "pitch-dark city under stars"),
-        cena("Só uma janela continua acesa. No último andar do prédio mais alto.", CID, {"tudo_apagado": True, "uma_janela": True, "e": "w"}, "one lit window high up"),
-        cena("E toda noite, a cortina se mexe.", CID, {"tudo_apagado": True, "uma_janela": True, "c": "aproxima"}, "curtain moving in lit window"),
-        cena("Ninguém mora lá desde 1979.", CID, {"tudo_apagado": True, "uma_janela": True}, "tall dark building, lit window"),
-        cena("Ontem, eu decidi subir. Vinte andares de escada, no escuro.", E, {"e": "w"}, "dark stairwell from below"),
-        cena("No décimo, ouvi alguém subindo atrás de mim. Quando parei, os passos pararam também.", E, {"c": "afasta"}, "dark stairwell, footsteps behind"),
-        cena("Lá em cima, a porta estava aberta. Como se alguém me esperasse.", COR, {"porta_aberta": True, "e": "i"}, "open door at end of dark corridor"),
-        cena(CTA, COR, {"porta_aberta": True, "c": "aproxima"}, "open door, light inside"),
-    ],
-    p2c=[
-        cena("Parte dois. Eu subi até a única janela acesa da cidade, e a porta estava aberta.", COR, {"porta_aberta": True}, "open door at end of dark corridor"),
-        cena("Lá dentro, só uma cadeira, virada pra janela. E um binóculo.", J, {"figura": False}, "empty room, chair facing window"),
-        cena("No chão, centenas de folhas. Datas. Horários. E o meu endereço.", COR, {"estantes": True, "pisca": False}, "papers scattered on floor"),
-        cena("Eu sentei. Olhei pelo binóculo pra cidade apagada.", CID, {"tudo_apagado": True, "c": "aproxima"}, "dark city through binoculars"),
-        cena("E vi outra janela acesa. Pela primeira vez em quarenta anos.", CID, {"tudo_apagado": True, "uma_janela": True, "e": "i"}, "a single lit window far away"),
-        cena("Era a minha.", J, {"figura": False, "c": "aproxima"}, "bedroom window lit at night"),
-        cena("E tinha alguém lá dentro. Sentado numa cadeira. Olhando pra cá. Com um binóculo.", J, {"foco": [0.5, 0.45], "e": "i"}, "silhouette in window holding binoculars"),
-        cena("Atrás de mim, a porta se fechou. E a luz da minha janela apagou.", COR, {"c": "afasta"}, "door closing in dark corridor"),
-        cena("Agora, a única janela acesa da cidade é esta.", CID, {"tudo_apagado": True, "uma_janela": True, "e": "i"}, "one lit window in dark city"),
-    ],
     p1l=[
         cena("Nessa cidade, todas as luzes apagam às onze da noite. Todas, ao mesmo tempo.", CID, {"apagando": True}, "city lights going out at once"),
         cena("Não é lei. Não é falta de energia. Os técnicos já vieram três vezes.", CID, {"tudo_apagado": True, "c": "lateral"}, "dark city under stars"),
@@ -251,30 +185,6 @@ ROTEIROS.append(dict(
     titulo="A trilha onde a cachoeira está sempre a 2 km",
     gancho_desc="Cinco amigos. Uma trilha. A placa nunca muda. 🌲",
     hashtags=["#conto", "#terror", "#misterio", "#trilha", "#ficcao", "#arquivoimpossivel"],
-    p1c=[
-        cena("Cinco amigos entraram nessa trilha às quatro da tarde.", FLO, {}, "forest trail at dusk"),
-        cena("A placa dizia: cachoeira, dois quilômetros.", FLO, {"c": "aproxima"}, "wooden trail sign"),
-        cena("Uma hora depois, outra placa. Cachoeira, dois quilômetros.", FLO, {"c": "lateral", "e": "w"}, "identical trail sign"),
-        cena("Igualzinha. Com o mesmo risco de canivete no canto.", FLO, {"c": "aproxima"}, "knife scratch on wooden sign"),
-        cena("Depois outra. E outra. Sempre dois quilômetros.", FLO, {"c": "afasta"}, "endless forest trail"),
-        cena("O celular estava sem sinal. A bússola girava sem parar.", FLO, {"c": "lateral"}, "spinning compass in forest"),
-        cena("Escureceu. E eles viram uma fogueira entre as árvores.", FLO, {"luz": True}, "campfire between pine trees"),
-        cena("Cinco pessoas sentadas em volta, de costas. Com mochilas iguais às deles.", FLO, {"luz": True, "luz_x": 0.5, "c": "aproxima"}, "five silhouettes around campfire"),
-        cena("Quando eles chegaram perto, os cinco se viraram ao mesmo tempo.", FLO, {"luz": True, "luz_x": 0.5, "e": "i"}, "faces turning in firelight"),
-        cena(CTA, FLO, {"luz": True, "luz_x": 0.5, "c": "afasta"}, "campfire in dark forest"),
-    ],
-    p2c=[
-        cena("Parte dois. Os cinco amigos chegaram na fogueira, e os cinco estranhos se viraram.", FLO, {"luz": True, "luz_x": 0.5}, "five silhouettes around campfire"),
-        cena("Eram eles.", FLO, {"luz": True, "luz_x": 0.5, "c": "aproxima", "e": "i"}, "faces in firelight"),
-        cena("Mais magros. Com barba. Com as roupas rasgadas.", FLO, {"luz": True, "luz_x": 0.5}, "ragged hikers in firelight"),
-        cena("Um deles disse: não adianta voltar. A gente já tentou. Faz três anos.", FLO, {"luz": True, "luz_x": 0.5}, "campfire, dark forest"),
-        cena("A placa não muda. A trilha não termina. E a fogueira nunca apaga.", FLO, {"luz": True, "luz_x": 0.5, "c": "lateral"}, "endless trail, campfire"),
-        cena("Ninguém respondeu. Porque todo mundo tinha reparado na mesma coisa.", FLO, {"luz": True, "luz_x": 0.5, "c": "afasta"}, "campfire with empty seat"),
-        cena("Em volta da fogueira, tinha seis lugares.", FLO, {"luz": True, "luz_x": 0.5, "e": "i"}, "six seats around campfire"),
-        cena("E só cinco amigos tinham entrado na trilha.", FLO, {"luz": True, "luz_x": 0.5}, "empty sixth seat"),
-        cena("Atrás deles, no escuro, alguém pisou num galho.", FLO, {}, "dark forest, something behind"),
-        cena("E uma voz disse: finalmente, todo mundo chegou.", FLO, {"luz": True, "luz_x": 0.5, "e": "i"}, "figure emerging from dark forest"),
-    ],
     p1l=[
         cena("Cinco amigos entraram nessa trilha às quatro da tarde de um sábado.", FLO, {}, "forest trail at dusk"),
         cena("Ana, Pedro, Júlia, Caio e Lucas. Era pra ser um passeio de duas horas.", FLO, {"c": "lateral"}, "five friends hiking"),
@@ -325,28 +235,6 @@ ROTEIROS.append(dict(
     gancho_desc="O que mudaria na Terra sem a Lua? 🌕",
     fontes="Fontes: NASA (Moon facts, Lunar Laser Ranging); Laskar et al. sobre a estabilidade do eixo terrestre.",
     hashtags=["#ese", "#curiosidades", "#ciencia", "#lua", "#astronomia", "#arquivoimpossivel"],
-    p1c=[
-        cena("E se a Lua sumisse hoje à noite?", ESP, {"lua": True, "c": "aproxima"}, "the Moon above Earth from space"),
-        cena("Nada de explosão. Ela só some.", ESP, {"e": "w"}, "empty space where the Moon was"),
-        cena("Primeiro, a noite ficaria muito mais escura. Escura de verdade.", FLO, {}, "dark forest without moonlight"),
-        cena("Os eclipses acabariam. Para sempre. O último da história já teria acontecido.", ESP, {"sol": True, "horizonte": 0.62}, "last solar eclipse"),
-        cena("As marés não acabariam, porque o Sol também puxa o mar. Mas ficariam bem menores.", B, {"pescador": False}, "calm sea at night, low tide"),
-        cena("Praias, mangues e portos inteiros mudariam.", B, {"pescador": False, "c": "afasta"}, "harbor at low tide"),
-        cena("Corais e muitos animais que se guiam pela Lua ficariam perdidos.", FLO, {"c": "lateral"}, "night animals in the dark"),
-        cena("Mas o maior problema não aparece na primeira noite.", ESP, {"horizonte": 0.6}, "Earth alone in space"),
-        cena("Ele começa devagar. E muda o planeta inteiro.", ESP, {"horizonte": 0.55, "e": "i"}, "tilted Earth in space"),
-        cena(CTA, ESP, {"horizonte": 0.6, "c": "afasta"}, "Earth in space"),
-    ],
-    p2c=[
-        cena("Parte dois. Se a Lua sumisse, o pior não seria a noite escura.", ESP, {"lua": True}, "the Moon fading from the sky"),
-        cena("A Lua funciona como um peso que estabiliza a inclinação da Terra.", ESP, {"lua": True, "horizonte": 0.55}, "Earth and Moon, axis line"),
-        cena("Sem ela, esse eixo poderia oscilar muito mais, ao longo de milhões de anos.", ESP, {"horizonte": 0.6, "c": "lateral"}, "wobbling Earth"),
-        cena("E as estações iriam junto. Invernos mais extremos. Climas mudando de lugar.", T, {}, "extreme storm, chaotic climate"),
-        cena("Marte, que não tem uma lua grande, tem um eixo que já balançou muito mais que o nosso.", ESP, {"cor_planeta": [170, 80, 50], "horizonte": 0.6}, "planet Mars tilted in space"),
-        cena("Mas o mais estranho é que a Lua já está indo embora.", ESP, {"lua": True, "e": "i"}, "the Moon drifting away"),
-        cena("Ela se afasta quase quatro centímetros por ano.", ESP, {"lua": True, "c": "afasta"}, "the Moon far from Earth"),
-        cena("Sem pressa. Mas sem voltar.", ESP, {"lua": True, "planeta": False}, "lonely Moon in dark space"),
-    ],
     p1l=[
         cena("E se a Lua sumisse hoje à noite?", ESP, {"lua": True, "c": "aproxima"}, "the Moon above Earth from space"),
         cena("Nada de explosão. Nada de pedaços caindo. Ela só some.", ESP, {"e": "w"}, "empty space where the Moon was"),
@@ -393,28 +281,6 @@ ROTEIROS.append(dict(
     gancho_desc="De São Paulo até o outro lado do planeta em uns 40 minutos. 🌍",
     fontes="Fontes: cálculo do 'trem gravitacional' (Klotz, American Journal of Physics, 2015); poço superprofundo de Kola (12,2 km).",
     hashtags=["#ese", "#curiosidades", "#ciencia", "#fisica", "#terra", "#arquivoimpossivel"],
-    p1c=[
-        cena("E se você pulasse num buraco que atravessa a Terra inteira?", E, {}, "deep vertical tunnel into the Earth"),
-        cena("De São Paulo, você sairia no meio do Oceano Pacífico, ao sul do Japão.", ESP, {"horizonte": 0.55}, "Earth from space, Pacific Ocean"),
-        cena("São quase treze mil quilômetros de queda.", E, {"c": "aproxima"}, "tunnel depth"),
-        cena("Vamos fingir que o calor e a pressão não existem. Você pula.", E, {"e": "w"}, "person jumping into tunnel"),
-        cena("Você cai cada vez mais rápido.", E, {"c": "aproxima"}, "falling down tunnel"),
-        cena("Passa de vinte e oito mil quilômetros por hora.", E, {"e": "w"}, "speed lines in tunnel"),
-        cena("No centro da Terra, acontece uma coisa estranha. Você flutua. Peso zero.", ESP, {"sol": True, "planeta": False, "e": "i"}, "floating figure in glowing core"),
-        cena("Mas o mais estranho é o que acontece quando você chega do outro lado.", E, {"c": "afasta"}, "tunnel exit with sky light"),
-        cena(CTA, E, {}, "tunnel"),
-    ],
-    p2c=[
-        cena("Parte dois. Você pulou num buraco que atravessa a Terra, e flutuou no centro do planeta.", ESP, {"sol": True, "planeta": False}, "floating figure in glowing core"),
-        cena("Depois, começa a subir. Cada vez mais devagar.", E, {"c": "afasta"}, "rising through tunnel"),
-        cena("E uns quarenta minutos depois do pulo, chega do outro lado. Parado. No ar.", ESP, {"horizonte": 0.6, "e": "i"}, "person at tunnel exit above ocean"),
-        cena("Se ninguém te segurar, você cai de novo.", E, {"e": "w"}, "falling again"),
-        cena("E vai e volta, pra sempre, como um pêndulo. Uns oitenta minutos a cada ida e volta.", E, {}, "endless tunnel"),
-        cena("Mas, no mundo real, o ar ia te frear a cada viagem.", E, {"c": "afasta"}, "tunnel with air currents"),
-        cena("Cada ida ficaria um pouco mais curta.", E, {}, "tunnel"),
-        cena("Até que um dia, você pararia de vez.", E, {"c": "aproxima"}, "tunnel center"),
-        cena("Exatamente no centro da Terra.", ESP, {"sol": True, "planeta": False, "e": "i"}, "figure floating still in glowing core"),
-    ],
     p1l=[
         cena("E se você pulasse num buraco que atravessa a Terra inteira?", E, {}, "deep tunnel into the Earth"),
         cena("De São Paulo, você sairia no meio do Oceano Pacífico, ao sul do Japão.", ESP, {"horizonte": 0.55}, "Earth from space, Pacific Ocean"),
@@ -463,28 +329,6 @@ ROTEIROS.append(dict(
     gancho_desc="Você levaria 8 minutos para perceber. ☀️",
     fontes="Fontes: NASA (tempo da luz Sol-Terra); estimativas de resfriamento publicadas por astrônomos em divulgação científica.",
     hashtags=["#ese", "#curiosidades", "#ciencia", "#sol", "#astronomia", "#arquivoimpossivel"],
-    p1c=[
-        cena("E se o Sol apagasse agora?", ESP, {"sol": True, "horizonte": 0.62, "c": "aproxima"}, "the Sun above Earth"),
-        cena("Durante oito minutos, você não perceberia nada.", CID, {}, "normal city"),
-        cena("A luz do Sol leva oito minutos pra chegar aqui. O que você vê no céu é sempre o passado.", ESP, {"sol": True, "horizonte": 0.62}, "sunlight traveling through space"),
-        cena("E a Terra continuaria girando em volta do nada, por esses mesmos oito minutos.", ESP, {"horizonte": 0.55, "c": "lateral"}, "Earth orbiting empty space"),
-        cena("Aí, de repente: escuro.", ESP, {"noite_cidades": True, "e": "i"}, "Earth in total darkness"),
-        cena("A Lua apaga logo em seguida. Mas Júpiter ainda brilharia por mais de uma hora.", ESP, {"lua": True, "planeta": False}, "dim Moon and bright Jupiter"),
-        cena("Nas primeiras horas, quase nada muda. O planeta ainda guarda o calor do dia.", CID, {"apagando": True}, "city at night"),
-        cena("Mas a contagem já começou.", ESP, {"horizonte": 0.6, "e": "w"}, "dark Earth"),
-        cena(CTA, ESP, {"horizonte": 0.6, "c": "afasta"}, "dark Earth in space"),
-    ],
-    p2c=[
-        cena("Parte dois. O Sol apagou. E a Terra começa a esfriar.", ESP, {"horizonte": 0.6}, "dark Earth in space"),
-        cena("Em uma semana, a temperatura média cairia abaixo de quinze graus negativos.", FLO, {}, "frozen forest"),
-        cena("Em um ano, uns setenta graus negativos.", T, {}, "ice storm"),
-        cena("As plantas morreriam primeiro. Depois, quase tudo que come plantas.", FLO, {"c": "afasta"}, "dead forest in the dark"),
-        cena("O mar congelaria por cima. Mas o gelo funcionaria como um cobertor.", B, {"pescador": False}, "frozen sea surface"),
-        cena("Lá no fundo, aquecida pelo calor do próprio planeta, a água continuaria líquida.", B, {"pescador": False, "c": "desce"}, "deep ocean under ice"),
-        cena("E quem herdaria a Terra? Não seríamos nós.", CID, {"apagando": True, "e": "i"}, "city going dark"),
-        cena("Seriam micróbios no fundo do mar, perto de fontes de água quente.", ESP, {"horizonte": 0.6}, "hydrothermal vents"),
-        cena("Eles nunca viram o Sol. E nunca precisaram dele.", ESP, {"horizonte": 0.7, "e": "i"}, "dark lonely Earth"),
-    ],
     p1l=[
         cena("E se o Sol apagasse agora?", ESP, {"sol": True, "horizonte": 0.62, "c": "aproxima"}, "the Sun above Earth"),
         cena("Não explodisse. Só apagasse, como uma lâmpada.", ESP, {"sol": True, "horizonte": 0.62, "e": "w"}, "the Sun flickering"),
@@ -534,28 +378,6 @@ ROTEIROS.append(dict(
     titulo="A cidade onde a sua sombra denuncia suas mentiras",
     gancho_desc="Cada mentira, um passo. Quem mente muito fica sem sombra. 👤",
     hashtags=["#conto", "#fantasia", "#ficcao", "#mundoimaginario", "#historias", "#arquivoimpossivel"],
-    p1c=[
-        cena("Existe uma cidade onde ninguém consegue mentir.", CID, {"c": "sobe"}, "fantasy city at night, long shadows"),
-        cena("Toda vez que alguém mente, a própria sombra dá um passo pra longe.", COR, {"pisca": False}, "shadow stepping away from a person"),
-        cena("Mentira pequena, um passinho. Mentira grande, ela vai embora de vez.", COR, {"porta_aberta": True, "e": "w"}, "shadow walking out a bright door"),
-        cena("Por isso, lá, as ruas são cheias de lâmpadas.", CID, {}, "streets full of lamps"),
-        cena("Os vendedores andam com a sombra coladinha no pé.", CID, {"c": "lateral"}, "market street, lanterns"),
-        cena("Os políticos? Andam sempre na sombra dos outros.", CID, {"c": "aproxima"}, "people walking in others' shadows"),
-        cena("Nos casamentos, ninguém diz sim. Os noivos só ficam parados, debaixo da luz.", J, {"figura": False}, "wedding under bright lamp"),
-        cena("Mas tem uma coisa que ninguém conta pros turistas.", COR, {"e": "w"}, "dark alley"),
-        cena("As sombras que vão embora não somem.", FLO, {"e": "i"}, "shadows gathering in darkness"),
-        cena(CTA, FLO, {"c": "afasta"}, "dark district of shadows"),
-    ],
-    p2c=[
-        cena("Parte dois. Na cidade onde a sombra foge de quem mente, as sombras não somem.", CID, {}, "fantasy city at night"),
-        cena("Elas se juntam num bairro escuro, no fim da cidade.", FLO, {}, "dark district of shadows"),
-        cena("E à noite, contam umas pras outras todas as mentiras que ouviram.", CID, {"tudo_apagado": True}, "dark sleeping city"),
-        cena("Quem passa perto ouve sussurros. E às vezes reconhece a própria voz.", COR, {"pisca": False, "e": "w"}, "whispers in dark alley"),
-        cena("Dizem que lá tem sombra de gente que mentiu uma vez só. E passou a vida inteira procurando por ela.", FLO, {"c": "lateral"}, "lonely shadow in dark"),
-        cena("Eu nasci lá. E juro: essa história é verdadeira.", J, {"foco": [0.5, 0.45]}, "silhouette by window"),
-        cena("Pronto. Minha sombra acabou de ir embora.", COR, {"porta_aberta": True, "figura": True, "e": "i"}, "shadow leaving through bright doorway"),
-        cena("Se você ver ela por aí, fala que eu peço desculpa.", COR, {"porta_aberta": True}, "empty bright doorway"),
-    ],
     p1l=[
         cena("Existe uma cidade onde ninguém consegue mentir.", CID, {"c": "sobe"}, "fantasy city at night"),
         cena("Não é lei. Não é castigo. É a luz. Ninguém sabe quando começou.", CID, {"c": "lateral"}, "city of lamps"),
@@ -599,29 +421,6 @@ ROTEIROS.append(dict(
     titulo="A biblioteca com um livro para cada vida",
     gancho_desc="Do primeiro choro à última palavra. Só existe uma regra. 📖",
     hashtags=["#conto", "#fantasia", "#ficcao", "#biblioteca", "#reflexao", "#arquivoimpossivel"],
-    p1c=[
-        cena("Existe uma biblioteca com um livro pra cada pessoa que já viveu.", COR, {"estantes": True, "pisca": False}, "endless library corridor"),
-        cena("Cada livro conta uma vida inteira. Do primeiro choro até a última palavra.", COR, {"estantes": True, "pisca": False, "c": "aproxima"}, "old books glowing on shelves"),
-        cena("Ninguém sabe quem escreve.", E, {}, "spiral library staircase"),
-        cena("Uma mulher chamada Lúcia achou a entrada num sonho, depois do enterro do pai.", COR, {"estantes": True, "porta_aberta": True, "figura": True}, "woman silhouette in library doorway"),
-        cena("O bibliotecário só disse uma regra: o seu próprio livro, nunca.", COR, {"estantes": True, "pisca": False}, "old librarian silhouette"),
-        cena("Ela achou o livro do pai. Foi direto pra última página.", J, {"figura": False}, "open book by window"),
-        cena("Ele tinha falado o nome dela.", J, {"figura": False, "c": "aproxima"}, "handwritten name on page"),
-        cena("Mas Lúcia não conseguiu parar ali.", COR, {"estantes": True, "e": "w"}, "searching shelves"),
-        cena("Ela quebrou a regra.", COR, {"estantes": True, "pisca": False, "e": "i"}, "forbidden book on table"),
-        cena(CTA, COR, {"estantes": True, "pisca": False, "c": "afasta"}, "library corridor"),
-    ],
-    p2c=[
-        cena("Parte dois. Na biblioteca com um livro pra cada vida, Lúcia foi procurar o próprio livro.", COR, {"estantes": True, "pisca": False}, "endless library corridor"),
-        cena("Estava aberto. As letras apareciam sozinhas, enquanto ela vivia.", COR, {"estantes": True, "pisca": False, "c": "aproxima", "e": "i"}, "book writing itself"),
-        cena("Cada respiração. Cada pensamento. Tudo.", COR, {"estantes": True, "pisca": False}, "glowing letters"),
-        cena("Ela correu pro final. Quase tudo em branco.", E, {}, "blank pages"),
-        cena("Menos uma linha, no meio de uma página vazia:", J, {"foco": [0.6, 0.55]}, "single line on blank page"),
-        cena("Ela vai fechar este livro e viver diferente.", J, {"foco": [0.6, 0.55], "c": "aproxima"}, "handwritten sentence glowing"),
-        cena("Lúcia fechou o livro. E acordou.", COR, {"estantes": True, "porta_aberta": True, "e": "w"}, "library door opening to light"),
-        cena("No travesseiro, um marcador de livro que não era dela.", J, {"figura": False}, "bookmark on pillow, morning"),
-        cena("Ela nunca soube o que estava escrito depois. Mas a última linha já tinha mudado.", COR, {"estantes": True, "porta_aberta": True, "e": "i"}, "glowing book closing"),
-    ],
     p1l=[
         cena("Existe uma biblioteca com um livro pra cada pessoa que já viveu.", COR, {"estantes": True, "pisca": False}, "endless library corridor"),
         cena("Cada livro conta uma vida inteira. Do primeiro choro até a última palavra.", COR, {"estantes": True, "pisca": False, "c": "aproxima"}, "books glowing on shelves"),
@@ -668,28 +467,6 @@ ROTEIROS.append(dict(
     titulo="A praia onde o mar devolve tudo o que se perdeu",
     gancho_desc="Chaves, alianças, cartas. Um dia, o mar devolveu uma pessoa. 🌊",
     hashtags=["#conto", "#fantasia", "#ficcao", "#mar", "#emocionante", "#arquivoimpossivel"],
-    p1c=[
-        cena("Nessa praia, o mar devolve tudo o que alguém perdeu.", B, {"pescador": False}, "quiet moonlit beach"),
-        cena("Chaves. Alianças. Cartas que nunca foram entregues.", B, {"pescador": False, "c": "aproxima"}, "lost objects on wet sand"),
-        cena("Ninguém lá chora por coisa perdida. É só esperar a maré.", F, {"c": "afasta"}, "fishing village lighthouse"),
-        cena("Mas o mar tem um preço: tudo volta exatamente como era no dia em que se perdeu.", F, {"neblina": True}, "foggy sea"),
-        cena("Até que, numa manhã de neblina, o mar devolveu um barco.", F, {"neblina": True, "apagado": True, "e": "w"}, "old boat emerging from fog"),
-        cena("Dentro dele, um pescador desaparecido havia quarenta anos.", B, {"e": "i"}, "fisherman in boat, fog"),
-        cena("Mesma roupa. Mesma idade. Molhado e confuso.", B, {"c": "aproxima"}, "young wet fisherman"),
-        cena("Ele subiu a rua de casa e bateu na porta.", COR, {"pisca": False, "e": "w"}, "small house door at night"),
-        cena(CTA, COR, {"pisca": False, "c": "aproxima"}, "closed door"),
-    ],
-    p2c=[
-        cena("Parte dois. O mar devolveu um pescador desaparecido havia quarenta anos. Com a mesma idade.", B, {}, "fisherman in boat, fog"),
-        cena("Ele bateu na porta de casa. Uma mulher de cabelos grisalhos abriu.", COR, {"porta_aberta": True, "figura": True}, "grey-haired woman in doorway"),
-        cena("Ele perguntou: a Dona Rosa está? Era o nome da esposa dele.", J, {}, "silhouette at window with lantern"),
-        cena("Ela ficou calada. Olhou a roupa dele. As mãos.", J, {"c": "aproxima"}, "woman looking at young man"),
-        cena("Começou a chorar. E disse: pai?", J, {"foco": [0.5, 0.45], "e": "i"}, "emotional face lit by lantern"),
-        cena("A menina de dez anos que ele deixou em casa agora tinha cinquenta.", J, {"figura": False}, "old photo of a little girl"),
-        cena("Desde aquele dia, os dois vão juntos à praia, toda manhã.", B, {"pescador": False, "c": "afasta"}, "two figures on beach at dawn"),
-        cena("Porque a Dona Rosa morreu há cinco anos.", F, {"neblina": True}, "lighthouse in fog"),
-        cena("E o mar devolve tudo o que se perdeu.", B, {"pescador": False, "e": "i"}, "waves arriving at dawn"),
-    ],
     p1l=[
         cena("Nessa praia, o mar devolve tudo o que alguém perdeu.", B, {"pescador": False}, "quiet moonlit beach"),
         cena("Chaves. Alianças. Cartas que nunca foram entregues.", B, {"pescador": False, "c": "aproxima"}, "lost objects on wet sand"),
@@ -750,19 +527,17 @@ def main():
     for r in ROTEIROS:
         dados = {
             "id": r["id"], "linha": r["linha"], "titulo": r["titulo"], "selo": "Arquivo Impossível",
-            "voz": "pm_alex", "velocidade": 1.08, "humor": r["humor"],
+            "voz": VOZ, "velocidade": 1.0, "humor": r["humor"],
             "post": {"parte1": post(r, 1), "parte2": post(r, 2)},
             "versoes": {
-                "parte1_curta": r["p1c"], "parte2_curta": r["p2c"],
-                # versão longa: um pouco mais de respiro entre cenas
-                "parte1_longa": [{**c, "velocidade": 1.04, "pausa": 0.3} for c in r["p1l"]],
-                "parte2_longa": [{**c, "velocidade": 1.04, "pausa": 0.3} for c in r["p2l"]],
+                "parte1": [{**c, "pausa": 0.3} for c in r["p1l"]],
+                "parte2": [{**c, "pausa": 0.3} for c in r["p2l"]],
             },
         }
         caminho = PASTA / f"{r['id']}.json"
         caminho.write_text(json.dumps(dados, ensure_ascii=False, indent=1), encoding="utf-8")
-        pal = {k: sum(len(c["fala"].split()) for c in r[k]) for k in ("p1c", "p2c", "p1l", "p2l")}
-        print(f"{caminho.name}: P1 curta {pal['p1c']} · P2 curta {pal['p2c']} · P1 longa {pal['p1l']} · P2 longa {pal['p2l']} palavras")
+        pal = {k: sum(len(c["fala"].split()) for c in r[k]) for k in ("p1l", "p2l")}
+        print(f"{caminho.name}: Parte 1 {pal['p1l']} · Parte 2 {pal['p2l']} palavras")
 
 
 if __name__ == "__main__":

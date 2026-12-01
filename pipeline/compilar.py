@@ -1,4 +1,4 @@
-"""Junta as histórias completas (Parte 1 + Parte 2, versões longas) num vídeo de YouTube com capítulos.
+"""Junta as histórias completas (Parte 1 + Parte 2) num vídeo de YouTube com capítulos.
 
 Vídeos longos contam HORAS ASSISTIDAS para o Programa de Parcerias, o que os Shorts não contam.
 
@@ -36,7 +36,7 @@ def main():
     pacotes = sorted((RAIZ / "saida" / "pacotes").iterdir()) if a.todos else a.pacotes
     videos, capitulos, t = [], [], 0.0
     for p in pacotes:
-        partes = [p / f"{p.name}_parte1_longa.mp4", p / f"{p.name}_parte2_longa.mp4"]
+        partes = [p / f"{p.name}_parte1.mp4", p / f"{p.name}_parte2.mp4"]
         if not all(v.exists() for v in partes):
             partes = [p / f"{p.name}_longa.mp4"]  # formato antigo, sem partes
         if not all(v.exists() for v in partes):

@@ -2,7 +2,7 @@
 
 Uso:
     python pipeline/gerar_video.py roteiros/00_teste_farol.json
-    python pipeline/gerar_video.py roteiros/00_teste_farol.json --versao longa
+    python pipeline/gerar_video.py roteiros/01_farol.json --versao parte2
 
 Etapas: roteiro -> voz (Kokoro) -> cenas -> legendas -> trilha/efeitos -> ffmpeg.
 """
@@ -52,10 +52,15 @@ def preparar_pos():
     return tiles, vinheta
 
 
-def gerar(caminho_roteiro: Path, versao: str = "curta", saida: Path | None = None) -> Path:
+def gerar(caminho_roteiro: Path, versao: str | None = None, saida: Path | None = None) -> Path:
     t_ini = time.time()
     roteiro = json.loads(caminho_roteiro.read_text(encoding="utf-8"))
-    cenas_cfg = roteiro["versoes"][versao] if "versoes" in roteiro else roteiro["cenas"]
+    if "versoes" in roteiro:
+        versao = versao or next(iter(roteiro["versoes"]))
+        cenas_cfg = roteiro["versoes"][versao]
+    else:
+        versao = versao or "video"
+        cenas_cfg = roteiro["cenas"]
     voz = roteiro.get("voz", "pm_alex")
     vel = roteiro.get("velocidade", 1.05)
     saida = saida or RAIZ / "saida" / f"{caminho_roteiro.stem}_{versao}.mp4"
@@ -147,7 +152,7 @@ def gerar(caminho_roteiro: Path, versao: str = "curta", saida: Path | None = Non
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("roteiro", type=Path)
-    ap.add_argument("--versao", default="curta", help="curta (30-45s) ou longa (+60s, para o TikTok)")
+    ap.add_argument("--versao", default=None, help="parte1 ou parte2 (padrão: a primeira versão do roteiro)")
     ap.add_argument("--saida", type=Path)
     a = ap.parse_args()
     gerar(a.roteiro, a.versao, a.saida)

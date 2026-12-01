@@ -1,7 +1,12 @@
-"""Narração com Kokoro (TTS neural aberto, roda offline e sem GPU).
+"""Narração: Microsoft Azure (vozes neurais pt-BR) ou Kokoro (offline, grátis, mais "robótica").
 
+O motor é escolhido pelo nome da voz no roteiro:
+  "pt-BR-AntonioNeural", "pt-BR-FranciscaNeural", ...  -> Azure (precisa de chave)
+  "pm_alex", "pm_santa", "pf_dora"                     -> Kokoro (offline)
+
+Azure: defina AZURE_SPEECH_KEY e AZURE_SPEECH_REGION (padrão: eastus) no seu computador.
+Plano gratuito (F0): 500 mil caracteres por mês; cada parte de 1 minuto usa ~1.100.
 Gera o áudio de cada cena e estima o tempo de cada palavra para as legendas.
-Vozes pt-BR disponíveis no Kokoro v1.0: pm_alex (masc.), pm_santa (masc.), pf_dora (fem.).
 """
 from __future__ import annotations
 
@@ -68,6 +73,38 @@ def _regiao_com_voz(audio: np.ndarray) -> tuple[int, int]:
 CACHE = RAIZ / "saida" / "cache_voz"
 
 
+def _azure(texto: str, voz: str, velocidade: float) -> np.ndarray:
+    """Síntese pela API REST do Azure Speech. Retorna áudio mono float32 a 24 kHz."""
+    import os
+    from xml.sax.saxutils import escape
+
+    import requests
+    regiao = os.environ.get("AZURE_SPEECH_REGION", "eastus")
+    # Na nuvem do Claude a chave é injetada pelo proxy; no seu computador, use a variável de ambiente.
+    chave = os.environ.get("AZURE_SPEECH_KEY", "injetada-pelo-proxy")
+    taxa = f"{(velocidade - 1) * 100:+.0f}%"
+    ssml = (f"<speak version='1.0' xml:lang='pt-BR'><voice name='{voz}'>"
+            f"<prosody rate='{taxa}'>{escape(texto)}</prosody></voice></speak>")
+    for tentativa in range(4):
+        r = requests.post(
+            f"https://{regiao}.tts.speech.microsoft.com/cognitiveservices/v1",
+            headers={"Ocp-Apim-Subscription-Key": chave, "Content-Type": "application/ssml+xml",
+                     "X-Microsoft-OutputFormat": "riff-24khz-16bit-mono-pcm", "User-Agent": "pipeline-videos"},
+            data=ssml.encode("utf-8"), timeout=60)
+        if r.status_code == 429:  # limite do plano grátis: espera e tenta de novo
+            import time
+            time.sleep(3 * (tentativa + 1))
+            continue
+        if r.status_code != 200:
+            raise SystemExit(f"Azure respondeu {r.status_code}: {r.text[:300]}")
+        break
+    import io
+    import soundfile as sf
+    audio, sr = sf.read(io.BytesIO(r.content), dtype="float32")
+    assert sr == SR, sr
+    return audio
+
+
 def _sintetizar(texto: str, voz: str, velocidade: float) -> np.ndarray:
     """Sintetiza com cache em disco: re-renderizar um vídeo não refaz a narração."""
     import hashlib
@@ -75,9 +112,12 @@ def _sintetizar(texto: str, voz: str, velocidade: float) -> np.ndarray:
     arq = CACHE / f"{chave}.npy"
     if arq.exists():
         return np.load(arq)
-    audio, sr = _carregar().create(texto, voice=voz, speed=velocidade, lang="pt-br")
-    assert sr == SR
-    audio = np.asarray(audio, dtype=np.float32)
+    if voz.startswith("pt-BR-") or voz.startswith("pt-PT-"):
+        audio = _azure(texto, voz, velocidade)
+    else:
+        audio, sr = _carregar().create(texto, voice=voz, speed=velocidade, lang="pt-br")
+        assert sr == SR
+        audio = np.asarray(audio, dtype=np.float32)
     CACHE.mkdir(parents=True, exist_ok=True)
     np.save(arq, audio)
     return audio

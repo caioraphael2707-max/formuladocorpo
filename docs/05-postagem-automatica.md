@@ -41,7 +41,7 @@
 - **Recomendação:** TikTok Studio (agendamento nativo, grátis) ou um agendador que já seja parceiro auditado do TikTok.
 - Ao postar, ative **"Conteúdo gerado por IA"** nas opções avançadas. Muitos agendadores não têm essa opção; nesses casos,
   confira no app depois de publicado.
-- Poste sempre a **versão longa** (acima de 1 minuto) para contar no Programa de Recompensas do Criador.
+- Todas as partes têm mais de 1 minuto, então contam para o Programa de Recompensas do Criador.
 
 ## Instagram (Reels)
 - A API de publicação da Meta exige: conta **profissional** (criador ou empresa) ligada a uma **Página do Facebook**, um app na

@@ -2,32 +2,32 @@
 
 Início: **07/12/2026** (segunda). Cada história ocupa 2 dias: **Parte 1** num dia, **Parte 2** no dia seguinte, no mesmo horário. Assim quem gostou da Parte 1 tem um motivo para seguir o perfil e voltar no dia seguinte.
 
-Horários de Brasília: TikTok 18h30 (versão longa, acima de 1 min), Reels 19h e Shorts 19h30 (versão curta). Ajuste os horários depois de 2 semanas, pelo painel de "quando seus seguidores estão online".
+Todos os vídeos têm mais de 1 minuto e o mesmo arquivo vai para as 3 redes. Horários de Brasília: TikTok 18h30, Reels 19h, Shorts 19h30. Ajuste os horários depois de 2 semanas, pelo painel de "quando seus seguidores estão online".
 
 Linhas: **A** = Contos · **B** = E se...? · **C** = Mundos impossíveis. Planilha completa, com legendas por plataforma e colunas de métricas: `calendario_30_dias.csv`.
 
 | Dia | Data | Linha | Caso | Parte | Título | Primeira frase | Status |
 |---|---|---|---|---|---|---|---|
 | 1 | 07/12 (seg) | A | #01 | 1 | O farol que acende sozinho há 100 anos · Parte 1 | Esse farol acende sozinho há cem anos. | pronto: saida/pacotes/01_farol/ (parte 1) |
-| 2 | 08/12 (ter) | A | #01 | 2 | O farol que acende sozinho há 100 anos · Parte 2 | Parte dois. O pescador chegou no topo do farol que acende sozinho. | pronto: saida/pacotes/01_farol/ (parte 2) |
+| 2 | 08/12 (ter) | A | #01 | 2 | O farol que acende sozinho há 100 anos · Parte 2 | Parte dois. Do outro lado do vidro, no topo do farol, estava o próprio Tião. | pronto: saida/pacotes/01_farol/ (parte 2) |
 | 3 | 09/12 (qua) | B | #05 | 1 | E se a Lua sumisse hoje à noite? · Parte 1 | E se a Lua sumisse hoje à noite? | pronto: saida/pacotes/05_lua_sumisse/ (parte 1) |
-| 4 | 10/12 (qui) | B | #05 | 2 | E se a Lua sumisse hoje à noite? · Parte 2 | Parte dois. Se a Lua sumisse, o pior não seria a noite escura. | pronto: saida/pacotes/05_lua_sumisse/ (parte 2) |
+| 4 | 10/12 (qui) | B | #05 | 2 | E se a Lua sumisse hoje à noite? · Parte 2 | Parte dois. Se a Lua sumisse hoje, o pior não seria a noite escura nem as marés menores. | pronto: saida/pacotes/05_lua_sumisse/ (parte 2) |
 | 5 | 11/12 (sex) | C | #08 | 1 | A cidade onde a sua sombra denuncia suas mentiras · Parte 1 | Existe uma cidade onde ninguém consegue mentir. | pronto: saida/pacotes/08_sombra_mentira/ (parte 1) |
-| 6 | 12/12 (sáb) | C | #08 | 2 | A cidade onde a sua sombra denuncia suas mentiras · Parte 2 | Parte dois. Na cidade onde a sombra foge de quem mente, as sombras não somem. | pronto: saida/pacotes/08_sombra_mentira/ (parte 2) |
+| 6 | 12/12 (sáb) | C | #08 | 2 | A cidade onde a sua sombra denuncia suas mentiras · Parte 2 | Parte dois. Na cidade onde a sombra foge de quem mente, as sombras que vão embora não somem. | pronto: saida/pacotes/08_sombra_mentira/ (parte 2) |
 | 7 | 13/12 (dom) | A | #02 | 1 | O prédio que não tem 13º andar · Parte 1 | No prédio onde eu moro, não existe o décimo terceiro andar. | pronto: saida/pacotes/02_decimo_terceiro/ (parte 1) |
-| 8 | 14/12 (seg) | A | #02 | 2 | O prédio que não tem 13º andar · Parte 2 | Parte dois. Eu bati na porta do décimo terceiro andar, e alguém respondeu com a minha voz: já vai! | pronto: saida/pacotes/02_decimo_terceiro/ (parte 2) |
+| 8 | 14/12 (seg) | A | #02 | 2 | O prédio que não tem 13º andar · Parte 2 | Parte dois. No décimo terceiro andar, eu bati na porta do meu apartamento. | pronto: saida/pacotes/02_decimo_terceiro/ (parte 2) |
 | 9 | 15/12 (ter) | B | #06 | 1 | E se você pulasse num buraco que atravessa a Terra? · Parte 1 | E se você pulasse num buraco que atravessa a Terra inteira? | pronto: saida/pacotes/06_buraco_terra/ (parte 1) |
-| 10 | 16/12 (qua) | B | #06 | 2 | E se você pulasse num buraco que atravessa a Terra? · Parte 2 | Parte dois. Você pulou num buraco que atravessa a Terra, e flutuou no centro do planeta. | pronto: saida/pacotes/06_buraco_terra/ (parte 2) |
+| 10 | 16/12 (qua) | B | #06 | 2 | E se você pulasse num buraco que atravessa a Terra? · Parte 2 | Parte dois. Você pulou num buraco que atravessa a Terra, e passou pelo centro do planeta flutuando. | pronto: saida/pacotes/06_buraco_terra/ (parte 2) |
 | 11 | 17/12 (qui) | C | #09 | 1 | A biblioteca com um livro para cada vida · Parte 1 | Existe uma biblioteca com um livro pra cada pessoa que já viveu. | pronto: saida/pacotes/09_biblioteca/ (parte 1) |
-| 12 | 18/12 (sex) | C | #09 | 2 | A biblioteca com um livro para cada vida · Parte 2 | Parte dois. Na biblioteca com um livro pra cada vida, Lúcia foi procurar o próprio livro. | pronto: saida/pacotes/09_biblioteca/ (parte 2) |
-| 13 | 19/12 (sáb) | A | #03 | 1 | A cidade que apaga às 23h. Menos uma janela · Parte 1 | Nessa cidade, todas as luzes apagam às onze da noite. Todas. | pronto: saida/pacotes/03_cidade_apagada/ (parte 1) |
-| 14 | 20/12 (dom) | A | #03 | 2 | A cidade que apaga às 23h. Menos uma janela · Parte 2 | Parte dois. Eu subi até a única janela acesa da cidade, e a porta estava aberta. | pronto: saida/pacotes/03_cidade_apagada/ (parte 2) |
+| 12 | 18/12 (sex) | C | #09 | 2 | A biblioteca com um livro para cada vida · Parte 2 | Parte dois. Na biblioteca com um livro pra cada vida, Lúcia quebrou a única regra. | pronto: saida/pacotes/09_biblioteca/ (parte 2) |
+| 13 | 19/12 (sáb) | A | #03 | 1 | A cidade que apaga às 23h. Menos uma janela · Parte 1 | Nessa cidade, todas as luzes apagam às onze da noite. Todas, ao mesmo tempo. | pronto: saida/pacotes/03_cidade_apagada/ (parte 1) |
+| 14 | 20/12 (dom) | A | #03 | 2 | A cidade que apaga às 23h. Menos uma janela · Parte 2 | Parte dois. Eu subi vinte andares no escuro até a única janela acesa da cidade. | pronto: saida/pacotes/03_cidade_apagada/ (parte 2) |
 | 15 | 21/12 (seg) | B | #07 | 1 | E se o Sol apagasse agora? · Parte 1 | E se o Sol apagasse agora? | pronto: saida/pacotes/07_sol_apagasse/ (parte 1) |
-| 16 | 22/12 (ter) | B | #07 | 2 | E se o Sol apagasse agora? · Parte 2 | Parte dois. O Sol apagou. E a Terra começa a esfriar. | pronto: saida/pacotes/07_sol_apagasse/ (parte 2) |
+| 16 | 22/12 (ter) | B | #07 | 2 | E se o Sol apagasse agora? · Parte 2 | Parte dois. O Sol apagou, e a Terra seguiu sozinha pelo espaço escuro. | pronto: saida/pacotes/07_sol_apagasse/ (parte 2) |
 | 17 | 23/12 (qua) | C | #10 | 1 | A praia onde o mar devolve tudo o que se perdeu · Parte 1 | Nessa praia, o mar devolve tudo o que alguém perdeu. | pronto: saida/pacotes/10_mar_devolve/ (parte 1) |
-| 18 | 24/12 (qui) | C | #10 | 2 | A praia onde o mar devolve tudo o que se perdeu · Parte 2 | Parte dois. O mar devolveu um pescador desaparecido havia quarenta anos. Com a mesma idade. | pronto: saida/pacotes/10_mar_devolve/ (parte 2) |
-| 19 | 25/12 (sex) | A | #04 | 1 | A trilha onde a cachoeira está sempre a 2 km · Parte 1 | Cinco amigos entraram nessa trilha às quatro da tarde. | pronto: saida/pacotes/04_trilha/ (parte 1) |
-| 20 | 26/12 (sáb) | A | #04 | 2 | A trilha onde a cachoeira está sempre a 2 km · Parte 2 | Parte dois. Os cinco amigos chegaram na fogueira, e os cinco estranhos se viraram. | pronto: saida/pacotes/04_trilha/ (parte 2) |
+| 18 | 24/12 (qui) | C | #10 | 2 | A praia onde o mar devolve tudo o que se perdeu · Parte 2 | Parte dois. O mar devolveu um pescador desaparecido havia quarenta anos. Com a mesma idade do dia em que sumiu. | pronto: saida/pacotes/10_mar_devolve/ (parte 2) |
+| 19 | 25/12 (sex) | A | #04 | 1 | A trilha onde a cachoeira está sempre a 2 km · Parte 1 | Cinco amigos entraram nessa trilha às quatro da tarde de um sábado. | pronto: saida/pacotes/04_trilha/ (parte 1) |
+| 20 | 26/12 (sáb) | A | #04 | 2 | A trilha onde a cachoeira está sempre a 2 km · Parte 2 | Parte dois. Cinco amigos perdidos numa trilha sem fim encontraram uma fogueira. | pronto: saida/pacotes/04_trilha/ (parte 2) |
 | 21 | 27/12 (dom) | A | #11 | 1 | O GPS que mandou virar onde não existe estrada · Parte 1 | O GPS mandou virar à esquerda. Não tinha estrada nenhuma ali. | ideia: pedir roteiro |
 | 21 | 27/12 (dom) | mix | compilação |  | Histórias impossíveis completas para assistir no escuro · Arquivo Impossível Vol. 1 | Histórias completas, Parte 1 e 2 juntas | python pipeline/compilar.py --todos --nome vol1 |
 | 22 | 28/12 (seg) | A | #11 | 2 | O GPS que mandou virar onde não existe estrada · Parte 2 | Parte dois. O GPS mandou virar à esquerda. Não tinha estrada nenhuma ali. | ideia: pedir roteiro |

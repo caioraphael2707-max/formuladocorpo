@@ -3,11 +3,10 @@
     python pipeline/produzir.py                       # todos os roteiros, todas as versões
     python pipeline/produzir.py roteiros/05_*.json    # só alguns
     python pipeline/produzir.py --paralelo 2          # 2 vídeos ao mesmo tempo (cada um usa ~2 núcleos)
-    python pipeline/produzir.py --versoes parte1_curta,parte2_curta
+    python pipeline/produzir.py --versoes parte1
 
 Saída em `saida/pacotes/<id>/`:
-  <id>_parte1_curta.mp4 / <id>_parte2_curta.mp4  -> YouTube Shorts e Instagram Reels
-  <id>_parte1_longa.mp4 / <id>_parte2_longa.mp4  -> TikTok (acima de 1 minuto cada)
+  <id>_parte1.mp4 / <id>_parte2.mp4  -> TikTok, YouTube Shorts e Instagram Reels (mais de 1 minuto cada)
   postagem.txt -> título, descrição, hashtags e checklist de cada parte em cada plataforma
 """
 from __future__ import annotations
@@ -32,7 +31,7 @@ def texto_postagem(r: dict) -> str:
                     if n == 2 else "Depois que a Parte 2 sair: fixe esta Parte 1 no topo do perfil por 2 dias.")
         blocos.append(f"""############ PARTE {n} ############
 
-=== YOUTUBE SHORTS ({r['id']}_parte{n}_curta.mp4) ===
+=== YOUTUBE SHORTS ({r['id']}_parte{n}.mp4) ===
 Título: {p['titulo']} #shorts
 Descrição:
 {p['descricao']}
@@ -40,14 +39,14 @@ Descrição:
 Configuração: marcar "Conteúdo alterado ou sintético" = SIM se houver imagens realistas de IA.
 {extra_yt}
 
-=== INSTAGRAM REELS ({r['id']}_parte{n}_curta.mp4) ===
+=== INSTAGRAM REELS ({r['id']}_parte{n}.mp4) ===
 Legenda:
 {p['titulo']} 👇
 {p['descricao']}
 {tags}
 Configuração: ativar o rótulo "Informações de IA" se houver imagens realistas de IA.
 
-=== TIKTOK ({r['id']}_parte{n}_longa.mp4) ===
+=== TIKTOK ({r['id']}_parte{n}.mp4) ===
 Legenda:
 {p['titulo']}
 {p['descricao'].splitlines()[0]} {p['descricao'].splitlines()[1]}
@@ -93,10 +92,10 @@ def main():
             status = "ok" if rc == 0 else "ERRO"
             aviso = ""
             if dur is not None:
-                if versao.endswith("longa") and dur < 61:
+                if dur < 61:
                     aviso = "  <-- ATENÇÃO: abaixo de 1 min, não conta no TikTok"
-                elif versao.endswith("curta") and not 30 <= dur <= 45:
-                    aviso = "  <-- fora da faixa de 30 a 45 s"
+                elif dur > 175:
+                    aviso = "  <-- acima de ~3 min: deixa de ser Short/Reel"
             print(f"[{status}] {destino.relative_to(RAIZ)} {dur or 0:.1f}s{aviso}", flush=True)
             if rc != 0:
                 print(log)

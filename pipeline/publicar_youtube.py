@@ -80,7 +80,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("roteiro", type=Path)
     ap.add_argument("--parte", type=int, default=1, choices=[1, 2])
-    ap.add_argument("--video", type=Path, help="padrão: saida/pacotes/<id>/<id>_parte<N>_curta.mp4")
+    ap.add_argument("--video", type=Path, help="padrão: saida/pacotes/<id>/<id>_parte<N>.mp4")
     ap.add_argument("--quando", help='"AAAA-MM-DD HH:MM" no horário de Brasília')
     ap.add_argument("--sem-ia-realista", action="store_true",
                     help="não marcar 'conteúdo sintético' (só se as imagens forem claramente não realistas)")
@@ -88,7 +88,7 @@ def main():
     a = ap.parse_args()
 
     r = json.loads(a.roteiro.read_text(encoding="utf-8"))
-    video = a.video or RAIZ / "saida" / "pacotes" / r["id"] / f"{r['id']}_parte{a.parte}_curta.mp4"
+    video = a.video or RAIZ / "saida" / "pacotes" / r["id"] / f"{r['id']}_parte{a.parte}.mp4"
     quando = datetime.strptime(a.quando, "%Y-%m-%d %H:%M").replace(tzinfo=BRASILIA) if a.quando else None
     corpo = montar_corpo(r, quando, not a.sem_ia_realista, a.parte)
     if a.teste:

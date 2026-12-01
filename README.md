@@ -15,7 +15,7 @@ python pipeline/produzir.py roteiros/01_farol.json   # partes 1 e 2 (curta + lon
 |---|---|
 | [docs/01-regras-e-expectativas.md](docs/01-regras-e-expectativas.md) | Regras de monetização checadas (YouTube 2027, TikTok, Instagram) e expectativas honestas |
 | [docs/02-canal.md](docs/02-canal.md) | Identidade do canal **Arquivo Impossível** e as 3 linhas para testar em 2 semanas |
-| [docs/03-roteiros.md](docs/03-roteiros.md) | As 10 histórias em **Parte 1 + Parte 2** (curta 30 a 45 s + longa acima de 1 min) em texto corrido |
+| [docs/03-roteiros.md](docs/03-roteiros.md) | As 10 histórias em **Parte 1 + Parte 2** (mais de 1 minuto cada) em texto corrido |
 | [docs/04-fluxo-de-producao.md](docs/04-fluxo-de-producao.md) | Rotina diária e onde encaixar voz, imagem e vídeo de IA |
 | [docs/05-postagem-automatica.md](docs/05-postagem-automatica.md) | Envio automático (API do YouTube), agendadores, configuração e riscos |
 | [docs/06-monetizacao.md](docs/06-monetizacao.md) | Afiliados, publis e produto próprio no Brasil |
@@ -40,7 +40,7 @@ python pipeline/produzir.py roteiros/01_farol.json   # partes 1 e 2 (curta + lon
 |---|---|---|
 | ffmpeg 6.1 (libx264 + AAC) | ✅ instalado | Renderização final e áudio |
 | Python 3.13 + Pillow + numpy | ✅ instalado | Cenas, legendas, trilha |
-| Voz (TTS) em português | ✅ **instalado por mim**: Kokoro v1.0 (offline, sem GPU) | Vozes pt-BR: `pm_alex`, `pm_santa` (masc.), `pf_dora` (fem.). Qualidade boa para um modelo grátis, mas abaixo do ElevenLabs. |
+| Voz (TTS) em português | ✅ **Microsoft Azure** (voz neural, plano grátis) + Kokoro offline como reserva | A voz do Kokoro soa artificial; a Azure é a voz padrão do canal. |
 | TTS online grátis (Edge TTS, Google) | ❌ bloqueado pela rede deste ambiente | Funciona no seu computador (`pip install edge-tts`, voz `pt-BR-AntonioNeural`) |
 | Geração de imagens por IA | ❌ não disponível aqui | Sem GPU e sem chave de API. Foi substituída por **cenas procedurais** (silhuetas animadas desenhadas por código). |
 | Geração de vídeo por IA | ❌ não disponível aqui | Exige serviço pago (veja abaixo) |
