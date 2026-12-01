@@ -31,7 +31,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 
 def pos_processo(rng_tiles, vinheta, img: Image.Image, i: int) -> bytes:
     a = np.asarray(img, np.int16)
-    g = rng_tiles[i % len(rng_tiles)]
+    g = rng_tiles[(i // 2) % len(rng_tiles)]  # muda a cada 2 quadros: menos bits
     a = a + g[..., None]
     a = (a * vinheta[..., None]).astype(np.int16)
     return np.clip(a, 0, 255).astype(np.uint8).tobytes()
@@ -41,7 +41,7 @@ def preparar_pos():
     rng = np.random.default_rng(0)
     tiles = []
     for _ in range(6):
-        pequeno = rng.normal(0, 9, (H // 2, W // 2)).astype(np.float32)
+        pequeno = rng.normal(0, 4, (H // 3, W // 3)).astype(np.float32)
         tiles.append(np.asarray(Image.fromarray(pequeno, mode="F").resize((W, H), Image.NEAREST), np.int16))
     yy, xx = np.ogrid[:H, :W]
     d = np.hypot((xx - W / 2) / (W / 2), (yy - H / 2) / (H / 2))
@@ -103,7 +103,7 @@ def gerar(caminho_roteiro: Path, versao: str = "curta", saida: Path | None = Non
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
            "-i", str(wav),
            "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
-           "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
+           "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "12M", "-bufsize", "24M", "-pix_fmt", "yuv420p",
            "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
            "-movflags", "+faststart", "-shortest", str(saida)]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
