@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# Site de demonstração: as páginas usam <meta name="robots" content="noindex">.
+# No site real: remover o noindex e adicionar "Sitemap: https://[domínio]/sitemap.xml".

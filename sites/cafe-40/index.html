@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Café 40 | Espresso, coados e pão de fermentação natural</title>
+  <meta name="description" content="Cafeteria de bairro no número 40: espresso, café coado na hora, grãos brasileiros e pão de fermentação natural. Veja cardápio, horário e como chegar.">
+  <!-- Site de demonstração com negócio fictício: não deve ser indexado. Remover no site real. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#DFE4D3">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Café 40 | Cafeteria de bairro">
+  <meta property="og:description" content="Espresso, coados e pão de fermentação natural no número 40.">
+  <!-- og:image exige URL absoluta: adicionar <meta property="og:image" content="https://[domínio]/og.png"> quando houver domínio. -->
+  <link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Café 40",
+    "description": "Cafeteria de bairro com espresso, café coado e pão de fermentação natural. (Negócio fictício de demonstração.)",
+    "servesCuisine": ["Café", "Padaria"],
+    "openingHoursSpecification": [
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:00", "closes": "19:00"},
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "16:00"}
+    ]
+  }
+  </script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#topo" aria-label="Café 40, voltar ao início" translate="no">
+        Café<span class="brand-num">40</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <nav class="site-nav" id="menu-principal" aria-label="Principal">
+        <ul>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#casa">A casa</a></li>
+          <li><a href="#graos">Grãos</a></li>
+          <li><a href="#receita">Receita</a></li>
+          <li class="nav-cta"><a class="btn btn-primary" href="#visite">Como chegar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <!-- HERO -->
+    <section class="hero" id="topo" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-mark" aria-hidden="true">
+          <span class="hero-four"><span>4</span></span>
+          <svg class="hero-cup" viewBox="0 0 236 200" focusable="false">
+            <!-- alça -->
+            <rect x="182" y="86" width="50" height="28" rx="14" fill="#F4F5EE" stroke="#221812" stroke-width="4"/>
+            <!-- borda da xícara (porcelana) -->
+            <circle cx="100" cy="100" r="94" fill="#F4F5EE" stroke="#221812" stroke-width="4"/>
+            <!-- café -->
+            <circle cx="100" cy="100" r="78" fill="#5A3519"/>
+            <!-- crema -->
+            <circle class="cup-crema" cx="100" cy="100" r="72" fill="#C98B4E"/>
+            <circle cx="100" cy="100" r="72" fill="none" stroke="#9E6633" stroke-width="5" opacity=".55"/>
+            <!-- latte art (tulipa) -->
+            <g class="cup-art">
+              <g transform="translate(100 104) scale(1.22) translate(-100 -104)">
+                <path d="M100 146c-3-4-6-7-6-11C70 118 56 100 60 84c3-13 15-20 27-17 7 2 11 7 13 12 2-5 6-10 13-12 12-3 24 4 27 17 4 16-10 34-34 51 0 4-3 7-6 11z" fill="#F1E6D2"/>
+                <path d="M100 151 98.8 84h2.4z" fill="#C98B4E"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+
+        <div class="hero-copy">
+          <h1 id="hero-title">Café passado na hora e pão que fermenta a noite inteira.</h1>
+          <p class="lead">Cafeteria de bairro no número 40. Espresso, coados e um balcão onde dá para conversar com quem tira o seu café.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#visite">Como chegar</a>
+            <a class="btn btn-secondary" href="#cardapio">Ver o cardápio</a>
+          </div>
+          <p class="open-status" data-open-status>
+            <span class="open-dot" aria-hidden="true"></span>
+            <span data-open-text>Segunda a sexta, 7h às 19h. Sábado, 8h às 16h.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- A CASA -->
+    <section class="casa" id="casa" aria-labelledby="casa-title">
+      <div class="container casa-grid">
+        <h2 id="casa-title">Um balcão, oito banquetas e o café pesado na balança.</h2>
+        <div class="casa-text">
+          <p>O <span translate="no">Café&nbsp;40</span> é uma cafeteria de bairro. Tiramos espresso, passamos coado na hora e assamos pão de fermentação natural toda manhã. O nome é o número da porta.</p>
+          <ul class="regras" aria-label="Regras do balcão">
+            <li><strong>Café pesado, não medido na colher.</strong> Cada dose sai da balança: 18&nbsp;g no espresso duplo, 1&nbsp;g para cada 16&nbsp;ml de água no coado.</li>
+            <li><strong>Leite que não ferve.</strong> Vaporizamos até 60–65&nbsp;°C, o ponto em que ele fica doce e sem gosto de queimado.</li>
+            <li><strong>Pergunte o que quiser.</strong> Quem tira o café sabe de onde veio o grão e explica como passar em casa.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARDÁPIO -->
+    <section class="cardapio" id="cardapio" aria-labelledby="cardapio-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="cardapio-title">Cardápio</h2>
+          <p class="note">Cardápio e preços de exemplo, para demonstração.</p>
+        </div>
+
+        <div class="tabs" data-tabs>
+          <div class="tablist" role="tablist" aria-label="Categorias do cardápio">
+            <button class="tab" role="tab" id="tab-espresso" aria-controls="painel-espresso" aria-selected="true" type="button">Espresso</button>
+            <button class="tab" role="tab" id="tab-coados" aria-controls="painel-coados" aria-selected="false" tabindex="-1" type="button">Coados</button>
+            <button class="tab" role="tab" id="tab-comidas" aria-controls="painel-comidas" aria-selected="false" tabindex="-1" type="button">Comidas</button>
+            <span class="tab-indicator" aria-hidden="true"></span>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="painel-espresso" aria-labelledby="tab-espresso" tabindex="0">
+            <h3 class="panel-title">Espresso</h3>
+            <ul class="menu-list">
+              <li class="menu-item"><span class="menu-name">Espresso</span><span class="menu-price">R$&nbsp;7,00</span><span class="menu-desc">Dose curta do blend da casa, Sul de Minas.</span></li>
+              <li class="menu-item"><span class="menu-name">Espresso duplo</span><span class="menu-price">R$&nbsp;10,00</span><span class="menu-desc">18&nbsp;g de café, cerca de 40&nbsp;ml na xícara.</span></li>
+              <li class="menu-item"><span class="menu-name">Cortado</span><span class="menu-price">R$&nbsp;9,50</span><span class="menu-desc">Espresso com a mesma medida de leite vaporizado.</span><span class="menu-allergen">Contém leite.</span></li>
+              <li class="menu-item"><span class="menu-name">Cappuccino</span><span class="menu-price">R$&nbsp;13,00</span><span class="menu-desc">Xícara de 180&nbsp;ml, espuma fina.</span><span class="menu-allergen">Contém leite.</span></li>
+              <li class="menu-item"><span class="menu-name">Latte</span><span class="menu-price">R$&nbsp;14,00</span><span class="menu-desc">Copo de 240&nbsp;ml. Leite de aveia sem custo extra.</span><span class="menu-allergen">Contém leite ou aveia (glúten).</span></li>
+              <li class="menu-item"><span class="menu-name">Mocha</span><span class="menu-price">R$&nbsp;16,00</span><span class="menu-desc">Latte com chocolate 70% derretido na hora.</span><span class="menu-allergen">Contém leite e soja.</span></li>
+              <li class="menu-item"><span class="menu-name">Espresso tônica</span><span class="menu-price">R$&nbsp;17,00</span><span class="menu-desc">Água tônica, gelo e uma dose de espresso por cima.</span></li>
+            </ul>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="painel-coados" aria-labelledby="tab-coados" tabindex="0">
+            <h3 class="panel-title">Coados</h3>
+            <ul class="menu-list">
+              <li class="menu-item"><span class="menu-name">Coado do dia (V60)</span><span class="menu-price">R$&nbsp;15,00</span><span class="menu-desc">300&nbsp;ml, passado na sua frente com o grão da semana.</span></li>
+              <li class="menu-item"><span class="menu-name">Prensa francesa para dois</span><span class="menu-price">R$&nbsp;22,00</span><span class="menu-desc">500&nbsp;ml, quatro minutos de infusão, corpo mais denso.</span></li>
+              <li class="menu-item"><span class="menu-name">Cold brew</span><span class="menu-price">R$&nbsp;15,00</span><span class="menu-desc">Extraído a frio por 16 horas, servido com gelo.</span></li>
+            </ul>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="painel-comidas" aria-labelledby="tab-comidas" tabindex="0">
+            <h3 class="panel-title">Comidas</h3>
+            <ul class="menu-list">
+              <li class="menu-item"><span class="menu-name">Pão na chapa</span><span class="menu-price">R$&nbsp;9,00</span><span class="menu-desc">Pão de fermentação natural com manteiga.</span><span class="menu-allergen">Contém glúten e leite.</span></li>
+              <li class="menu-item"><span class="menu-name">Tostex de queijo meia-cura</span><span class="menu-price">R$&nbsp;19,00</span><span class="menu-desc">Prensado até o queijo escorrer pelas bordas.</span><span class="menu-allergen">Contém glúten e leite.</span></li>
+              <li class="menu-item"><span class="menu-name">Pão de queijo (3 unidades)</span><span class="menu-price">R$&nbsp;12,00</span><span class="menu-desc">Assado em fornadas pequenas ao longo do dia.</span><span class="menu-allergen">Contém leite e ovos.</span></li>
+              <li class="menu-item"><span class="menu-name">Bolo do dia (fatia)</span><span class="menu-price">R$&nbsp;12,00</span><span class="menu-desc">Pergunte no balcão qual saiu do forno hoje.</span><span class="menu-allergen">Contém glúten, leite e ovos.</span></li>
+              <li class="menu-item"><span class="menu-name">Cookie de chocolate 70%</span><span class="menu-price">R$&nbsp;11,00</span><span class="menu-desc">Massa descansada por 24 horas, sal na superfície.</span><span class="menu-allergen">Contém glúten, leite, ovos e soja.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="allergen-note">Alergias: nossa cozinha manipula glúten, leite, ovos, soja e castanhas, por isso pode haver contato cruzado. Avise a equipe antes de pedir.</p>
+      </div>
+    </section>
+
+    <!-- GRÃOS -->
+    <section class="graos" id="graos" aria-labelledby="graos-title">
+      <div class="container">
+        <div class="section-head section-head--dark">
+          <h2 id="graos-title">Grãos da semana</h2>
+          <p>Três cafés brasileiros, torrados na segunda-feira. Usamos no balcão e vendemos em pacotes de 250&nbsp;g, moídos na hora para o seu método.</p>
+          <p class="note">Grãos e preços de exemplo.</p>
+        </div>
+
+        <ul class="labels">
+          <li class="label">
+            <p class="label-region">Sul de Minas <span>MG</span></p>
+            <dl class="label-data">
+              <div><dt>Processo</dt><dd>Natural</dd></div>
+              <div><dt>Notas</dt><dd>Chocolate ao leite, castanha, final doce</dd></div>
+              <div><dt>No balcão</dt><dd>Espresso da casa</dd></div>
+            </dl>
+            <p class="label-price"><span class="visually-hidden">Pacote de 250 g: </span>R$&nbsp;58,00</p>
+          </li>
+          <li class="label">
+            <p class="label-region">Alta Mogiana <span>SP</span></p>
+            <dl class="label-data">
+              <div><dt>Processo</dt><dd>Cereja descascado</dd></div>
+              <div><dt>Notas</dt><dd>Caramelo, laranja, corpo médio</dd></div>
+              <div><dt>No balcão</dt><dd>Coado do dia</dd></div>
+            </dl>
+            <p class="label-price"><span class="visually-hidden">Pacote de 250 g: </span>R$&nbsp;62,00</p>
+          </li>
+          <li class="label">
+            <p class="label-region">Chapada Diamantina <span>BA</span></p>
+            <dl class="label-data">
+              <div><dt>Processo</dt><dd>Natural fermentado</dd></div>
+              <div><dt>Notas</dt><dd>Frutas vermelhas, melaço, acidez viva</dd></div>
+              <div><dt>No balcão</dt><dd>V60 e cold brew</dd></div>
+            </dl>
+            <p class="label-price"><span class="visually-hidden">Pacote de 250 g: </span>R$&nbsp;78,00</p>
+          </li>
+        </ul>
+
+        <form class="aviso" id="form-aviso" novalidate>
+          <div class="aviso-intro">
+            <h3 class="aviso-title">Receba um e-mail quando chegar grão novo.</h3>
+            <p class="aviso-sub">Um aviso por semana, no máximo. Cancela com um clique.</p>
+          </div>
+          <div class="aviso-fields">
+          <div class="field">
+            <label for="aviso-email">Seu e-mail</label>
+            <input id="aviso-email" name="email" type="email" inputmode="email" autocomplete="email" spellcheck="false" placeholder="nome@exemplo.com" aria-describedby="aviso-email-erro" required>
+            <p class="field-error" id="aviso-email-erro" hidden></p>
+          </div>
+          <div class="field field-check">
+            <input id="aviso-consentimento" name="consentimento" type="checkbox" aria-describedby="aviso-consentimento-erro" required>
+            <label for="aviso-consentimento">Quero receber o aviso por e-mail e li a <button type="button" class="link-inline" data-dialog="dlg-privacidade">Política de Privacidade</button>.</label>
+            <p class="field-error" id="aviso-consentimento-erro" hidden></p>
+          </div>
+          <button class="btn btn-light" type="submit">Quero o aviso</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- RECEITA -->
+    <section class="receita" id="receita" aria-labelledby="receita-title">
+      <div class="container receita-grid">
+        <div>
+          <h2 id="receita-title">Leve a receita do coado para casa.</h2>
+          <ol class="passos">
+            <li>Aqueça a água a 92–96&nbsp;°C. Sem termômetro: ferveu, espere 30 segundos.</li>
+            <li>Moa o café médio-fino, com textura parecida com a do açúcar cristal.</li>
+            <li>Molhe o pó com o dobro do peso dele em água e espere 30 segundos.</li>
+            <li>Despeje o resto em círculos lentos, terminando em cerca de 3 minutos.</li>
+          </ol>
+        </div>
+
+        <div class="calc" data-calc>
+          <label class="calc-label" for="calc-cafe">Quanto café você vai usar?</label>
+          <div class="calc-row">
+            <input id="calc-cafe" type="range" min="10" max="40" step="1" value="20" aria-describedby="calc-resultado">
+            <output class="calc-grams" for="calc-cafe" data-calc-grams>20&nbsp;g</output>
+          </div>
+          <div class="calc-result" id="calc-resultado">
+            <svg class="calc-jar" viewBox="0 0 80 110" aria-hidden="true" focusable="false">
+              <clipPath id="jar-clip"><path d="M14 10h52l-6 92a6 6 0 0 1-6 6H26a6 6 0 0 1-6-6z"/></clipPath>
+              <g clip-path="url(#jar-clip)">
+                <rect class="calc-water" x="0" y="10" width="80" height="100" fill="#5A3519"/>
+              </g>
+              <path d="M14 10h52l-6 92a6 6 0 0 1-6 6H26a6 6 0 0 1-6-6z" fill="none" stroke="#221812" stroke-width="3"/>
+            </svg>
+            <p><span class="calc-big" data-calc-water>320&nbsp;ml</span> de água<br>
+              <span class="calc-small">Rende cerca de <span data-calc-yield>280&nbsp;ml</span> na xícara (o pó segura um pouco da água).</span></p>
+          </div>
+          <p class="calc-ratio">Proporção 1:16, a mesma do nosso balcão.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISITE -->
+    <section class="visite" id="visite" aria-labelledby="visite-title">
+      <div class="container visite-grid">
+        <div class="visite-info">
+          <h2 id="visite-title">Venha pelo número 40.</h2>
+          <address class="endereco">
+            [Rua], 40<br>
+            [Bairro], [Cidade]/[UF]<br>
+            CEP [CEP]
+          </address>
+          <table class="horarios">
+            <caption>Horário de funcionamento (exemplo)</caption>
+            <tbody>
+              <tr data-days="1,2,3,4,5"><th scope="row">Segunda a sexta</th><td>7h às 19h</td></tr>
+              <tr data-days="6"><th scope="row">Sábado</th><td>8h às 16h</td></tr>
+              <tr data-days="0"><th scope="row">Domingo</th><td>Fechado</td></tr>
+            </tbody>
+          </table>
+          <div class="visite-actions">
+            <button class="btn btn-primary" type="button" data-demo="rotas">Abrir rotas no Google Maps</button>
+            <button class="btn btn-secondary" type="button" data-demo="whatsapp">Conversar no WhatsApp</button>
+          </div>
+        </div>
+
+        <figure class="mapa">
+          <svg viewBox="0 0 480 400" role="img" aria-labelledby="mapa-titulo" focusable="false">
+            <title id="mapa-titulo">Mapa ilustrativo da quadra do Café 40</title>
+            <rect width="480" height="400" fill="#F4F5EE"/>
+            <g fill="#DFE4D3">
+              <rect x="24" y="24" width="168" height="120" rx="6"/>
+              <rect x="232" y="24" width="224" height="120" rx="6"/>
+              <rect x="24" y="184" width="168" height="192" rx="6"/>
+              <rect x="232" y="184" width="104" height="192" rx="6"/>
+              <rect x="376" y="184" width="80" height="192" rx="6"/>
+            </g>
+            <rect x="256" y="200" width="56" height="60" rx="4" fill="#C9D0BB"/>
+            <g fill="none" stroke="#B9BFAD" stroke-width="2" stroke-dasharray="6 8">
+              <path d="M0 164h480"/><path d="M212 0v400"/><path d="M356 164v236"/>
+            </g>
+            <g transform="translate(284 196)">
+              <path d="M0 -58c-17 0-30 13-30 30 0 22 30 50 30 50s30-28 30-50c0-17-13-30-30-30z" fill="#9C1B30"/>
+              <text x="0" y="-21" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="22" fill="#F4F5EE">40</text>
+            </g>
+          </svg>
+          <figcaption>Mapa ilustrativo. No site real, este espaço abre o Google Maps só quando você clica, para a página continuar leve.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="footer-logo" aria-hidden="true" translate="no">Café<span class="brand-num">40</span></p>
+        <p><span translate="no">Café&nbsp;40</span> é nome fantasia de [Razão social]<br>CNPJ [CNPJ]</p>
+        <address>[Rua], 40, [Bairro], [Cidade]/[UF], CEP [CEP]</address>
+      </div>
+      <div>
+        <h2 class="footer-title">Atendimento</h2>
+        <p>Segunda a sexta, 7h às 19h<br>Sábado, 8h às 16h<br>Domingo fechado</p>
+        <ul class="footer-links">
+          <li><button type="button" class="link-inline" data-demo="whatsapp">WhatsApp [WhatsApp]</button></li>
+          <li><button type="button" class="link-inline" data-demo="email">E-mail [e-mail]</button></li>
+          <li><button type="button" class="link-inline" data-demo="instagram">Instagram [@instagram]</button></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Informações</h2>
+        <ul class="footer-links">
+          <li><button type="button" class="link-inline" data-dialog="dlg-privacidade">Política de Privacidade</button></li>
+          <li><button type="button" class="link-inline" data-dialog="dlg-termos">Termos de Uso</button></li>
+          <li><button type="button" class="link-inline" data-dialog="dlg-cookies">Política de Cookies</button></li>
+          <li><button type="button" class="link-inline" data-cookie-prefs>Preferências de cookies</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-legal">
+      <p>Preços e itens do cardápio sujeitos a alteração sem aviso prévio, enquanto durar o estoque. Produtos podem conter glúten, leite, ovos, soja e castanhas; avise a equipe sobre alergias.</p>
+      <p><span translate="no">Café&nbsp;40</span> é um negócio fictício criado pela Axion Sites para demonstração. Cardápio, preços, grãos e horários são exemplos; dados entre colchetes seriam preenchidos com as informações do cliente.</p>
+      <p>© <span data-year>2026</span> <span translate="no">Café&nbsp;40</span>. Todos os direitos reservados.</p>
+      <p class="preview-tag">Prévia · proposta de site</p>
+    </div>
+  </footer>
+
+  <!-- Aviso de cookies -->
+  <div class="cookie-banner" id="cookie-banner" role="region" aria-label="Aviso de cookies" hidden>
+    <p>Usamos só o essencial para o site funcionar. Estatísticas de visita só entram com o seu aceite. <button type="button" class="link-inline" data-dialog="dlg-cookies">Ler a Política de Cookies</button>.</p>
+    <div class="cookie-actions">
+      <button type="button" class="btn btn-secondary btn-sm" data-cookie-choice="essenciais">Só essenciais</button>
+      <button type="button" class="btn btn-primary btn-sm" data-cookie-choice="todos">Aceitar todos</button>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Janelas legais -->
+  <dialog class="dialog" id="dlg-privacidade" aria-labelledby="dlg-privacidade-t">
+    <div class="dialog-head">
+      <h2 id="dlg-privacidade-t">Política de Privacidade</h2>
+      <button type="button" class="dialog-close" data-close aria-label="Fechar Política de Privacidade">×</button>
+    </div>
+    <div class="dialog-body">
+      <p class="note">Última atualização: 2 de dezembro de 2026.</p>
+      <h3>Quem é o controlador</h3>
+      <p>[Razão social], nome fantasia <span translate="no">Café&nbsp;40</span>, CNPJ [CNPJ], com sede em [Rua], 40, [Bairro], [Cidade]/[UF], CEP [CEP].</p>
+      <h3>Quais dados coletamos e para quê</h3>
+      <ul>
+        <li><strong>E-mail</strong>, quando você pede o aviso de grão novo: para mandar esse aviso.</li>
+        <li><strong>Sua escolha sobre cookies</strong>, guardada no seu próprio navegador: para não perguntar de novo.</li>
+        <li><strong>Mensagens pelo WhatsApp</strong>, quando você nos chama: para responder e atender pedidos.</li>
+      </ul>
+      <h3>Base legal (LGPD, art. 7º)</h3>
+      <p>Consentimento (inciso I) para o aviso por e-mail, que pode ser revogado a qualquer momento. Execução de contrato e procedimentos preliminares (inciso V) para atender pedidos e dúvidas.</p>
+      <h3>Com quem compartilhamos</h3>
+      <p>Só com fornecedores necessários para o serviço: a empresa que hospeda o site ([hospedagem]), a ferramenta de envio de e-mail ([ferramenta de e-mail]) e o WhatsApp (Meta), quando você escolhe falar por lá. Não vendemos dados.</p>
+      <h3>Por quanto tempo guardamos</h3>
+      <p>O e-mail, até você cancelar o aviso. Conversas de atendimento, pelo tempo necessário para resolver o pedido e cumprir obrigações legais.</p>
+      <h3>Seus direitos (art. 18)</h3>
+      <p>Você pode pedir confirmação de que tratamos seus dados, acesso, correção, anonimização, bloqueio ou eliminação, portabilidade, informação sobre com quem compartilhamos e revogação do consentimento. Também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD), em gov.br/anpd.</p>
+      <h3>Segurança e incidentes</h3>
+      <p>Usamos conexão segura (HTTPS) e acesso restrito aos dados. Se houver um incidente que possa causar risco ou dano relevante, comunicaremos a ANPD e as pessoas afetadas, como manda o art. 48 da LGPD.</p>
+      <h3>Encarregado (canal de privacidade)</h3>
+      <p>[Nome do encarregado], pelo e-mail [e-mail] ou WhatsApp [WhatsApp].</p>
+    </div>
+  </dialog>
+
+  <dialog class="dialog" id="dlg-termos" aria-labelledby="dlg-termos-t">
+    <div class="dialog-head">
+      <h2 id="dlg-termos-t">Termos de Uso</h2>
+      <button type="button" class="dialog-close" data-close aria-label="Fechar Termos de Uso">×</button>
+    </div>
+    <div class="dialog-body">
+      <p class="note">Última atualização: 2 de dezembro de 2026.</p>
+      <h3>Preços e informações</h3>
+      <p>Cardápio, preços, horários e grãos podem mudar. Vale o que for confirmado no balcão ou no atendimento.</p>
+      <h3>Pedidos por outros canais</h3>
+      <p>Pedidos feitos pelo WhatsApp ou por aplicativos de entrega seguem também as regras desses serviços.</p>
+      <h3>Propriedade intelectual</h3>
+      <p>A marca, o logotipo, os textos e as ilustrações deste site pertencem ao <span translate="no">Café&nbsp;40</span>. Não use sem autorização.</p>
+      <h3>Links externos</h3>
+      <p>Links para sites de terceiros são oferecidos por conveniência; não respondemos pelo conteúdo deles.</p>
+      <h3>Disponibilidade</h3>
+      <p>O site pode ficar fora do ar ou conter erros. Se encontrar algum, avise a gente.</p>
+      <h3>Lei aplicável</h3>
+      <p>Estes termos seguem a lei brasileira, incluindo o Código de Defesa do Consumidor, e não limitam nenhum direito seu como consumidor. Você pode recorrer ao foro do seu domicílio.</p>
+    </div>
+  </dialog>
+
+  <dialog class="dialog" id="dlg-cookies" aria-labelledby="dlg-cookies-t">
+    <div class="dialog-head">
+      <h2 id="dlg-cookies-t">Política de Cookies</h2>
+      <button type="button" class="dialog-close" data-close aria-label="Fechar Política de Cookies">×</button>
+    </div>
+    <div class="dialog-body">
+      <p class="note">Última atualização: 2 de dezembro de 2026.</p>
+      <h3>Essenciais</h3>
+      <p>Guardamos no seu navegador (armazenamento local) apenas a sua escolha sobre cookies. Sem isso o aviso apareceria em toda visita.</p>
+      <h3>Estatística</h3>
+      <p>Hoje o site não usa ferramentas de estatística. Se passar a usar, elas só serão ativadas se você escolher “Aceitar todos”.</p>
+      <h3>Terceiros</h3>
+      <p>O mapa e o WhatsApp são serviços de terceiros (Google e Meta), que só são carregados quando você clica neles e seguem as políticas dessas empresas.</p>
+      <h3>Como mudar sua escolha</h3>
+      <p>Use o link “Preferências de cookies” no rodapé a qualquer momento.</p>
+    </div>
+  </dialog>
+</body>
+</html>
