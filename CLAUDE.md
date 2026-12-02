@@ -25,6 +25,34 @@ Instala o `playwright-cli` se faltar e baixa a biblioteca Awesome Design em
 | `site-sem-cara-de-ia` (conta) | skill da conta | Direção de arte própria, copy específica, animação com propósito. |
 | `politica-antiprocesso-axion-sites` (conta) | skill da conta | Rodapé legal, LGPD, termos, cookies, avisos por ramo, honestidade de conteúdo. |
 
+### SEO (`.claude/skills/`)
+
+| Skill | Origem | Uso |
+|---|---|---|
+| `site-architecture` | coreyhaines31/marketingskills | Etapa 1–2: quais páginas, hierarquia, URLs, navegação, links internos. |
+| `schema` | coreyhaines31/marketingskills | Etapa 4: JSON-LD (LocalBusiness, horário, endereço, avaliações reais). Nunca inventar dados no schema. |
+| `seo-audit` | coreyhaines31/marketingskills | Etapa 6: auditoria técnica (indexação, canonical, sitemap, robots, Core Web Vitals, SEO local). |
+| `on-page` | Illyism/seo-skills | Etapa 6: checagem rápida de title, H1, meta, HTML renderizado no servidor. |
+| `ai-seo` | coreyhaines31/marketingskills | Etapa 6: legibilidade para ChatGPT/Perplexity/AI Overviews (robots de IA, llms.txt, conteúdo citável). |
+
+Ahrefs/Semrush citados nas skills são opcionais (não temos). Marcas “◆ Verified Partner” na
+coleção de marketing são parcerias comerciais do autor — não tratar como recomendação.
+
+### Animação (`.claude/skills/`)
+
+| Skill | Origem | Uso |
+|---|---|---|
+| `gsap-core`, `gsap-timeline` | greensock/gsap-skills (oficial) | Intro, sequências, stagger, `gsap.matchMedia()` para responsivo e reduced-motion. |
+| `gsap-scrolltrigger` | greensock/gsap-skills (oficial) | Animações ligadas à rolagem, pin, scrub, parallax. |
+| `gsap-performance` | greensock/gsap-skills (oficial) | Transforms, sem layout thrashing, `will-change` com parcimônia. |
+| `micro-interaction` | iart-ai/web-animation-skills | Hover, press, toggles, menus, toasts, modais. |
+| `page-transition-animation` | iart-ai/web-animation-skills | Transições entre páginas (View Transitions API). |
+| `60fps-animation` | iart-ai/web-animation-skills | Diagnóstico e correção de travamentos. |
+| `accessible-animation` | iart-ai/web-animation-skills | Reduced-motion em níveis (não “tudo ou nada”); WCAG 2.3.3. |
+
+Regra de escolha: CSS nativo primeiro para efeitos simples; GSAP só quando houver
+sequência/rolagem que justifique o peso (~25 kB gz core + ScrollTrigger).
+
 ### Adaptação obrigatória do image-to-code
 
 A skill foi escrita para o Codex e manda **gerar imagens** de design antes de codar.
@@ -54,10 +82,13 @@ visível em notebook pequeno (14–15), sem cards dentro de cards (16).
 4. **Desenvolvimento** — seguir o `DESIGN.md` como contrato (tokens em CSS custom
    properties). Semântico, mobile-first, componentes reutilizáveis, imagens otimizadas
    (AVIF/WebP, `width`/`height`, lazy abaixo da dobra), fontes com `font-display: swap`.
-5. **Animação** — planejada por seção, com propósito; só `transform`/`opacity`;
+   Title/meta/H1 únicos por página, sitemap.xml, robots.txt e JSON-LD (`schema`).
+5. **Animação** — planejada por seção, com propósito (skills `gsap-*`, `micro-interaction`,
+   `page-transition-animation`, `accessible-animation`); só `transform`/`opacity`;
    `prefers-reduced-motion`; nada que bloqueie conteúdo ou derrube o LCP.
-6. **Auditoria** — rodar `web-design-guidelines` sobre os arquivos de UI e corrigir todos
-   os itens (ou justificar por escrito os que não se aplicam).
+6. **Auditoria** — rodar `web-design-guidelines` sobre os arquivos de UI, `seo-audit` +
+   `on-page` + `ai-seo` sobre as páginas e `60fps-animation` se houver travamento. Corrigir
+   todos os itens (ou justificar por escrito os que não se aplicam).
 7. **Testes no navegador** — `playwright-cli` em 1440×900, 820×1180 e 390×844: todas as
    seções, links, menu mobile, formulários (válido e inválido), foco por teclado, console sem
    erros, sem rolagem horizontal. Screenshots em `qa/<data>/`; **olhar cada uma** e listar problemas.
