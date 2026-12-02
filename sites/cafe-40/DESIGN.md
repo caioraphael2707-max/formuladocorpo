@@ -1,28 +1,30 @@
 ---
-version: 1
+version: 2  # v2: paleta "Claro premium" e rolagem cinematográfica (escolhas do usuário)
 name: Café 40 — Design System
-description: Cafeteria de bairro desenhada a partir do próprio grão — fundo verde-acinzentado do café cru, texto na cor da torra escura e a cereja do café como única cor de ação. A personalidade vem de um numeral gigante "40" em que o zero é uma xícara vista de cima.
+description: Cafeteria de bairro em porcelana clara, tinta quase preta e um laranja vivo como única cor de ação; a página conta o caminho do grão até a xícara pela rolagem. A personalidade vem de um numeral gigante "40" em que o zero é uma xícara vista de cima.
 references:
   - starbucks: ritmo de faixas de cor (claro → claro → faixa escura → claro → rodapé escuro) e cores com papéis fixos; pressionar botão com scale(.97). NÃO o verde nem a tipografia.
   - nike: contraste tipográfico extremo — numeral display enorme como imagem principal no lugar de foto. NÃO o preto e branco nem a caixa alta em tudo.
   - oura: espaço vazio como pausa entre capítulos. Invertido: aqui a sans carrega emoção (display) e a serifada carrega leitura; NÃO a paleta creme.
 client_identity:
   logo: "Café 40" em Bricolage Grotesque condensada + zero-xícara (SVG próprio)
-  brand_colors_source: cores do grão de café (cru, torrado, cereja); cliente fictício
+  brand_colors_source: paleta "Claro premium" escolhida pelo usuário (porcelana, preto, laranja vivo, areia); cliente fictício
 
 colors:
-  canvas: "#DFE4D3"       # grão verde — fundo principal
-  surface: "#F4F5EE"      # flor do café — seções alternadas, inputs, janelas
-  ink: "#221812"          # torra — texto e faixas escuras (13.4:1 no canvas)
-  ink-muted: "#5B524A"    # texto secundário (5.9:1 canvas, 7.0:1 surface)
-  hairline: "#B9BFAD"     # divisórias decorativas apenas
-  control-border: "#7C8270" # borda de input (3.6:1, WCAG 1.4.11)
-  primary: "#9C1B30"      # cereja — botão principal, foco, destaque (6.2:1 canvas)
-  on-primary: "#F4F5EE"   # 7.3:1
-  crema: "#C98B4E"        # SÓ dentro da xícara/ilustrações e texto grande sobre torra (6.0:1)
-  cereja-claro: "#E8A0A8" # links/foco sobre a faixa escura (8.3:1 em ink)
-  success: "#2D6A3E"      # "aberto agora", sucesso de formulário (5.0:1)
-  error: "#9A3A0E"        # erro de formulário (5.4:1 canvas, 6.4:1 surface)
+  canvas: "#F7F3EE"       # porcelana — fundo principal
+  surface: "#EFE8DF"      # seções alternadas
+  paper: "#FFFFFF"        # inputs, janelas, rótulos
+  ink: "#121010"          # texto (17.2:1 no canvas)
+  espresso: "#17110E"     # faixas escuras (grãos, rodapé)
+  ink-muted: "#5E5650"    # texto secundário (6.5:1 canvas)
+  hairline: "#D8CFC4"     # areia — divisórias decorativas apenas
+  control-border: "#8A8078" # borda de input (3.9:1 no paper, 3.5:1 no canvas — WCAG 1.4.11)
+  primary: "#FF5A1F"      # laranja — SÓ preenchimento (botão, pino, barras) com texto ink (6.1:1) ou texto sobre espresso (6.0:1). Sobre o claro dá 2.8:1: nunca texto pequeno
+  on-primary: "#121010"
+  primary-text: "#B8400F" # laranja escurecido para texto pequeno e anel de foco no claro (5.0:1)
+  crema: "#C98B4E"        # só dentro das ilustrações
+  success: "#2D6A3E"
+  error: "#9A3A0E"
 
 typography:
   display:   { fontFamily: Bricolage Grotesque, fontSize: "clamp(9rem, 32vw, 26rem)", fontWeight: 800, fontStretch: 75%, lineHeight: .8, letterSpacing: -0.04em }
@@ -46,13 +48,14 @@ elevation:
   raised: "0 1px 0 rgba(34,24,18,.08), 0 12px 32px -16px rgba(34,24,18,.35)"  # só toast, janelas e aviso de cookies
 
 motion:
-  easing: { out: "cubic-bezier(.2,.7,.2,1)", spring: "cubic-bezier(.34,1.4,.64,1)" }
+  library: GSAP 3.15 + ScrollTrigger (vendorizado em js/vendor/, ~45 kB gz). Justificativa (regra "CSS primeiro" do CLAUDE.md): cenas fixadas com scrub, trilha horizontal e contadores ligados à rolagem não têm equivalente CSS com suporte amplo.
+  easing: { out: "cubic-bezier(.2,.7,.2,1)", spring: "cubic-bezier(.34,1.4,.64,1)", scroll: "none (scrub)" }
   duration: { micro: 140ms, ui: 240ms, intro: 1100ms }
   principles:
-    - Só transform/opacity; nunca transition: all
-    - Uma única sequência automática (a xícara do hero); o resto responde ao usuário
-    - prefers-reduced-motion — nível 1: sem intro nem giro; transições de UI viram fade de 1 frame
-    - Nenhum texto escondido esperando scroll
+    - Só transform/opacity (e atributo fill nas cores do grão, em SVG pequeno)
+    - Todo conteúdo existe no HTML; sem JS / sem GSAP / movimento reduzido → estado estático completo
+    - prefers-reduced-motion — cenas fixadas, trilha horizontal e giro desligados (gsap.matchMedia)
+    - ScrollTrigger.refresh() quando o layout muda (fontes, aba, mensagens do formulário)
 
 breakpoints: { sm: 480px, md: 768px, lg: 1024px, xl: 1440px }
 ---
@@ -64,9 +67,9 @@ uma assinatura que ninguém confunda com outra cafeteria: o "40" gigante cujo ze
 xícara vista de cima, com o desenho da crema.
 
 ## Colors
-80% grão verde/flor, 15% torra (texto e duas faixas escuras), 5% cereja. A cereja aparece
-apenas no botão principal ("Como chegar"), no foco do teclado, na aba ativa e no pino do
-mapa. A crema nunca é cor de texto sobre fundo claro.
+85% porcelana/areia, 10% preto (texto, faixa dos grãos, rodapé), 5% laranja. O laranja
+aparece no botão principal, no "40" da marca, no pino do mapa, nas barras de progresso e
+no brilho da cena de extração. Em texto pequeno sobre o claro usa-se `primary-text`.
 
 ## Typography
 Bricolage Grotesque (variável, eixo de largura) é a voz: o numeral e os títulos em
@@ -76,7 +79,7 @@ sem rótulo em caixa alta acima de título.
 
 ## Layout
 Mobile-first. Ritmo de faixas: hero (canvas) → a casa (surface) → cardápio (canvas) →
-grãos (torra, escura) → receita (surface) → visite (canvas) → rodapé (torra).
+do grão à xícara (cena fixada) → grãos (espresso, escura) → receita (surface) → visite (canvas) → rodapé (espresso, marca gigante).
 Cada seção tem um alinhamento diferente: hero assimétrico, casa em coluna estreita
 deslocada, cardápio em lista larga, grãos em linha de rótulos, receita em duas colunas,
 visite em grade de dados.
@@ -94,8 +97,8 @@ em painel com `aria-expanded`, fecha com Esc e ao escolher um link.
 Texto à esquerda (H1, parágrafo, dois botões, status de funcionamento); "40" à direita,
 sangrando a margem. No celular o "40" vem primeiro, menor, e o texto abaixo.
 ### Buttons
-Primário: pílula cereja, texto flor. Secundário: pílula com borda torra 2px. Hover escurece
-5%; active scale(.97); focus-visible anel 3px cereja com offset 3px; loading "Enviando…".
+Primário: pílula laranja, texto preto. Secundário: pílula com borda torra 2px. Hover escurece
+5%; active scale(.97); focus-visible anel 3px `primary-text` (laranja sobre faixas escuras) com offset 3px; loading "Enviando…".
 ### Forms
 Label visível, `type="email"`, `autocomplete="email"`, `spellcheck="false"`, erro inline
 com `aria-describedby` + `aria-invalid`, foco vai para o campo com erro.
@@ -103,16 +106,23 @@ com `aria-describedby` + `aria-invalid`, foco vai para o campo com erro.
 Abas ARIA (setas do teclado navegam); linha = nome + descrição + preço alinhado à direita
 com pontilhado; alergênicos em texto pequeno por item.
 ### Rótulo de grão (componente assinatura secundário)
-Etiqueta de pacote: região grande, processo, notas, "torra da semana". Fundo flor sobre a
+Etiqueta de pacote: região grande, processo, notas, "torra da semana". Fundo branco (paper) sobre a
 faixa torra.
 ### Footer
 NAP, horário, dados legais entre colchetes, links das políticas, preferências de cookies,
 avisos (preços, alergênicos), etiqueta "Prévia · proposta de site".
 
 ## Motion
-Intro (1 vez, ~1,1s): o "4" sobe por máscara, os anéis da crema abrem do centro e o
-desenho do latte gira 40°. Abas: indicador desliza. Calculadora: nível de água da jarra
-acompanha. Toast entra de baixo. Botões: press. Nada mais.
+Intro (1 vez): o "4" sobe por máscara e a xícara gira. Rolagem cinematográfica:
+1. **Hero** — ao rolar, o "4" desliza para fora e a xícara gira como café sendo mexido.
+2. **Do grão à xícara** (cena fixada, ~3 telas) — grão cru verde → torra (verde → dourado →
+   marrom, contador 25 → 205 °C) → moagem (o grão explode em 44 partículas que a máquina
+   puxa; 0 → 18 g) → extração (xícara chega, espresso escorre, crema; 0 → 28 s). Texto e
+   barras de progresso trocam junto. No celular a cena empilha ilustração e texto.
+3. **Grãos da semana** (≥ 1024px) — trilha horizontal fixada; cada rótulo endireita ao entrar.
+4. **Visite** — o pino cai no mapa com quique.
+5. **Rodapé** — a marca "Café 40" gigante sobe no fim.
+Micro: indicador das abas, nível da jarra, toast, press dos botões.
 
 ## Responsive
 < 768px: uma coluna, "40" com 70vw, alvos de toque ≥ 44px, cardápio sem pontilhado
@@ -123,6 +133,6 @@ acompanha. Toast entra de baixo. Botões: press. Nada mais.
 - Responder "está aberto?" no primeiro olhar.
 - Marcar todo conteúdo de exemplo como exemplo.
 ### Don't
-- Fundo creme + serifa + terracota (clichê de café).
+- Fundo creme + serifa + terracota (clichê de café); laranja como cor de texto pequeno no claro.
 - Fotos de banco fingindo ser o local; depoimentos inventados; "o melhor café da cidade".
 - Fade-in em toda seção.

@@ -7,7 +7,7 @@
   <meta name="description" content="Cafeteria de bairro no número 40: espresso, café coado na hora, grãos brasileiros e pão de fermentação natural. Veja cardápio, horário e como chegar.">
   <!-- Site de demonstração com negócio fictício: não deve ser indexado. Remover no site real. -->
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#DFE4D3">
+  <meta name="theme-color" content="#F7F3EE">
   <meta name="color-scheme" content="light">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
@@ -30,7 +30,10 @@
     ]
   }
   </script>
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script src="js/motion.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -61,12 +64,12 @@
     <section class="hero" id="topo" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-mark" aria-hidden="true">
-          <span class="hero-four"><span>4</span></span>
-          <svg class="hero-cup" viewBox="0 0 236 200" focusable="false">
+          <span class="hm-four"><span class="hero-four"><span>4</span></span></span>
+          <span class="hm-cup"><svg class="hero-cup" viewBox="0 0 236 200" focusable="false">
             <!-- alça -->
-            <rect x="182" y="86" width="50" height="28" rx="14" fill="#F4F5EE" stroke="#221812" stroke-width="4"/>
+            <rect x="182" y="86" width="50" height="28" rx="14" fill="#FFFFFF" stroke="#121010" stroke-width="4"/>
             <!-- borda da xícara (porcelana) -->
-            <circle cx="100" cy="100" r="94" fill="#F4F5EE" stroke="#221812" stroke-width="4"/>
+            <circle cx="100" cy="100" r="94" fill="#FFFFFF" stroke="#121010" stroke-width="4"/>
             <!-- café -->
             <circle cx="100" cy="100" r="78" fill="#5A3519"/>
             <!-- crema -->
@@ -79,7 +82,7 @@
                 <path d="M100 151 98.8 84h2.4z" fill="#C98B4E"/>
               </g>
             </g>
-          </svg>
+          </svg></span>
         </div>
 
         <div class="hero-copy">
@@ -93,6 +96,82 @@
             <span class="open-dot" aria-hidden="true"></span>
             <span data-open-text>Segunda a sexta, 7h às 19h. Sábado, 8h às 16h.</span>
           </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DO GRÃO À XÍCARA (cena fixada na rolagem) -->
+    <section class="extracao" id="extracao" aria-labelledby="extracao-title">
+      <div class="extracao-pin">
+        <div class="container extracao-grid">
+          <div class="extracao-stage" aria-hidden="true">
+            <svg class="ex-svg" viewBox="0 0 400 420" focusable="false">
+              <defs>
+                <radialGradient id="ex-glow-g" cx="50%" cy="50%" r="50%">
+                  <stop offset="0" stop-color="#FF5A1F" stop-opacity=".42"/>
+                  <stop offset=".55" stop-color="#FF5A1F" stop-opacity=".12"/>
+                  <stop offset="1" stop-color="#FF5A1F" stop-opacity="0"/>
+                </radialGradient>
+                <clipPath id="ex-cup-clip"><path d="M126 256h148v54a54 54 0 0 1-54 54h-40a54 54 0 0 1-54-54z"/></clipPath>
+              </defs>
+              <circle class="ex-glow" cx="200" cy="200" r="195" fill="url(#ex-glow-g)"/>
+              <circle class="ex-orbit" cx="200" cy="200" r="168" fill="none" stroke="#121010" stroke-opacity=".22" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"/>
+              <circle class="ex-orbit-dot" cx="200" cy="32" r="7" fill="#FF5A1F"/>
+              <!-- máquina (porta-filtro) -->
+              <g class="ex-machine">
+                <rect x="96" y="38" width="208" height="30" rx="10" fill="#121010"/>
+                <rect x="170" y="68" width="60" height="16" rx="5" fill="#2A2522"/>
+                <rect x="186" y="84" width="28" height="8" rx="3" fill="#2A2522"/>
+              </g>
+              <!-- fios de espresso -->
+              <rect class="ex-stream" x="192" y="92" width="5" height="190" rx="2.5" fill="#6B3E1E"/>
+              <rect class="ex-stream" x="203" y="92" width="5" height="190" rx="2.5" fill="#6B3E1E"/>
+              <!-- xícara -->
+              <g class="ex-cup">
+                <ellipse cx="200" cy="382" rx="120" ry="12" fill="#D8CFC4"/>
+                <g clip-path="url(#ex-cup-clip)">
+                  <rect class="ex-liquid" x="120" y="262" width="160" height="110" fill="#4A2A15"/>
+                  <rect class="ex-crema" x="120" y="262" width="160" height="14" fill="#C98B4E"/>
+                </g>
+                <path d="M126 256h148v54a54 54 0 0 1-54 54h-40a54 54 0 0 1-54-54z" fill="none" stroke="#121010" stroke-width="6" stroke-linejoin="round"/>
+                <path d="M274 276h14a22 22 0 0 1 0 44h-20" fill="none" stroke="#121010" stroke-width="6" stroke-linecap="round"/>
+              </g>
+              <!-- grão -->
+              <g class="ex-bean">
+                <ellipse class="ex-bean-body" cx="200" cy="200" rx="62" ry="88" fill="#9CAA6E"/>
+                <path class="ex-bean-crease" d="M200 118c-26 34 22 82-2 164" fill="none" stroke="#6E7B48" stroke-width="8" stroke-linecap="round"/>
+              </g>
+              <!-- pó moído (gerado por JS) -->
+              <g class="ex-grounds"></g>
+            </svg>
+          </div>
+
+          <div class="extracao-copy">
+            <h2 id="extracao-title">Do grão à xícara, em quatro etapas.</h2>
+            <ol class="etapas">
+              <li class="etapa">
+                <h3><span class="etapa-num">1</span> Grão cru</h3>
+                <p>Chega da fazenda verde, duro e com cheiro de grama. Ainda não tem gosto de café.</p>
+              </li>
+              <li class="etapa">
+                <h3><span class="etapa-num">2</span> Torra</h3>
+                <p>Em cerca de 12 minutos o grão passa de 200&nbsp;°C, perde água, cresce e ganha os aromas.</p>
+              </li>
+              <li class="etapa">
+                <h3><span class="etapa-num">3</span> Moagem</h3>
+                <p>Moído na hora de preparar, porque o aroma começa a escapar em poucos minutos.</p>
+              </li>
+              <li class="etapa">
+                <h3><span class="etapa-num">4</span> Extração</h3>
+                <p>Água a 93&nbsp;°C atravessa o pó sob pressão por uns 28 segundos: 18&nbsp;g de café viram 36&nbsp;g de espresso.</p>
+              </li>
+            </ol>
+            <div class="ex-meter" aria-hidden="true">
+              <p class="ex-meter-value"><span data-meter-value>25</span><span class="ex-meter-unit" data-meter-unit>°C</span></p>
+              <p class="ex-meter-label" data-meter-label>temperatura do grão cru</p>
+              <div class="ex-progress"><span></span><span></span><span></span><span></span></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -168,7 +247,8 @@
 
     <!-- GRÃOS -->
     <section class="graos" id="graos" aria-labelledby="graos-title">
-      <div class="container">
+      <div class="graos-pin">
+      <div class="container graos-track">
         <div class="section-head section-head--dark">
           <h2 id="graos-title">Grãos da semana</h2>
           <p>Três cafés brasileiros, torrados na segunda-feira. Usamos no balcão e vendemos em pacotes de 250&nbsp;g, moídos na hora para o seu método.</p>
@@ -204,7 +284,10 @@
             <p class="label-price"><span class="visually-hidden">Pacote de 250 g: </span>R$&nbsp;78,00</p>
           </li>
         </ul>
+      </div>
+      </div>
 
+      <div class="container">
         <form class="aviso" id="form-aviso" novalidate>
           <div class="aviso-intro">
             <h3 class="aviso-title">Receba um e-mail quando chegar grão novo.</h3>
@@ -290,21 +373,24 @@
         <figure class="mapa">
           <svg viewBox="0 0 480 400" role="img" aria-labelledby="mapa-titulo" focusable="false">
             <title id="mapa-titulo">Mapa ilustrativo da quadra do Café 40</title>
-            <rect width="480" height="400" fill="#F4F5EE"/>
-            <g fill="#DFE4D3">
+            <rect width="480" height="400" fill="#FFFFFF"/>
+            <g fill="#EFE8DF">
               <rect x="24" y="24" width="168" height="120" rx="6"/>
               <rect x="232" y="24" width="224" height="120" rx="6"/>
               <rect x="24" y="184" width="168" height="192" rx="6"/>
               <rect x="232" y="184" width="104" height="192" rx="6"/>
               <rect x="376" y="184" width="80" height="192" rx="6"/>
             </g>
-            <rect x="256" y="200" width="56" height="60" rx="4" fill="#C9D0BB"/>
-            <g fill="none" stroke="#B9BFAD" stroke-width="2" stroke-dasharray="6 8">
+            <rect x="256" y="200" width="56" height="60" rx="4" fill="#D8CFC4"/>
+            <g fill="none" stroke="#D8CFC4" stroke-width="2" stroke-dasharray="6 8">
               <path d="M0 164h480"/><path d="M212 0v400"/><path d="M356 164v236"/>
             </g>
+            <ellipse class="map-shadow" cx="284" cy="218" rx="18" ry="5" fill="#121010" opacity=".18"/>
             <g transform="translate(284 196)">
-              <path d="M0 -58c-17 0-30 13-30 30 0 22 30 50 30 50s30-28 30-50c0-17-13-30-30-30z" fill="#9C1B30"/>
-              <text x="0" y="-21" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="22" fill="#F4F5EE">40</text>
+              <g class="map-pin">
+                <path d="M0 -58c-17 0-30 13-30 30 0 22 30 50 30 50s30-28 30-50c0-17-13-30-30-30z" fill="#FF5A1F"/>
+                <text x="0" y="-21" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="22" fill="#121010">40</text>
+              </g>
             </g>
           </svg>
           <figcaption>Mapa ilustrativo. No site real, este espaço abre o Google Maps só quando você clica, para a página continuar leve.</figcaption>
@@ -344,6 +430,9 @@
       <p><span translate="no">Café&nbsp;40</span> é um negócio fictício criado pela Axion Sites para demonstração. Cardápio, preços, grãos e horários são exemplos; dados entre colchetes seriam preenchidos com as informações do cliente.</p>
       <p>© <span data-year>2026</span> <span translate="no">Café&nbsp;40</span>. Todos os direitos reservados.</p>
       <p class="preview-tag">Prévia · proposta de site</p>
+    </div>
+    <div class="footer-mark-wrap" aria-hidden="true">
+      <p class="footer-mark" translate="no">Café<span>40</span></p>
     </div>
   </footer>
 

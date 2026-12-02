@@ -4,6 +4,7 @@
   document.documentElement.classList.remove("no-js");
 
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  function layoutChanged() { document.dispatchEvent(new CustomEvent("cafe:layout")); }
 
   /* ---------- Armazenamento seguro ---------- */
   var store = {
@@ -142,6 +143,7 @@
         }
       });
       moveIndicator(tab);
+      layoutChanged();
       if (focus) tab.focus();
       if (updateUrl) {
         try {
@@ -239,11 +241,11 @@
       if (msg) {
         input.setAttribute("aria-invalid", "true");
         err.textContent = msg;
-        err.hidden = false;
+        if (err.hidden) { err.hidden = false; layoutChanged(); }
       } else {
         input.removeAttribute("aria-invalid");
         err.textContent = "";
-        err.hidden = true;
+        if (!err.hidden) { err.hidden = true; layoutChanged(); }
       }
     }
     function validateEmail() {
@@ -280,6 +282,7 @@
         submit.textContent = "Quero o aviso";
         form.reset();
         status.classList.add("is-success");
+        layoutChanged();
         status.textContent = "Pronto! Na versão real, o aviso chegaria nesse e-mail. Nesta demonstração nada foi enviado nem guardado.";
       }, 800);
     });

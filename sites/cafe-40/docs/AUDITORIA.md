@@ -1,5 +1,36 @@
 # Auditoria e testes — Café 40 (2 de dezembro de 2026)
 
+## v2 — paleta "Claro premium" + rolagem cinematográfica
+
+Mudanças pedidas pelo usuário: cores novas (porcelana #F7F3EE, preto #121010, laranja #FF5A1F,
+areia #D8CFC4) e animações de rolagem (GSAP + ScrollTrigger). Detalhes no `DESIGN.md` v2.
+
+**Problemas achados pelas screenshots (`qa/2026-12-02-v2/`) e corrigidos**
+1. Grão sumia da cena na torra: `svgOrigin` só no `set` e não nos `to` → origem recalculada a
+   cada tween e o grão escorregava 2 400px para fora. Corrigido passando `svgOrigin` em todos.
+2. Celular: xícara e pires invadiam o título da cena (SVG 368px num palco de 287px, porque
+   `height:100%` não resolve em item de grid) → altura do SVG em `34svh`.
+3. Cor de toque (`tap-highlight`) ainda era a cereja da v1 → laranja.
+4. Teste da âncora "Grãos" no celular: a cena fixada alonga a rolagem suave; espera de 900 → 1800 ms
+   (posição final continua 72px, abaixo do cabeçalho).
+
+**Contraste:** o laranja #FF5A1F dá 2,8:1 no claro — usado só como preenchimento com texto preto
+(6,1:1), em formas grandes e em texto sobre o espresso (6,0:1). Texto pequeno e foco no claro
+usam #B8400F (5,0:1). Texto 17,2:1; secundário 6,5:1.
+
+**Testes:** `qa/teste-funcional.js` 63/63 PASS em 1440×900, 820×1180 e 390×844, console sem
+erros, sem rolagem horizontal nas três. Movimento reduzido: 0 ScrollTriggers criados, cena em
+estado final estático (4 etapas listadas, xícara cheia). Sem JS: idem, grãos em grade.
+
+**Peso:** GSAP + ScrollTrigger = 46 kB gzip (vendorizados, licença "no charge" da GSAP, uso
+comercial permitido). Justificado pela cena fixada com scrub, trilha horizontal e contadores —
+sem equivalente CSS com suporte amplo. Total do site ≈ 408 kB sem gzip.
+
+---
+
+## v1
+
+
 ## 1. web-design-guidelines (Vercel) — encontrados e corrigidos
 
 | Local | Problema | Correção |

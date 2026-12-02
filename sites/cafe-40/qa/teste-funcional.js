@@ -46,7 +46,7 @@ async page => {
   ok('menu: Esc devolve foco ao botão', await toggle.evaluate(el => el === document.activeElement));
   await toggle.click();
   await page.getByRole('link', { name: 'Grãos' }).click();
-  await page.waitForTimeout(900);
+  await page.waitForTimeout(1800); // a cena fixada aumenta a distância da rolagem suave
   ok('menu: clicar no link fecha o menu', (await toggle.getAttribute('aria-expanded')) === 'false');
   const graosTop = await page.evaluate(() => document.getElementById('graos').getBoundingClientRect().top);
   ok('menu: âncora não fica escondida sob o cabeçalho fixo', graosTop >= 60 && graosTop < 120, Math.round(graosTop));
