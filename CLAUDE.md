@@ -34,6 +34,7 @@ Instala o `playwright-cli` se faltar e baixa a biblioteca Awesome Design em
 | `seo-audit` | coreyhaines31/marketingskills | Etapa 6: auditoria técnica (indexação, canonical, sitemap, robots, Core Web Vitals, SEO local). |
 | `on-page` | Illyism/seo-skills | Etapa 6: checagem rápida de title, H1, meta, HTML renderizado no servidor. |
 | `ai-seo` | coreyhaines31/marketingskills | Etapa 6: legibilidade para ChatGPT/Perplexity/AI Overviews (robots de IA, llms.txt, conteúdo citável). |
+| `seo-local` | Axion (própria) | Etapas 1, 4 e 6 em negócio local: NAP, páginas de unidade, JSON-LD local, mapa leve, WhatsApp, e `docs/SEO-LOCAL-CHECKLIST.md` para o cliente (Perfil da Empresa, avaliações, citações). |
 
 Ahrefs/Semrush citados nas skills são opcionais (não temos). Marcas “◆ Verified Partner” na
 coleção de marketing são parcerias comerciais do autor — não tratar como recomendação.
@@ -83,6 +84,7 @@ visível em notebook pequeno (14–15), sem cards dentro de cards (16).
    properties). Semântico, mobile-first, componentes reutilizáveis, imagens otimizadas
    (AVIF/WebP, `width`/`height`, lazy abaixo da dobra), fontes com `font-display: swap`.
    Title/meta/H1 únicos por página, sitemap.xml, robots.txt e JSON-LD (`schema`).
+   Negócio com endereço ou área de atendimento → aplicar `seo-local`.
 5. **Animação** — planejada por seção, com propósito (skills `gsap-*`, `micro-interaction`,
    `page-transition-animation`, `accessible-animation`); só `transform`/`opacity`;
    `prefers-reduced-motion`; nada que bloqueie conteúdo ou derrube o LCP.

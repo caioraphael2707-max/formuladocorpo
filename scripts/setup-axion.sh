@@ -29,7 +29,7 @@ git -C "$REFS_DIR" -c advice.detachedHead=false checkout -q "$REFS_COMMIT" 2>/de
 echo "› Referências: $(ls "$REFS_DIR"/design-md/*/DESIGN.md | wc -l) DESIGN.md em .design-refs/"
 
 for s in web-design-guidelines image-to-code playwright-cli \
-  site-architecture schema seo-audit on-page ai-seo \
+  site-architecture schema seo-audit on-page ai-seo seo-local \
   gsap-core gsap-timeline gsap-scrolltrigger gsap-performance \
   micro-interaction page-transition-animation 60fps-animation accessible-animation; do
   [ -f "$ROOT/.claude/skills/$s/SKILL.md" ] && echo "› skill ok: $s" || echo "✗ skill ausente: $s"
