@@ -1,0 +1,15 @@
+Fotos da Face Clinic para a prévia do site
+
+Coloque aqui, com estes nomes (JPG, PNG ou WebP):
+  retrato.jpg      quem atende, de preferência na vertical, rosto no terço de cima
+  fachada.jpg      fachada da unidade de Nova Iguaçu (ou indicar a unidade)
+  consultorio.jpg  consultório, sem paciente
+
+Regras:
+- Só fotos enviadas pela clínica, com autorização de uso.
+- Nenhuma foto de paciente, nem de antes e depois.
+- Nada baixado do Instagram ou do Google.
+
+Depois rode: python3 fotos/embutir_fotos.py
+Cada foto é cortada, convertida em WebP leve (até ~160 KB), perde os metadados
+(inclusive localização) e vai para dentro do HTML. Sem foto, o espaço mostra o desenho.

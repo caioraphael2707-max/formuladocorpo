@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Face Clinic | Odontologia e Estética em Nova Iguaçu e no Recreio</title>
+<meta name="description" content="Face Clinic Odontologia e Estética: harmonização orofacial, toxina botulínica, preenchimento labial, clareamento, facetas, ortodontia e implantes em Nova Iguaçu e no Recreio, RJ.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#5A2D3C">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ameixa:#5A2D3C;
+  --tinta:#2B1A20;
+  --porcelana:#F5F1F0;
+  --porcelana-2:#EBE2DF;
+  --quartzo:#D9A7A0;
+  --ouro:#B38A5B;
+  --ouro-texto:#7A5732;
+  --texto-suave:#5E4A50;
+  --serif:"Young Serif", Georgia, "Times New Roman", serif;
+  --sans:"Figtree", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --largura:1180px;
+  --raio:14px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--porcelana);color:var(--tinta);font-family:var(--sans);font-size:1.0625rem;line-height:1.6;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:var(--ameixa);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.15;margin:0;color:var(--ameixa)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--ameixa);outline-offset:3px;border-radius:4px}
+.escuro :focus-visible,.rodape :focus-visible{outline-color:var(--quartzo)}
+.pular{position:absolute;left:1rem;top:-4rem;background:var(--ameixa);color:var(--porcelana);padding:.6rem 1rem;border-radius:8px;z-index:50}
+.pular:focus{top:1rem}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.pendente{background:rgba(217,167,160,.28);border-radius:4px;padding:0 .2em;font-style:normal}
+.escuro .pendente,.rodape .pendente{background:rgba(217,167,160,.18)}
+.miolo{width:min(100% - 2.5rem, var(--largura));margin-inline:auto}
+
+/* Faixa de prévia */
+.faixa-previa{background:var(--tinta);color:#F2DCD8;font-size:.875rem;text-align:center;padding:.5rem 1rem;line-height:1.4}
+.faixa-previa strong{color:#fff;font-weight:600}
+
+/* Botões */
+.botao{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:48px;padding:.75rem 1.35rem;border-radius:999px;font:600 1rem/1.2 var(--sans);text-decoration:none;cursor:pointer;border:2px solid var(--ameixa);transition:background-color .2s, color .2s}
+.botao--cheio{background:var(--ameixa);color:var(--porcelana)}
+.botao--cheio:hover{background:var(--tinta);border-color:var(--tinta)}
+.botao--linha{background:transparent;color:var(--ameixa)}
+.botao--linha:hover{background:var(--ameixa);color:var(--porcelana)}
+.botao svg{width:20px;height:20px;flex:none}
+
+/* Cabeçalho */
+.topo{padding:1.1rem 0}
+.topo .miolo{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.marca{display:flex;flex-direction:column;text-decoration:none;color:var(--ameixa);line-height:1}
+.marca b{font-family:var(--serif);font-weight:400;font-size:1.6rem;letter-spacing:-.01em}
+.marca small{font-size:.8rem;color:var(--texto-suave);margin-top:.3rem;font-weight:500}
+.menu{display:flex;align-items:center;gap:1.6rem}
+.menu ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.menu ul a{text-decoration:none;font-weight:500;color:var(--tinta)}
+.menu ul a:hover{color:var(--ameixa);text-decoration:underline}
+@media (max-width:860px){.menu ul{display:none}}
+@media (max-width:420px){.topo .botao{padding:.6rem 1rem;min-height:44px;font-size:.95rem}.marca b{font-size:1.4rem}}
+
+/* Hero / mapa do rosto */
+.mapa{padding:1.5rem 0 4.5rem}
+.mapa .miolo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-areas:"titulo rosto" "painel rosto";column-gap:3.5rem;align-items:start}
+.mapa__titulo{grid-area:titulo;padding-top:2rem}
+.mapa__titulo h1{font-size:clamp(2.1rem,4.4vw,3.5rem);max-width:15ch}
+.mapa__titulo p{font-size:1.15rem;max-width:46ch;margin-top:1.2rem;color:var(--texto-suave)}
+.mapa__rosto{grid-area:rosto;position:relative}
+.mapa__painel{grid-area:painel;margin-top:1.6rem}
+@media (max-width:900px){
+  .mapa .miolo{grid-template-columns:minmax(0,1fr);grid-template-areas:"titulo" "rosto" "painel"}
+  .mapa__titulo{padding-top:.5rem}
+  .mapa__rosto{max-width:460px;margin:1.5rem auto 0;width:100%}
+}
+@media (max-width:560px){.mapa__rosto{max-width:300px}.espelho{padding-top:1.6rem}}
+
+.espelho{background:var(--porcelana-2);border-radius:999px 999px var(--raio) var(--raio);padding:2.2rem .5rem 1rem}
+.rosto-svg{width:100%;height:auto;overflow:visible}
+.rosto-svg .traco{fill:none;stroke:var(--ameixa);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.rosto-svg .traco--fino{stroke-width:1.3}
+.rosto-svg .area{fill:var(--quartzo);fill-opacity:0;transition:fill-opacity .25s ease}
+.rosto-svg .regiao{cursor:pointer}
+.rosto-svg .regiao:hover .area{fill-opacity:.28}
+.rosto-svg .regiao.ativa .area{fill-opacity:.4}
+.rosto-svg .guia{fill:none;stroke:var(--ouro);stroke-width:1.4}
+.rosto-svg .ponto{fill:var(--ouro)}
+.rosto-svg .rotulo{font:500 17px var(--sans);fill:var(--texto-suave)}
+.rosto-svg .regiao.ativa .rotulo{fill:var(--ameixa);font-weight:700}
+.rosto-svg .regiao.ativa .guia{stroke:var(--ameixa);stroke-width:2}
+.rosto-svg .regiao.ativa .ponto{fill:var(--ameixa)}
+.rosto-legenda{font-size:.82rem;color:var(--texto-suave);text-align:center;margin:.7rem 0 0}
+
+/* Desenho entra uma vez, só quando o movimento é permitido */
+@media (prefers-reduced-motion:no-preference){
+  .rosto-svg .traco{stroke-dasharray:1;animation:desenhar 1.8s cubic-bezier(.45,.05,.25,1) both}
+  .rosto-svg .traco--2{animation-delay:.35s}
+  .rosto-svg .traco--3{animation-delay:.7s}
+  .rosto-svg .guias-todas{animation:surgir .6s ease 1.5s both}
+}
+@keyframes desenhar{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes surgir{from{opacity:0}to{opacity:1}}
+
+/* Seletor de regiões */
+.abas{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.2rem;padding:0;list-style:none}
+.aba{min-height:44px;padding:.55rem 1.05rem;border-radius:999px;border:1.5px solid rgba(90,45,60,.7);background:transparent;color:var(--tinta);font:500 .98rem var(--sans);cursor:pointer;transition:background-color .2s,border-color .2s}
+.aba:hover{border-color:var(--ameixa)}
+.aba[aria-selected="true"]{background:var(--ameixa);border-color:var(--ameixa);color:var(--porcelana)}
+.painel{background:#fff;border-radius:var(--raio);padding:1.5rem 1.5rem 1.6rem;box-shadow:0 1px 0 rgba(90,45,60,.08), 0 18px 40px -28px rgba(90,45,60,.45)}
+.painel h2{font-size:1.65rem}
+.painel__intro{color:var(--texto-suave);margin:.35rem 0 1rem}
+.procs{list-style:none;margin:0 0 1.3rem;padding:0}
+.procs li{padding:.75rem 0;border-top:1px solid rgba(179,138,91,.45)}
+.procs li:last-child{border-bottom:1px solid rgba(179,138,91,.45)}
+.procs b{display:block;font-family:var(--serif);font-weight:400;color:var(--ameixa);font-size:1.1rem}
+.procs span{display:block;font-size:.97rem;color:var(--texto-suave)}
+.procs--curta li{display:inline-block;border:0;padding:.15rem 0;margin-right:1rem}
+.procs--curta li:last-child{border:0}
+.procs--curta b{display:inline}
+.painel__acoes{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.2rem}
+.painel__link{font-weight:600}
+.unidade{border:0;margin:0 0 1.2rem;padding:0}
+.unidade legend{font-weight:600;font-size:.95rem;margin-bottom:.4rem;padding:0}
+.unidade div{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem}
+.unidade label{display:inline-flex;align-items:center;gap:.4rem;min-height:36px;cursor:pointer}
+.unidade input{accent-color:var(--ameixa);width:18px;height:18px;margin:0}
+.aviso-saude{font-size:.85rem;color:var(--texto-suave);margin:1rem 0 0}
+.corpo-nota{margin-top:1rem;font-size:.97rem}
+
+/* Sorriso */
+.sorriso{padding:4.5rem 0}
+.sorriso__cab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:2rem 3.5rem;align-items:end;margin-bottom:2.5rem}
+.sorriso__cab h2{font-size:clamp(1.9rem,3.6vw,2.8rem);max-width:14ch}
+.sorriso__cab p{max-width:52ch;color:var(--texto-suave);margin:0}
+.ficha{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 3.5rem}
+.ficha h3{font-family:var(--sans);font-weight:700;font-size:1rem;color:var(--ouro-texto);margin:0 0 .6rem}
+.ficha dl{margin:0}
+.ficha div{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:.3rem 1.2rem;padding:1rem 0;border-top:1px solid rgba(179,138,91,.5)}
+.ficha div:last-child{border-bottom:1px solid rgba(179,138,91,.5)}
+.ficha dt{font-family:var(--serif);color:var(--ameixa);font-size:1.15rem;line-height:1.3}
+.ficha dd{margin:0;color:var(--texto-suave)}
+@media (max-width:860px){
+  .sorriso__cab,.ficha{grid-template-columns:minmax(0,1fr)}
+  .ficha section+section{margin-top:2.2rem}
+  .ficha div{grid-template-columns:minmax(0,1fr)}
+}
+
+/* Clínica e fotos */
+.clinica{background:var(--porcelana-2);padding:4.5rem 0}
+.equipe{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:2.5rem 4rem;align-items:center}
+.equipe h2{font-size:clamp(1.9rem,3.6vw,2.6rem)}
+.equipe__nome{font-family:var(--serif);font-size:1.35rem;color:var(--tinta);margin:1rem 0 .2rem}
+.equipe__cro{font-weight:600;color:var(--ouro-texto);margin-bottom:1.2rem}
+.equipe p{max-width:52ch}
+.foto{margin:0;position:relative}
+.foto__quadro{border-radius:var(--raio);overflow:hidden;background:var(--porcelana);aspect-ratio:3/2;position:relative}
+.foto--retrato .foto__quadro{aspect-ratio:4/5;border-radius:200px 200px var(--raio) var(--raio);background:var(--ameixa)}
+.foto__quadro img{width:100%;height:100%;object-fit:cover}
+.foto figcaption{font-size:.88rem;color:var(--texto-suave);margin-top:.6rem}
+.foto-vazia{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:1.5rem}
+.foto-vazia svg{width:42%;max-width:170px;height:auto}
+.foto-vazia .traco{fill:none;stroke:var(--ouro);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.foto-vazia span{position:absolute;left:0;right:0;bottom:1.1rem;font-size:.85rem;color:var(--texto-suave)}
+.foto--retrato .foto-vazia span{color:#F2DCD8}
+.foto--ambiente .foto-vazia{border:1.5px dashed rgba(179,138,91,.7);border-radius:var(--raio);inset:.75rem}
+.foto--ambiente .foto-vazia svg{width:30%;max-width:120px}
+.ambientes{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:1.5rem 2rem;margin-top:3.5rem;align-items:start}
+.ambientes .foto:last-child{margin-top:3rem}
+@media (max-width:860px){
+  .equipe,.ambientes{grid-template-columns:minmax(0,1fr)}
+  .equipe .foto{max-width:340px}
+  .ambientes .foto:last-child{margin-top:0}
+}
+
+/* Como marcar */
+.passos{padding:4.5rem 0}
+.passos h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin-bottom:2rem}
+.passos ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;counter-reset:passo}
+.passos li{counter-increment:passo;padding-top:1.1rem;border-top:2px solid var(--ameixa)}
+.passos li::before{content:counter(passo);font-family:var(--serif);font-size:2.4rem;line-height:1;color:var(--ouro-texto);display:block;margin-bottom:.6rem}
+.passos h3{font-size:1.3rem;margin-bottom:.4rem}
+.passos p{color:var(--texto-suave);margin:0}
+@media (max-width:760px){.passos ol{grid-template-columns:minmax(0,1fr)}}
+
+/* Unidades */
+.escuro{background:var(--ameixa);color:var(--porcelana)}
+.escuro h2,.escuro h3{color:var(--porcelana)}
+.escuro a{color:#F7D9D3}
+.unidades{padding:4.5rem 0}
+.unidades__grade{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr);gap:2.5rem 3rem}
+.unidades h2{font-size:clamp(1.9rem,3.6vw,2.6rem);max-width:12ch}
+.unidades h3{font-size:1.35rem;margin-bottom:.5rem}
+.unidades address{font-style:normal;color:#F2E4E1}
+.unidades__tag{display:inline-block;font-size:.8rem;font-weight:600;color:var(--tinta);background:var(--quartzo);border-radius:999px;padding:.1rem .6rem;margin-left:.4rem;vertical-align:middle}
+.unidades .botao--cheio{background:var(--porcelana);color:var(--ameixa);border-color:var(--porcelana);margin-top:1.6rem}
+.unidades .botao--cheio:hover{background:#fff;border-color:#fff}
+.unidades .botao--cheio:focus-visible{outline-color:#fff}
+@media (max-width:900px){.unidades__grade{grid-template-columns:minmax(0,1fr)}}
+
+/* Rodapé */
+.rodape{background:var(--tinta);color:#E9DAD7;padding:3.5rem 0 2rem;font-size:.95rem}
+.rodape a{color:#F7D9D3}
+.rodape__grade{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:2rem 3rem}
+.rodape h2{font-family:var(--sans);font-weight:700;font-size:.95rem;color:#fff;margin-bottom:.6rem}
+.rodape p{margin:0 0 .5rem}
+.rodape ul{list-style:none;margin:0;padding:0}
+.rodape li{margin-bottom:.35rem}
+.rodape .linkbotao{background:none;border:0;padding:0;font:inherit;color:#F7D9D3;text-decoration:underline;text-underline-offset:.2em;cursor:pointer;min-height:28px}
+.rodape__avisos{border-top:1px solid rgba(233,218,215,.25);margin-top:2.5rem;padding-top:1.5rem;font-size:.88rem;color:#D7C4C0}
+.rodape__avisos p{max-width:90ch}
+.selo-previa{display:inline-block;border:1px solid var(--quartzo);color:#F7D9D3;border-radius:999px;padding:.15rem .7rem;font-weight:600;margin-top:.6rem}
+@media (max-width:860px){.rodape__grade{grid-template-columns:minmax(0,1fr)}}
+
+/* Modais */
+dialog.doc{width:min(100% - 2rem, 720px);max-height:min(86vh, 900px);border:0;border-radius:var(--raio);padding:0;color:var(--tinta);background:var(--porcelana)}
+dialog.doc::backdrop{background:rgba(43,26,32,.6)}
+.doc__cab{position:sticky;top:0;background:var(--porcelana);display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem 1.5rem;border-bottom:1px solid rgba(179,138,91,.5)}
+.doc__cab h2{font-size:1.4rem}
+.doc__corpo{padding:1.2rem 1.5rem 1.8rem;font-size:.97rem}
+.doc__corpo h3{font-family:var(--sans);font-weight:700;font-size:1rem;color:var(--ameixa);margin:1.3rem 0 .4rem}
+.doc__corpo ul{padding-left:1.2rem;margin:0 0 1em}
+.fechar{min-height:44px;min-width:44px;border-radius:999px;border:1.5px solid var(--ameixa);background:transparent;color:var(--ameixa);font:600 .95rem var(--sans);padding:0 1rem;cursor:pointer}
+
+/* Aviso de cookies */
+.cookies{position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:40;max-width:560px;margin-inline:auto;background:#fff;color:var(--tinta);border-radius:var(--raio);padding:1.1rem 1.2rem;box-shadow:0 20px 50px -20px rgba(43,26,32,.55);font-size:.93rem}
+.cookies[hidden]{display:none}
+.cookies p{margin:0 0 .8rem}
+.cookies__acoes{display:flex;flex-wrap:wrap;gap:.6rem}
+.cookies .botao{min-height:44px;padding:.55rem 1.1rem;font-size:.95rem}
+.cookies .linkbotao{background:none;border:0;padding:0;font:inherit;color:var(--ameixa);text-decoration:underline;cursor:pointer}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:0s!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="faixa-previa" role="note"><strong>Prévia de proposta de site</strong> feita pela Axion Sites. Este ainda não é o site oficial da Face Clinic.</div>
+
+<header class="topo">
+  <div class="miolo">
+    <a class="marca" href="#conteudo" aria-label="Face Clinic, início"><b>Face Clinic</b><small>Odontologia e Estética</small></a>
+    <nav class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="#mapa">Regiões do rosto</a></li>
+        <li><a href="#sorriso">Sorriso</a></li>
+        <li><a href="#clinica">A clínica</a></li>
+        <li><a href="#unidades">Unidades</a></li>
+      </ul>
+      <a class="botao botao--cheio" href="https://wa.me/5521997751216?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Face%20Clinic%20e%20gostaria%20de%20marcar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<section class="mapa" id="mapa" aria-labelledby="titulo-mapa">
+  <div class="miolo">
+    <div class="mapa__titulo">
+      <h1 id="titulo-mapa">Odontologia e estética facial em Nova Iguaçu e no Recreio.</h1>
+      <p>Escolha uma região do rosto para ver o que a Face Clinic trata ali. O botão abre o WhatsApp com a sua pergunta já escrita.</p>
+    </div>
+
+    <div class="mapa__rosto">
+      <div class="espelho">
+        <svg class="rosto-svg" id="rosto" viewBox="0 0 600 540" role="img" aria-labelledby="rosto-titulo">
+          <title id="rosto-titulo">Desenho de um rosto dividido em quatro regiões: testa e olhar, lábios, contorno e sorriso.</title>
+          <defs>
+            <clipPath id="cabeca">
+              <path d="M300 58C380 58 435 115 438 205C441 265 430 320 405 362C380 405 345 440 300 446C255 440 220 405 195 362C170 320 159 265 162 205C165 115 220 58 300 58Z"/>
+            </clipPath>
+          </defs>
+
+          <!-- Regiões clicáveis (o teclado usa as abas ao lado) -->
+          <g class="regiao" data-regiao="testa">
+            <path class="area" clip-path="url(#cabeca)" d="M150 40H450V258C420 276 370 276 330 266C316 262 306 258 300 258C294 258 284 262 270 266C230 276 180 276 150 258Z"/>
+            <g class="guias-todas"><path class="guia" d="M24 150H262"/><circle class="ponto" cx="262" cy="150" r="4"/><text class="rotulo" x="24" y="138">Testa e olhar</text></g>
+          </g>
+          <g class="regiao" data-regiao="contorno">
+            <path class="area" clip-path="url(#cabeca)" d="M150 280H450V460H150ZM196 292C204 342 230 395 260 418C280 432 320 432 340 418C370 395 396 342 404 292Z" fill-rule="evenodd"/>
+            <g class="guias-todas"><path class="guia" d="M24 412H222"/><circle class="ponto" cx="222" cy="412" r="4"/><text class="rotulo" x="24" y="400">Contorno</text></g>
+          </g>
+          <g class="regiao" data-regiao="labios">
+            <path class="area" d="M258 366C275 355 290 352 300 359C310 352 325 355 342 366C320 371 280 371 258 366ZM258 366C278 390 322 390 342 366C328 410 272 410 258 366Z"/>
+            <g class="guias-todas"><path class="guia" d="M576 330H440L346 362"/><circle class="ponto" cx="346" cy="362" r="4"/><text class="rotulo" x="576" y="318" text-anchor="end">Lábios</text></g>
+          </g>
+          <g class="regiao" data-regiao="sorriso">
+            <path class="area" d="M258 366C280 372 320 372 342 366C322 390 278 390 258 366Z"/>
+            <g class="guias-todas"><path class="guia" d="M576 452H430L306 380"/><circle class="ponto" cx="306" cy="380" r="4"/><text class="rotulo" x="576" y="440" text-anchor="end">Sorriso</text></g>
+          </g>
+
+          <!-- Traço do rosto -->
+          <g pointer-events="none">
+            <path class="traco" pathLength="1" d="M300 58C380 58 435 115 438 205C441 265 430 320 405 362C380 405 345 440 300 446C255 440 220 405 195 362C170 320 159 265 162 205C165 115 220 58 300 58Z"/>
+            <path class="traco traco--2" pathLength="1" d="M300 58C236 34 156 72 152 196M300 58C364 34 444 72 448 196"/>
+            <path class="traco traco--2" pathLength="1" d="M162 226C145 222 142 260 152 285C158 298 166 300 170 296M438 226C455 222 458 260 448 285C442 298 434 300 430 296"/>
+            <path class="traco traco--2" pathLength="1" d="M240 428C242 458 238 494 230 534M360 428C358 458 362 494 370 534"/>
+            <path class="traco traco--3" pathLength="1" d="M212 206C230 192 262 190 284 200M388 206C370 192 338 190 316 200"/>
+            <path class="traco traco--3" pathLength="1" d="M218 238C235 250 263 250 280 238M382 238C365 250 337 250 320 238"/>
+            <path class="traco traco--3 traco--fino" pathLength="1" d="M224 244L219 252M240 248L237 257M258 248L257 257M376 244L381 252M360 248L363 257M342 248L343 257"/>
+            <path class="traco traco--3" pathLength="1" d="M306 238C304 270 312 300 320 316C314 324 300 326 288 320"/>
+            <path class="traco traco--3" pathLength="1" d="M258 366C275 355 290 352 300 359C310 352 325 355 342 366C328 410 272 410 258 366Z"/>
+            <path class="traco traco--3 traco--fino" pathLength="1" d="M258 366C280 372 320 372 342 366C322 390 278 390 258 366M266 371C285 381 315 381 334 371M286 374V379M293 375V380.5M300 375.5V381M307 375V380.5M314 374V379"/>
+          </g>
+        </svg>
+      </div>
+      <p class="rosto-legenda">Ilustração. Não representa paciente nem resultado de procedimento.</p>
+    </div>
+
+    <div class="mapa__painel">
+      <div class="abas" role="tablist" aria-label="Regiões do rosto">
+        <button class="aba" role="tab" id="aba-testa" aria-controls="painel-testa" aria-selected="true">Testa e olhar</button>
+        <button class="aba" role="tab" id="aba-labios" aria-controls="painel-labios" aria-selected="false" tabindex="-1">Lábios</button>
+        <button class="aba" role="tab" id="aba-contorno" aria-controls="painel-contorno" aria-selected="false" tabindex="-1">Contorno</button>
+        <button class="aba" role="tab" id="aba-sorriso" aria-controls="painel-sorriso" aria-selected="false" tabindex="-1">Sorriso</button>
+      </div>
+
+      <div class="painel">
+        <fieldset class="unidade">
+          <legend>Qual unidade fica melhor para você?</legend>
+          <div>
+            <label><input type="radio" name="unidade" value="Nova Iguaçu" checked> Nova Iguaçu</label>
+            <label><input type="radio" name="unidade" value="Recreio"> Recreio</label>
+            <label><input type="radio" name="unidade" value=""> Tanto faz</label>
+          </div>
+        </fieldset>
+
+        <section role="tabpanel" id="painel-testa" aria-labelledby="aba-testa" data-assunto="testa e olhar (toxina botulínica)">
+          <h2>Testa e olhar</h2>
+          <p class="painel__intro">Linhas da testa, entre as sobrancelhas e ao redor dos olhos.</p>
+          <ul class="procs">
+            <li><b>Toxina botulínica</b><span>Relaxa os músculos que formam as linhas de expressão. Dose e pontos de aplicação são definidos na avaliação.</span></li>
+          </ul>
+          <div class="painel__acoes"><a class="botao botao--cheio js-whats" href="https://wa.me/5521997751216?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Face%20Clinic%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20testa%20e%20olhar%20(toxina%20botul%C3%ADnica)." target="_blank" rel="noopener">Perguntar sobre testa e olhar</a></div>
+        </section>
+
+        <section role="tabpanel" id="painel-labios" aria-labelledby="aba-labios" data-assunto="lábios (preenchimento labial)">
+          <h2>Lábios</h2>
+          <p class="painel__intro">Contorno, volume e hidratação dos lábios.</p>
+          <ul class="procs">
+            <li><b>Preenchimento labial</b><span>Feito em geral com ácido hialurônico. O efeito esperado é conversado com você antes da aplicação.</span></li>
+          </ul>
+          <div class="painel__acoes"><a class="botao botao--cheio js-whats" href="https://wa.me/5521997751216?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Face%20Clinic%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20l%C3%A1bios%20(preenchimento%20labial)." target="_blank" rel="noopener">Perguntar sobre lábios</a></div>
+        </section>
+
+        <section role="tabpanel" id="painel-contorno" aria-labelledby="aba-contorno" data-assunto="contorno do rosto (fios de PDO e harmonização orofacial)">
+          <h2>Contorno</h2>
+          <p class="painel__intro">Mandíbula, queixo e a linha entre o rosto e o pescoço.</p>
+          <ul class="procs">
+            <li><b>Fios de PDO</b><span>Fios absorvíveis colocados sob a pele para dar sustentação e estimular a produção de colágeno.</span></li>
+            <li><b>Harmonização orofacial</b><span>Planejamento que olha rosto e sorriso juntos e pode combinar mais de um procedimento.</span></li>
+          </ul>
+          <div class="painel__acoes"><a class="botao botao--cheio js-whats" href="https://wa.me/5521997751216?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Face%20Clinic%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20contorno%20do%20rosto%20(fios%20de%20PDO%20e%20harmoniza%C3%A7%C3%A3o%20orofacial)." target="_blank" rel="noopener">Perguntar sobre contorno</a></div>
+        </section>
+
+        <section role="tabpanel" id="painel-sorriso" aria-labelledby="aba-sorriso" data-assunto="o sorriso (tratamento odontológico)">
+          <h2>Sorriso</h2>
+          <p class="painel__intro">Cor, forma e posição dos dentes, e o tratamento do dente que dói ou que falta.</p>
+          <ul class="procs procs--curta">
+            <li><b>Clareamento</b></li><li><b>Facetas de resina</b></li><li><b>Aparelho ortodôntico</b></li><li><b>Implantodontia</b></li><li><b>Endodontia</b></li><li><b>Prótese</b></li>
+          </ul>
+          <div class="painel__acoes">
+            <a class="botao botao--cheio js-whats" href="https://wa.me/5521997751216?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Face%20Clinic%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20o%20sorriso%20(tratamento%20odontol%C3%B3gico)." target="_blank" rel="noopener">Perguntar sobre o sorriso</a>
+            <a class="painel__link" href="#sorriso">Ver cada tratamento</a>
+          </div>
+        </section>
+
+        <p class="corpo-nota">Fora do rosto, a clínica também atende estética corporal <em class="pendente">[procedimentos a confirmar]</em>. <a class="js-whats" data-assunto="estética corporal" href="https://wa.me/5521997751216?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Face%20Clinic%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20est%C3%A9tica%20corporal." target="_blank" rel="noopener">Perguntar sobre estética corporal</a></p>
+        <p class="aviso-saude">Resultados variam de pessoa para pessoa. Este conteúdo não substitui avaliação de um profissional.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sorriso" id="sorriso" aria-labelledby="titulo-sorriso">
+  <div class="miolo">
+    <div class="sorriso__cab">
+      <h2 id="titulo-sorriso">O que a odontologia trata aqui</h2>
+      <p>Do clareamento ao implante, os tratamentos do sorriso ficam com o mesmo time que cuida da harmonização. Abaixo, o que é cada um, em poucas palavras. A indicação é sempre feita na avaliação. <em class="pendente">[Lista de serviços a confirmar com a clínica]</em></p>
+    </div>
+    <div class="ficha">
+      <section aria-labelledby="ficha-estetica">
+        <h3 id="ficha-estetica">Estética do sorriso</h3>
+        <dl>
+          <div><dt>Clareamento dental</dt><dd>Gel clareador aplicado sobre os dentes para deixá-los mais claros. A técnica (no consultório, em casa ou as duas) é indicada na avaliação.</dd></div>
+          <div><dt>Facetas de resina</dt><dd>Camadas de resina aplicadas na frente dos dentes para ajustar cor, forma ou pequenos espaços.</dd></div>
+          <div><dt>Aparelho ortodôntico</dt><dd>Corrige a posição dos dentes e a mordida. O tipo de aparelho depende do caso. <em class="pendente">[tipos oferecidos]</em></dd></div>
+        </dl>
+      </section>
+      <section aria-labelledby="ficha-reabilitacao">
+        <h3 id="ficha-reabilitacao">Tratamento e reabilitação</h3>
+        <dl>
+          <div><dt>Endodontia</dt><dd>O tratamento de canal, indicado quando a parte interna do dente está inflamada ou infectada.</dd></div>
+          <div><dt>Implantodontia</dt><dd>Um pino colocado no osso faz o papel da raiz e recebe a coroa que substitui o dente perdido.</dd></div>
+          <div><dt>Prótese</dt><dd>Coroas, pontes ou dentaduras para repor dentes ou partes deles. <em class="pendente">[tipos oferecidos]</em></dd></div>
+        </dl>
+      </section>
+    </div>
+  </div>
+</section>
+
+<section class="clinica" id="clinica" aria-labelledby="titulo-clinica">
+  <div class="miolo">
+    <div class="equipe">
+      <!-- FOTO retrato: troque fotos/retrato.jpg e rode fotos/embutir_fotos.py -->
+      <figure class="foto foto--retrato" data-foto="retrato" data-alt="[Nome do(a) dentista responsável] no consultório da Face Clinic">
+        <div class="foto__quadro">
+          <!--FOTO:retrato-->
+          <div class="foto-vazia" aria-hidden="true">
+            <svg viewBox="150 40 300 420"><path class="traco" d="M300 58C380 58 435 115 438 205C441 265 430 320 405 362C380 405 345 440 300 446C255 440 220 405 195 362C170 320 159 265 162 205C165 115 220 58 300 58Z"/><path class="traco" d="M218 238C235 250 263 250 280 238M382 238C365 250 337 250 320 238M306 238C304 270 312 300 320 316C314 324 300 326 288 320M258 366C275 355 290 352 300 359C310 352 325 355 342 366C328 410 272 410 258 366Z"/></svg>
+            <span>[foto de quem atende]</span>
+          </div>
+          <!--/FOTO:retrato-->
+        </div>
+      </figure>
+      <div>
+        <h2 id="titulo-clinica">Quem atende</h2>
+        <p class="equipe__nome"><span class="pendente">[Nome do(a) dentista responsável técnico(a)]</span></p>
+        <p class="equipe__cro">CRO-RJ <span class="pendente">[número]</span></p>
+        <p>A Face Clinic reúne odontologia e estética facial na mesma clínica, com unidades em Nova Iguaçu e no Recreio. <span class="pendente">[Apresentação curta enviada pela clínica: formação, especialidades e tempo de atuação]</span></p>
+        <p>Conteúdos e bastidores no Instagram: <a href="https://www.instagram.com/faceclinicrj/" target="_blank" rel="noopener">@faceclinicrj</a> e <a href="https://www.instagram.com/instituto_faceclinic/" target="_blank" rel="noopener">@instituto_faceclinic</a>.</p>
+      </div>
+    </div>
+
+    <div class="ambientes">
+      <figure class="foto foto--ambiente" data-foto="fachada" data-alt="Fachada do prédio da Face Clinic na Avenida Doutor Mário Guimarães, 229, Centro de Nova Iguaçu">
+        <div class="foto__quadro">
+          <!--FOTO:fachada-->
+          <div class="foto-vazia" aria-hidden="true">
+            <svg viewBox="0 0 120 120"><path class="traco" d="M20 104V44L60 18L100 44V104M20 104H100M48 104V72H72V104M32 54H44V64H32ZM76 54H88V64H76Z"/></svg>
+            <span>[foto da fachada]</span>
+          </div>
+          <!--/FOTO:fachada-->
+        </div>
+        <figcaption>Unidade Nova Iguaçu: Av. Dr. Mário Guimarães, 229, 2º andar, Centro.</figcaption>
+      </figure>
+      <figure class="foto foto--ambiente" data-foto="consultorio" data-alt="Consultório da Face Clinic">
+        <div class="foto__quadro">
+          <!--FOTO:consultorio-->
+          <div class="foto-vazia" aria-hidden="true">
+            <svg viewBox="0 0 120 120"><path class="traco" d="M18 92H70L96 60M30 92L40 62H74M40 62L34 44M58 92V106M44 106H72M96 60L104 50M84 30C84 22 98 22 98 30"/></svg>
+            <span>[foto do consultório]</span>
+          </div>
+          <!--/FOTO:consultorio-->
+        </div>
+        <figcaption>Consultório <span class="pendente">[unidade]</span>.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="passos" aria-labelledby="titulo-passos">
+  <div class="miolo">
+    <h2 id="titulo-passos">Como marcar sua avaliação</h2>
+    <ol>
+      <li><h3>Mande sua dúvida</h3><p>Pelo WhatsApp <a href="https://wa.me/5521997751216" target="_blank" rel="noopener">(21) 99775-1216</a>. Conte o que você quer tratar e qual unidade fica melhor.</p></li>
+      <li><h3>Combine o horário</h3><p>A equipe responde e marca dia e hora com você. Atendimento: <span class="pendente">[horário de funcionamento]</span>.</p></li>
+      <li><h3>Entenda o plano antes</h3><p>Na avaliação, o profissional examina, diz se o procedimento é indicado para o seu caso e explica cada etapa.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="unidades escuro" id="unidades" aria-labelledby="titulo-unidades">
+  <div class="miolo unidades__grade">
+    <div>
+      <h2 id="titulo-unidades">Duas unidades no Rio</h2>
+      <a class="botao botao--cheio js-whats" data-assunto="marcar uma avaliação" href="https://wa.me/5521997751216?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Face%20Clinic%20e%20gostaria%20de%20marcar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Marcar avaliação no WhatsApp</a>
+    </div>
+    <div>
+      <h3>Nova Iguaçu <span class="unidades__tag">Matriz</span></h3>
+      <address>Av. Dr. Mário Guimarães, 229, 2º andar<br>Centro, Nova Iguaçu, RJ<br>CEP 26255-230</address>
+      <p style="margin-top:.8rem"><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Dr.%20M%C3%A1rio%20Guimar%C3%A3es%2C%20229%2C%20Centro%2C%20Nova%20Igua%C3%A7u%2C%20RJ" target="_blank" rel="noopener">Abrir no Google Maps</a></p>
+    </div>
+    <div>
+      <h3>Recreio</h3>
+      <address><span class="pendente">[Endereço da unidade Recreio]</span><br>Recreio dos Bandeirantes, Rio de Janeiro, RJ</address>
+      <p style="margin-top:.8rem">Horário: <span class="pendente">[horário de funcionamento]</span></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="miolo">
+    <div class="rodape__grade">
+      <div>
+        <h2>Face Clinic Odontologia e Estética</h2>
+        <p>Face Clinic Odontologia e Estetica Ltda<br>CNPJ 53.261.744/0001-26</p>
+        <p>Matriz: Av. Dr. Mário Guimarães, 229, 2º andar, Centro, Nova Iguaçu, RJ, CEP 26255-230</p>
+        <p>Unidade Recreio: <span class="pendente">[endereço]</span></p>
+        <p>Responsável técnico(a): <span class="pendente">[nome]</span>, CRO-RJ <span class="pendente">[número]</span></p>
+      </div>
+      <div>
+        <h2>Atendimento</h2>
+        <p>Horário: <span class="pendente">[horário de funcionamento]</span></p>
+        <p>WhatsApp: <a href="https://wa.me/5521997751216" target="_blank" rel="noopener">(21) 99775-1216</a></p>
+        <p>E-mail: <span class="pendente">[e-mail]</span></p>
+        <p>Instagram: <a href="https://www.instagram.com/faceclinicrj/" target="_blank" rel="noopener">@faceclinicrj</a> e <a href="https://www.instagram.com/instituto_faceclinic/" target="_blank" rel="noopener">@instituto_faceclinic</a></p>
+      </div>
+      <div>
+        <h2>Informações legais</h2>
+        <ul>
+          <li><button class="linkbotao" type="button" data-abrir="doc-privacidade">Política de Privacidade</button></li>
+          <li><button class="linkbotao" type="button" data-abrir="doc-termos">Termos de Uso</button></li>
+          <li><button class="linkbotao" type="button" data-abrir="doc-cookies">Política de Cookies</button></li>
+          <li><button class="linkbotao" type="button" id="reabrir-cookies">Preferências de cookies</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="rodape__avisos">
+      <p>Resultados variam de pessoa para pessoa. O conteúdo deste site é informativo e não substitui avaliação de um profissional. A indicação de qualquer procedimento depende de consulta presencial.</p>
+      <p>Informações sobre tratamentos, condições e horários podem mudar sem aviso prévio. Vale o que for confirmado no atendimento. A ilustração do rosto é um desenho e não representa paciente nem resultado.</p>
+      <p>© <span id="ano">2026</span> Face Clinic Odontologia e Estetica Ltda. Todos os direitos reservados.</p>
+      <p class="selo-previa">Prévia de proposta de site, Axion Sites</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Política de Privacidade -->
+<dialog class="doc" id="doc-privacidade" aria-labelledby="t-priv">
+  <div class="doc__cab"><h2 id="t-priv">Política de Privacidade</h2><button class="fechar" type="button" data-fechar>Fechar</button></div>
+  <div class="doc__corpo">
+    <p><strong>Última atualização:</strong> 7 de dezembro de 2026.</p>
+    <p>Esta política explica como a Face Clinic trata dados pessoais ligados a este site e ao atendimento pelo WhatsApp, conforme a Lei Geral de Proteção de Dados Pessoais (Lei 13.709/2018, LGPD).</p>
+    <h3>Quem é o controlador</h3>
+    <p>Face Clinic Odontologia e Estetica Ltda, CNPJ 53.261.744/0001-26, Av. Dr. Mário Guimarães, 229, 2º andar, Centro, Nova Iguaçu, RJ, CEP 26255-230.</p>
+    <h3>Quais dados tratamos e para quê</h3>
+    <ul>
+      <li><strong>Navegação no site:</strong> a escolha feita no aviso de cookies fica guardada no seu próprio navegador. O site não tem formulário e não pede cadastro.</li>
+      <li><strong>Conversa pelo WhatsApp:</strong> nome, número de telefone, o conteúdo das mensagens e, se você enviar, fotos e informações sobre a sua saúde. Usamos esses dados para responder, marcar a avaliação e prestar o atendimento.</li>
+      <li><strong>Atendimento na clínica:</strong> dados de cadastro e de saúde registrados no prontuário, como exige a legislação de saúde.</li>
+    </ul>
+    <h3>Base legal</h3>
+    <p>Tratamos dados para executar procedimentos preliminares e o contrato de atendimento a seu pedido (art. 7º, V), para cumprir obrigação legal ou regulatória (art. 7º, II), e com o seu consentimento quando ele for exigido, como nos cookies que não são essenciais (art. 7º, I). Dados de saúde são dados sensíveis e são tratados para a tutela da saúde, por profissionais de saúde (art. 11, II, "f"), ou com o seu consentimento específico (art. 11, I).</p>
+    <h3>Com quem compartilhamos</h3>
+    <p>Não vendemos dados. Eles podem passar por empresas que tornam o serviço possível: o WhatsApp (Meta), por onde a conversa acontece; o Google Fonts, que entrega as fontes do site e recebe o seu endereço IP; e o provedor de hospedagem do site <span class="pendente">[nome do provedor]</span>. Também podemos compartilhar dados com autoridades, quando a lei exigir.</p>
+    <h3>Por quanto tempo guardamos</h3>
+    <p>Mensagens de WhatsApp: <span class="pendente">[prazo de guarda das mensagens]</span>. Prontuários seguem o prazo mínimo previsto na legislação e nas normas do conselho profissional. Depois disso, os dados são apagados ou anonimizados.</p>
+    <h3>Seus direitos</h3>
+    <p>Você pode pedir, a qualquer momento: confirmação de que tratamos seus dados, acesso, correção, anonimização, bloqueio ou eliminação de dados desnecessários, portabilidade, informação sobre com quem compartilhamos, e revogação do consentimento (art. 18 da LGPD). Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD) em <a href="https://www.gov.br/anpd" target="_blank" rel="noopener">gov.br/anpd</a>.</p>
+    <h3>Segurança e incidentes</h3>
+    <p>Adotamos medidas técnicas e administrativas para proteger os dados. Se houver um incidente que possa causar risco ou dano relevante, comunicaremos a ANPD e as pessoas afetadas, como manda o art. 48 da LGPD.</p>
+    <h3>Encarregado de dados</h3>
+    <p>Encarregado: <span class="pendente">[nome do encarregado de dados]</span>. Canal de contato: WhatsApp <a href="https://wa.me/5521997751216" target="_blank" rel="noopener">(21) 99775-1216</a> ou <span class="pendente">[e-mail do encarregado]</span>.</p>
+  </div>
+</dialog>
+
+<!-- Termos de Uso -->
+<dialog class="doc" id="doc-termos" aria-labelledby="t-termos">
+  <div class="doc__cab"><h2 id="t-termos">Termos de Uso</h2><button class="fechar" type="button" data-fechar>Fechar</button></div>
+  <div class="doc__corpo">
+    <p><strong>Última atualização:</strong> 7 de dezembro de 2026.</p>
+    <h3>Conteúdo informativo</h3>
+    <p>As descrições de procedimentos são gerais e não são indicação de tratamento. Cada caso depende de avaliação presencial com profissional habilitado. Resultados variam de pessoa para pessoa e nenhum resultado é garantido.</p>
+    <h3>Informações e condições</h3>
+    <p>Serviços, condições e horários podem mudar. Vale sempre o que for confirmado no atendimento.</p>
+    <h3>Atendimento por canais de terceiros</h3>
+    <p>O contato é feito pelo WhatsApp, serviço da Meta com termos e política de privacidade próprios. A Face Clinic não controla o funcionamento desse aplicativo.</p>
+    <h3>Propriedade intelectual</h3>
+    <p>Marca, nome, textos, ilustrações e fotos deste site pertencem à Face Clinic ou são usados com autorização. Não podem ser copiados sem permissão.</p>
+    <h3>Links externos</h3>
+    <p>Links para Instagram, Google Maps e outros sites levam a serviços de terceiros, pelos quais a Face Clinic não responde.</p>
+    <h3>Disponibilidade</h3>
+    <p>Podem ocorrer erros de digitação ou períodos fora do ar. Quando percebidos, serão corrigidos.</p>
+    <h3>Lei aplicável</h3>
+    <p>Estes termos seguem a lei brasileira, incluindo o Código de Defesa do Consumidor. Nada aqui reduz os direitos do consumidor, que pode recorrer ao foro do próprio domicílio.</p>
+  </div>
+</dialog>
+
+<!-- Política de Cookies -->
+<dialog class="doc" id="doc-cookies" aria-labelledby="t-cookies">
+  <div class="doc__cab"><h2 id="t-cookies">Política de Cookies</h2><button class="fechar" type="button" data-fechar>Fechar</button></div>
+  <div class="doc__corpo">
+    <p><strong>Última atualização:</strong> 7 de dezembro de 2026.</p>
+    <p>Cookies e tecnologias parecidas são pequenos registros guardados no seu navegador.</p>
+    <h3>Essenciais</h3>
+    <p>Guardam a sua escolha neste aviso (armazenamento local do navegador, chave "fc_cookies"). Sem eles o aviso apareceria a cada visita.</p>
+    <h3>Estatística</h3>
+    <p>Hoje este site não usa ferramentas de estatística. Se passar a usar, elas só serão ativadas para quem clicar em "Aceitar todos".</p>
+    <h3>Terceiros</h3>
+    <p>As fontes vêm do Google Fonts, que recebe o seu endereço IP para entregar os arquivos. Ao abrir links do WhatsApp, Instagram ou Google Maps, valem as políticas dessas empresas.</p>
+    <h3>Como mudar a escolha</h3>
+    <p>Use o link "Preferências de cookies" no rodapé ou limpe os dados do site nas configurações do navegador.</p>
+  </div>
+</dialog>
+
+<div class="cookies" id="aviso-cookies" role="region" aria-label="Aviso de cookies" hidden>
+  <p>Usamos só o necessário para o site funcionar e lembrar a sua escolha. Ferramentas de estatística, se um dia forem usadas, dependem do seu aceite. <button class="linkbotao" type="button" data-abrir="doc-cookies">Política de Cookies</button></p>
+  <div class="cookies__acoes">
+    <button class="botao botao--linha" type="button" data-cookies="essenciais">Só essenciais</button>
+    <button class="botao botao--cheio" type="button" data-cookies="todos">Aceitar todos</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var FONE = "5521997751216";
+  var abas = Array.prototype.slice.call(document.querySelectorAll('.aba'));
+  var paineis = Array.prototype.slice.call(document.querySelectorAll('[role="tabpanel"]'));
+  var regioes = Array.prototype.slice.call(document.querySelectorAll('.rosto-svg .regiao'));
+
+  function unidade(){
+    var r = document.querySelector('input[name="unidade"]:checked');
+    return r ? r.value : "";
+  }
+  function mensagem(assunto){
+    var t = "Olá! Vi o site da Face Clinic e ";
+    t += assunto === "marcar uma avaliação" ? "gostaria de marcar uma avaliação." : "tenho uma dúvida sobre " + assunto + ".";
+    var u = unidade();
+    if (u) t += " Prefiro a unidade " + (u === "Recreio" ? "do Recreio." : "de Nova Iguaçu.");
+    return "https://wa.me/" + FONE + "?text=" + encodeURIComponent(t);
+  }
+  function atualizarLinks(){
+    document.querySelectorAll('.js-whats').forEach(function(a){
+      var host = a.closest('[data-assunto]');
+      var assunto = host && host.getAttribute('data-assunto');
+      if (assunto) a.href = mensagem(assunto);
+    });
+  }
+
+  function selecionar(id, focar){
+    abas.forEach(function(b){
+      var on = b.id === 'aba-' + id;
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      b.tabIndex = on ? 0 : -1;
+      if (on && focar) b.focus();
+    });
+    paineis.forEach(function(p){ p.hidden = p.id !== 'painel-' + id; });
+    regioes.forEach(function(g){ g.classList.toggle('ativa', g.getAttribute('data-regiao') === id); });
+  }
+
+  abas.forEach(function(b, i){
+    b.addEventListener('click', function(){ selecionar(b.id.replace('aba-',''), false); });
+    b.addEventListener('keydown', function(e){
+      var n = null;
+      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') n = (i + 1) % abas.length;
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') n = (i - 1 + abas.length) % abas.length;
+      if (e.key === 'Home') n = 0;
+      if (e.key === 'End') n = abas.length - 1;
+      if (n !== null){ e.preventDefault(); selecionar(abas[n].id.replace('aba-',''), true); }
+    });
+  });
+  regioes.forEach(function(g){
+    g.addEventListener('click', function(){
+      selecionar(g.getAttribute('data-regiao'), false);
+      if (window.matchMedia('(max-width:900px)').matches){
+        document.querySelector('.mapa__painel').scrollIntoView({behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'start'});
+      }
+    });
+  });
+  document.querySelectorAll('input[name="unidade"]').forEach(function(r){ r.addEventListener('change', atualizarLinks); });
+
+  // No celular, o desenho fica maior e os rótulos saem (as abas fazem esse papel)
+  var svg = document.getElementById('rosto');
+  var mq = window.matchMedia('(max-width:560px)');
+  function ajustarRosto(){
+    svg.setAttribute('viewBox', mq.matches ? '140 40 320 500' : '0 0 600 540');
+    svg.querySelectorAll('.guias-todas').forEach(function(g){ g.style.display = mq.matches ? 'none' : ''; });
+  }
+  if (mq.addEventListener) mq.addEventListener('change', ajustarRosto); else if (mq.addListener) mq.addListener(ajustarRosto);
+  ajustarRosto();
+
+  selecionar('testa', false);
+  atualizarLinks();
+  var ano = document.getElementById('ano'); if (ano) ano.textContent = new Date().getFullYear();
+
+  // Modais
+  function abrir(id){
+    var d = document.getElementById(id);
+    if (!d) return;
+    if (typeof d.showModal === 'function') { if (!d.open) d.showModal(); }
+    else d.setAttribute('open','');
+  }
+  document.querySelectorAll('[data-abrir]').forEach(function(b){
+    b.addEventListener('click', function(){ abrir(b.getAttribute('data-abrir')); });
+  });
+  document.querySelectorAll('dialog.doc').forEach(function(d){
+    d.querySelector('[data-fechar]').addEventListener('click', function(){ d.close ? d.close() : d.removeAttribute('open'); });
+    d.addEventListener('click', function(e){ if (e.target === d && d.close) d.close(); });
+  });
+
+  // Cookies
+  var aviso = document.getElementById('aviso-cookies');
+  var CHAVE = 'fc_cookies';
+  function ler(){ try { return localStorage.getItem(CHAVE); } catch(e){ return null; } }
+  function gravar(v){ try { localStorage.setItem(CHAVE, v); } catch(e){} }
+  if (!ler()) aviso.hidden = false;
+  aviso.querySelectorAll('[data-cookies]').forEach(function(b){
+    b.addEventListener('click', function(){ gravar(b.getAttribute('data-cookies')); aviso.hidden = true; });
+  });
+  document.getElementById('reabrir-cookies').addEventListener('click', function(){
+    aviso.hidden = false;
+    aviso.querySelector('[data-cookies="essenciais"]').focus();
+  });
+})();
+</script>
+</body>
+</html>
