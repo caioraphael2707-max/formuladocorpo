@@ -10,7 +10,14 @@ const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* ---------- Animações ---------- */
 function animate() {
   if (reduce) {
-    gsap.set('[data-hero], [data-hero-photo], .reveal', { opacity: 1 });
+    // Movimento reduzido: só esmaecimento, sem nada se deslocar
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.fromTo('[data-hero], [data-hero-photo]', { opacity: 0 }, { opacity: 1, duration: 0.8, stagger: 0.12, ease: 'power1.out' });
+    ScrollTrigger.batch('.reveal', {
+      start: 'top 90%',
+      once: true,
+      onEnter: (els) => gsap.fromTo(els, { opacity: 0 }, { opacity: 1, duration: 0.7, stagger: 0.08, ease: 'power1.out' }),
+    });
     return;
   }
   gsap.registerPlugin(ScrollTrigger);

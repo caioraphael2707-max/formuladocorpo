@@ -288,5 +288,4 @@ h1 .w__i { display: inline-block; will-change: transform; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
-  .js [data-hero], .js [data-hero-photo], .js .reveal { opacity: 1; }
 }
