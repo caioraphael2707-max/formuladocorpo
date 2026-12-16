@@ -230,6 +230,10 @@ address { font-style: normal; font-size: 18px; line-height: 1.6; }
 .modal p { color: var(--ink-2); font-size: 15px; }
 .modal__close { position: absolute; top: 20px; right: 16px; width: 40px; height: 40px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: var(--r-ctl); background: transparent; cursor: pointer; }
 
+/* Máscara das palavras do título */
+h1 .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+h1 .w__i { display: inline-block; will-change: transform; }
+
 /* Estado inicial das animações (só com JS) */
 .js [data-hero], .js [data-hero-photo], .js .reveal { opacity: 0; }
 

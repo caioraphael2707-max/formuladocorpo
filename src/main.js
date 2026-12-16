@@ -15,20 +15,36 @@ function animate() {
   }
   gsap.registerPlugin(ScrollTrigger);
 
-  // Entrada do topo: texto sobe em sequência curta, a foto abre de baixo
-  const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
-  tl.fromTo('[data-hero]', { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.7, stagger: 0.08 })
-    .fromTo('[data-hero-photo]',
-      { opacity: 0, y: 32, clipPath: 'inset(12% 0% 0% 0% round 14px)' },
-      { opacity: 1, y: 0, clipPath: 'inset(0% 0% 0% 0% round 14px)', duration: 0.9, clearProps: 'clipPath' },
-      0.15);
+  // Título: cada palavra sobe de dentro de uma máscara (o momento marcante da página)
+  const h1 = document.querySelector('h1[data-hero]');
+  const words = h1.textContent.trim().split(/\s+/);
+  h1.setAttribute('aria-label', h1.textContent.trim());
+  h1.innerHTML = words.map((w) => `<span class="w" aria-hidden="true"><span class="w__i">${w}</span></span>`).join(' ');
+  gsap.set(h1, { opacity: 1 });
 
-  // Revelações suaves ao rolar
-  gsap.utils.toArray('.reveal').forEach((el) => {
-    gsap.fromTo(el, { opacity: 0, y: 20 }, {
-      opacity: 1, y: 0, duration: 0.6, ease: 'power2.out',
-      scrollTrigger: { trigger: el, start: 'top 88%', once: true },
-    });
+  const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+  tl.fromTo('.hero .eyebrow', { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.6 })
+    .fromTo('h1 .w__i', { yPercent: 110 }, { yPercent: 0, duration: 0.9, stagger: 0.045 }, 0.1)
+    .fromTo('.hero [data-hero]:not(h1):not(.eyebrow)', { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.7, stagger: 0.1 }, 0.55)
+    .fromTo('[data-hero-photo]',
+      { opacity: 0, clipPath: 'inset(18% 0% 0% 0% round 14px)' },
+      { opacity: 1, clipPath: 'inset(0% 0% 0% 0% round 14px)', duration: 1.1, ease: 'power3.inOut', clearProps: 'clipPath' }, 0.25)
+    .fromTo('[data-hero-photo] img', { scale: 1.12 }, { scale: 1, duration: 1.4, ease: 'power2.out' }, 0.25);
+
+  // Fotos dos procedimentos: abrem de baixo para cima ao entrar na tela
+  gsap.utils.toArray('.proc .ba').forEach((el) => {
+    const img = el.querySelector('img');
+    const st = { trigger: el, start: 'top 85%', once: true };
+    gsap.fromTo(el, { clipPath: 'inset(14% 0% 0% 0% round 14px)' },
+      { clipPath: 'inset(0% 0% 0% 0% round 14px)', duration: 1, ease: 'power3.inOut', clearProps: 'clipPath', scrollTrigger: st });
+    gsap.fromTo(img, { scale: 1.1 }, { scale: 1, duration: 1.3, ease: 'power2.out', scrollTrigger: st });
+  });
+
+  // Revelações suaves ao rolar, em sequência quando vários entram juntos
+  ScrollTrigger.batch('.reveal', {
+    start: 'top 88%',
+    once: true,
+    onEnter: (els) => gsap.fromTo(els, { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.7, ease: 'power2.out', stagger: 0.1 }),
   });
 }
 
